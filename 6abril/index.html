@@ -3658,6 +3658,100 @@
 			background: rgba(4, 120, 87, 0.1);
 			border-color: rgba(4, 120, 87, 0.3);
 		}
+
+		/* ==========================================================================
+		   ACCESO Y AUTODETECCIÓN SANTUARIO AR (META QUEST 3 / 3S & ESTUDIO 3D)
+		   ========================================================================== */
+		.btn-topbar-ar {
+			display: inline-flex;
+			align-items: center;
+			gap: 0.4rem;
+			padding: 0.38rem 0.75rem;
+			border-radius: 6px;
+			background: linear-gradient(135deg, rgba(16, 185, 129, 0.16), rgba(200, 157, 60, 0.22));
+			border: 1px solid rgba(242, 217, 141, 0.55);
+			color: var(--bronze-light);
+			font-family: 'JetBrains Mono', monospace;
+			font-size: 0.72rem;
+			font-weight: 700;
+			text-decoration: none;
+			transition: all 0.25s ease;
+		}
+		.btn-topbar-ar:hover,
+		.btn-topbar-ar.is-quest-detected {
+			background: linear-gradient(135deg, #F2D98D 0%, #10B981 100%);
+			color: #04070F;
+			border-color: #FFFFFF;
+			box-shadow: 0 0 18px rgba(16, 185, 129, 0.5);
+			transform: translateY(-1px);
+		}
+		.btn-artifact-ar {
+			display: inline-flex;
+			align-items: center;
+			justify-content: center;
+			gap: 0.45rem;
+			padding: 0.55rem 0.95rem;
+			border-radius: 8px;
+			background: linear-gradient(135deg, rgba(16, 185, 129, 0.18), rgba(0, 51, 153, 0.45));
+			border: 1px solid var(--bronze-border-strong);
+			color: var(--bronze-light);
+			font-family: 'JetBrains Mono', monospace;
+			font-size: 0.76rem;
+			font-weight: 700;
+			text-decoration: none;
+			transition: all 0.22s ease;
+		}
+		.btn-artifact-ar:hover {
+			background: linear-gradient(135deg, #F2D98D 0%, #C89D3C 100%);
+			color: #04070F;
+			border-color: #FFF3C4;
+			box-shadow: 0 6px 20px rgba(200, 157, 60, 0.35);
+		}
+		.quest-ar-hero-banner {
+			margin-top: 0.85rem;
+			padding: 0.95rem 1.15rem;
+			border-radius: 12px;
+			background: linear-gradient(135deg, rgba(6, 78, 59, 0.88), rgba(11, 27, 61, 0.94));
+			border: 1.5px solid #34D399;
+			box-shadow: 0 12px 32px rgba(0, 0, 0, 0.65), 0 0 24px rgba(16, 185, 129, 0.35);
+			display: flex;
+			flex-direction: column;
+			gap: 0.55rem;
+		}
+		.quest-ar-hero-banner[hidden] {
+			display: none;
+		}
+		.quest-ar-banner-badge {
+			font-family: 'JetBrains Mono', monospace;
+			font-size: 0.72rem;
+			font-weight: 800;
+			color: #6EE7B7;
+			letter-spacing: 0.08em;
+		}
+		.quest-ar-banner-cta {
+			display: inline-flex;
+			align-items: center;
+			justify-content: center;
+			padding: 0.78rem 1.1rem;
+			border-radius: 8px;
+			background: linear-gradient(135deg, #F2D98D 0%, #C89D3C 100%);
+			color: #04070F;
+			font-family: 'Cinzel', serif;
+			font-size: 0.86rem;
+			font-weight: 800;
+			text-decoration: none;
+			box-shadow: 0 6px 18px rgba(242, 217, 141, 0.4);
+		}
+		[data-theme="light"] .btn-topbar-ar {
+			background: rgba(4, 120, 87, 0.1);
+			border-color: rgba(4, 120, 87, 0.42);
+			color: #047857;
+		}
+		[data-theme="light"] .btn-artifact-ar {
+			background: rgba(0, 51, 153, 0.09);
+			border-color: rgba(0, 51, 153, 0.35);
+			color: #003399;
+		}
 	</style>
 
 	<!-- Google tag (gtag.js) -->
@@ -3728,6 +3822,10 @@
 					<span class="audio-wave-dot"></span>
 					<span data-i18n="btn_audio_label">Pulso Sonoro</span>
 				</button>
+
+				<a href="/6abril/ar/" class="btn-topbar-ar" id="topbarQuestARLink" title="Abrir Santuario 3D y Realidad Aumentada para Meta Quest 3 / 3S">
+					🥽 Santuario 3D / AR
+				</a>
 
 				<button type="button" class="btn-modal-trigger" id="btnOpenModal" commandfor="decisionModal" command="show-modal" data-i18n="btn_inspect_modal">
 					🏛️ Decreto Oficial
@@ -3869,6 +3967,17 @@
 						<label for="xrayScrubber" class="artifact-scrubber-label" data-i18n="scrubber_label">Profundidad:</label>
 						<input type="range" id="xrayScrubber" class="artifact-slider" min="0" max="100" value="0" aria-label="Ajustar transparencia de rayos X" data-i18n-aria="xray_scrubber_aria">
 					</div>
+					<a href="/6abril/ar/" class="btn-artifact-ar" id="artifactQuestARLink">
+						🥽 Explorar en 3D / Meta Quest AR
+					</a>
+				</div>
+
+				<!-- Banner prioritario autodetectado exclusivamente cuando se entra desde Meta Quest Browser -->
+				<div class="quest-ar-hero-banner" id="questAutoBanner" hidden>
+					<span class="quest-ar-banner-badge" id="questAutoBannerBadge">✅ META QUEST PASSTHROUGH AR DETECTADO</span>
+					<a href="/6abril/ar/" class="quest-ar-banner-cta" id="questAutoBannerLink">
+						🥽 PROYECTAR LOS 30 ENGRANAJES Y PROMETEO EN TU HABITACIÓN →
+					</a>
 				</div>
 			</div>
 		</section>
@@ -4852,5 +4961,6 @@
 	</dialog>
 
 	<script src="/js/6abril-i18n.js?v=20261126"></script>
+	<script type="module" src="/js/6abril-ar/quest-detector.js"></script>
 </body>
 </html>
