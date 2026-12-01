@@ -458,7 +458,8 @@
 	.emb-num { font-size: .75rem; letter-spacing: .15em; text-transform: uppercase; color: var(--accent-purple-hover); }
 	.emb-name { font-family: 'Cinzel', serif; font-size: 1.7rem; margin: 0; line-height: 1.2; }
 	.emb-loc { color: var(--accent); font-size: .95rem; margin: 0; }
-	.emb-bio { color: var(--text-muted); margin: 0; max-width: 52ch; }
+	.emb-nota { display: block; font-family: 'Outfit', sans-serif; font-size: .85rem; font-weight: 400; font-style: italic; color: var(--text-muted); margin-top: .25rem; }
+	.emb-bio { color: var(--text-muted); margin: 0; max-width: 62ch; text-align: left; font-size: .95rem; hyphens: auto; }
 	.emb-links { display: flex; flex-wrap: wrap; justify-content: center; gap: .5rem; margin-top: .3rem; }
 	.emb-links a {
 		padding: .4rem .85rem; border-radius: 8px; background: rgba(6, 182, 212, 0.1); border: 1px solid rgba(6, 182, 212, 0.25);
@@ -508,7 +509,36 @@
 	</div>
 
 	
-	<p class="emb-empty">Muy pronto presentaremos aquí a nuestros primeros embajadores.</p>
+	<section class="emb-stage" id="embCarousel" aria-roledescription="carrusel" aria-label="Embajadores"
+		data-autoplay="true" data-interval="9000">
+		<div class="emb-track" aria-live="off">
+			
+			<article class="emb-card is-active" role="group" aria-roledescription="diapositiva"
+				aria-label="1 de 1">
+				
+				<img class="emb-photo" src="/img/embajadores/ibrahim-moussa.webp" alt="Ibrahim Moussa" loading="eager" width="140" height="140">
+				
+				<span class="emb-num">Embajador nº 1</span>
+				<h2 class="emb-name">Ibrahim Moussa <span class="emb-nota">(a título personal)</span></h2>
+				<p class="emb-loc">Yamena, Chad</p>
+				<p class="emb-bio">Ingeniero informático y profesor-investigador en la Escuela Nacional de TIC (ENASTIC) de Yamena, posee una maestría en Ciencias de la Computación Aplicadas a la Administración de Empresas (Universidad Politécnica de Benín), una maestría especializada en Regulación de la Economía Digital (Télécom París, Francia) y una maestría en Gestión de ONG e Ingeniería de Proyectos (HEC Chad). Presidente de la Internet Society Chad, participa activamente en la gobernanza de Internet en Chad. Es miembro del grupo asesor multisectorial del Foro de Gobernanza de Internet de Chad. Representa regularmente a Chad en importantes eventos digitales internacionales, como el Foro Africano de Interconexión (AfPIF), el Foro de Gobernanza de Internet de las Naciones Unidas (IGF) y la Conferencia de Plenipotenciarios de la UIT (PP-26), donde formó parte de la delegación chadiana. Realiza campañas de sensibilización sobre ciberseguridad y capacita a jóvenes en habilidades digitales. Aboga por una Internet abierta y una gobernanza de la IA que incluya a África.</p>
+				
+				
+				
+				<div class="emb-links">
+					
+					<a href="https://www.linkedin.com/in/ibrahim-moussa-b99270182" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+					
+					<a href="https://x.com/ibrahimmoussab1" target="_blank" rel="noopener noreferrer">𝕏</a>
+					
+				</div>
+				
+			</article>
+			
+		</div>
+
+		
+	</section>
 	
 
 	<p class="emb-cta">¿Quieres ser embajador de Anticitera? Tú decides qué información se publica. <a href="/comite/">Únete a la iniciativa</a>.</p>

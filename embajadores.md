@@ -1,5 +1,5 @@
 # Embajadores de Anticitera
-Fecha: Tue Dec 01 2026 21:43:51 GMT+0000 (Coordinated Universal Time)
+Fecha: Tue Dec 01 2026 21:49:44 GMT+0000 (Coordinated Universal Time)
 URL: https://anticitera.deft.work/embajadores/
 
 ---
@@ -23,7 +23,8 @@ URL: https://anticitera.deft.work/embajadores/
 	.emb-num { font-size: .75rem; letter-spacing: .15em; text-transform: uppercase; color: var(--accent-purple-hover); }
 	.emb-name { font-family: 'Cinzel', serif; font-size: 1.7rem; margin: 0; line-height: 1.2; }
 	.emb-loc { color: var(--accent); font-size: .95rem; margin: 0; }
-	.emb-bio { color: var(--text-muted); margin: 0; max-width: 52ch; }
+	.emb-nota { display: block; font-family: 'Outfit', sans-serif; font-size: .85rem; font-weight: 400; font-style: italic; color: var(--text-muted); margin-top: .25rem; }
+	.emb-bio { color: var(--text-muted); margin: 0; max-width: 62ch; text-align: left; font-size: .95rem; hyphens: auto; }
 	.emb-links { display: flex; flex-wrap: wrap; justify-content: center; gap: .5rem; margin-top: .3rem; }
 	.emb-links a {
 		padding: .4rem .85rem; border-radius: 8px; background: rgba(6, 182, 212, 0.1); border: 1px solid rgba(6, 182, 212, 0.25);
@@ -77,9 +78,40 @@ URL: https://anticitera.deft.work/embajadores/
 	
 
 	
-	Muy pronto presentaremos aquí a nuestros primeros embajadores.
+	
+		
+			
+			
+				
+				![Ibrahim Moussa](https://anticitera.deft.work/img/embajadores/ibrahim-moussa.webp)
+				
+				Embajador nº 1
+				Ibrahim Moussa (a título personal)
 
 
+				Yamena, Chad
+
+
+				Ingeniero informático y profesor-investigador en la Escuela Nacional de TIC (ENASTIC) de Yamena, posee una maestría en Ciencias de la Computación Aplicadas a la Administración de Empresas (Universidad Politécnica de Benín), una maestría especializada en Regulación de la Economía Digital (Télécom París, Francia) y una maestría en Gestión de ONG e Ingeniería de Proyectos (HEC Chad). Presidente de la Internet Society Chad, participa activamente en la gobernanza de Internet en Chad. Es miembro del grupo asesor multisectorial del Foro de Gobernanza de Internet de Chad. Representa regularmente a Chad en importantes eventos digitales internacionales, como el Foro Africano de Interconexión (AfPIF), el Foro de Gobernanza de Internet de las Naciones Unidas (IGF) y la Conferencia de Plenipotenciarios de la UIT (PP-26), donde formó parte de la delegación chadiana. Realiza campañas de sensibilización sobre ciberseguridad y capacita a jóvenes en habilidades digitales. Aboga por una Internet abierta y una gobernanza de la IA que incluya a África.
+
+
+				
+				
+				
+				
+					
+					[LinkedIn](https://www.linkedin.com/in/ibrahim-moussa-b99270182)
+					
+					[𝕏](https://x.com/ibrahimmoussab1)
+					
+				
+				
+			
+			
+		
+
+		
+	
 	
 
 	¿Quieres ser embajador de Anticitera? Tú decides qué información se publica. [Únete a la iniciativa](https://anticitera.deft.work/comite.md).
