@@ -1,0 +1,17 @@
+{
+	"_instrucciones": "Añade embajadores en orden de registro. Todos los campos salvo 'nombre' son opcionales: publica solo lo que cada persona haya autorizado. 'foto' es una ruta dentro de public/ (p. ej. /img/embajadores/nombre.webp). 'enlaces[].tipo' admite: linkedin, web, x, instagram, facebook, github, youtube, email, otro. Pon 'publicado': false para ocultar a alguien sin borrarlo.",
+	"autoplay": true,
+	"intervalo_ms": 7000,
+	"miembros": [
+		{
+			"publicado": false,
+			"nombre": "PENDIENTE — Primer embajador (datos en el correo de Moussa Ibrahim)",
+			"ubicacion": "",
+			"resena": "",
+			"foto": "",
+			"enlaces": [
+				{ "tipo": "linkedin", "url": "" }
+			]
+		}
+	]
+}
