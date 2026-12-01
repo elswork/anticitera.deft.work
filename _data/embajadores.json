@@ -1,16 +1,17 @@
 {
-	"_instrucciones": "Añade embajadores en orden de registro. Todos los campos salvo 'nombre' son opcionales: publica solo lo que cada persona haya autorizado. 'foto' es una ruta dentro de public/ (p. ej. /img/embajadores/nombre.webp). 'enlaces[].tipo' admite: linkedin, web, x, instagram, facebook, github, youtube, email, otro. Pon 'publicado': false para ocultar a alguien sin borrarlo.",
+	"_instrucciones": "Añade embajadores en orden de registro. Todos los campos salvo 'nombre' son opcionales: publica solo lo que cada persona haya autorizado. 'nota' se muestra junto al nombre (p. ej. 'a título personal'). 'foto' es una ruta dentro de public/ (p. ej. /img/embajadores/nombre.webp). 'enlaces[].tipo' admite: linkedin, web, x, instagram, facebook, github, youtube, email, otro. Pon 'publicado': false para ocultar a alguien sin borrarlo.",
 	"autoplay": true,
-	"intervalo_ms": 7000,
+	"intervalo_ms": 9000,
 	"miembros": [
 		{
-			"publicado": false,
-			"nombre": "PENDIENTE — Primer embajador (datos en el correo de Moussa Ibrahim)",
-			"ubicacion": "",
-			"resena": "",
-			"foto": "",
+			"nombre": "Ibrahim Moussa",
+			"nota": "a título personal",
+			"ubicacion": "Yamena, Chad",
+			"resena": "Ingeniero informático y profesor-investigador en la Escuela Nacional de TIC (ENASTIC) de Yamena, posee una maestría en Ciencias de la Computación Aplicadas a la Administración de Empresas (Universidad Politécnica de Benín), una maestría especializada en Regulación de la Economía Digital (Télécom París, Francia) y una maestría en Gestión de ONG e Ingeniería de Proyectos (HEC Chad). Presidente de la Internet Society Chad, participa activamente en la gobernanza de Internet en Chad. Es miembro del grupo asesor multisectorial del Foro de Gobernanza de Internet de Chad. Representa regularmente a Chad en importantes eventos digitales internacionales, como el Foro Africano de Interconexión (AfPIF), el Foro de Gobernanza de Internet de las Naciones Unidas (IGF) y la Conferencia de Plenipotenciarios de la UIT (PP-26), donde formó parte de la delegación chadiana. Realiza campañas de sensibilización sobre ciberseguridad y capacita a jóvenes en habilidades digitales. Aboga por una Internet abierta y una gobernanza de la IA que incluya a África.",
+			"foto": "/img/embajadores/ibrahim-moussa.webp",
 			"enlaces": [
-				{ "tipo": "linkedin", "url": "" }
+				{ "tipo": "linkedin", "url": "https://www.linkedin.com/in/ibrahim-moussa-b99270182" },
+				{ "tipo": "x", "url": "https://x.com/ibrahimmoussab1" }
 			]
 		}
 	]

@@ -33,7 +33,8 @@ permalink: /embajadores/index.html
 	.emb-num { font-size: .75rem; letter-spacing: .15em; text-transform: uppercase; color: var(--accent-purple-hover); }
 	.emb-name { font-family: 'Cinzel', serif; font-size: 1.7rem; margin: 0; line-height: 1.2; }
 	.emb-loc { color: var(--accent); font-size: .95rem; margin: 0; }
-	.emb-bio { color: var(--text-muted); margin: 0; max-width: 52ch; }
+	.emb-nota { display: block; font-family: 'Outfit', sans-serif; font-size: .85rem; font-weight: 400; font-style: italic; color: var(--text-muted); margin-top: .25rem; }
+	.emb-bio { color: var(--text-muted); margin: 0; max-width: 62ch; text-align: left; font-size: .95rem; hyphens: auto; }
 	.emb-links { display: flex; flex-wrap: wrap; justify-content: center; gap: .5rem; margin-top: .3rem; }
 	.emb-links a {
 		padding: .4rem .85rem; border-radius: 8px; background: rgba(6, 182, 212, 0.1); border: 1px solid rgba(6, 182, 212, 0.25);
@@ -96,7 +97,7 @@ permalink: /embajadores/index.html
 				<div class="emb-initials" aria-hidden="true">{{ partes[0][0] }}{% if partes | length > 1 %}{{ partes[partes | length - 1][0] }}{% endif %}</div>
 				{% endif %}
 				<span class="emb-num">Embajador nº {{ loop.index }}</span>
-				<h2 class="emb-name">{{ m.nombre }}</h2>
+				<h2 class="emb-name">{{ m.nombre }}{% if m.nota %} <span class="emb-nota">({{ m.nota }})</span>{% endif %}</h2>
 				{% if m.ubicacion %}<p class="emb-loc">{{ m.ubicacion }}</p>{% endif %}
 				{% if m.resena %}<p class="emb-bio">{{ m.resena }}</p>{% endif %}
 				{% set links = [] %}
@@ -104,7 +105,7 @@ permalink: /embajadores/index.html
 				{% if links | length %}
 				<div class="emb-links">
 					{% for l in links %}
-					<a href="{{ ('mailto:' + l.url) if l.tipo == 'email' and not ('mailto:' in l.url) else l.url }}" target="_blank" rel="noopener noreferrer me">{{ l.etiqueta or etiquetas[l.tipo] or 'Enlace' }}</a>
+					<a href="{{ ('mailto:' + l.url) if l.tipo == 'email' and not ('mailto:' in l.url) else l.url }}" target="_blank" rel="noopener noreferrer">{{ l.etiqueta or etiquetas[l.tipo] or 'Enlace' }}</a>
 					{% endfor %}
 				</div>
 				{% endif %}
