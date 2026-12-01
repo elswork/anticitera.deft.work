@@ -59,6 +59,7 @@
 - [blog](/blog.md)
 - [Ciudadanía Digital](/ciudadania.md)
 - [Iniciativa Ciudadana Europea .IA](/comite.md)
+- [Embajadores de Anticitera](/embajadores.md)
 - [Foro](/es/foro.md)
 - [Manifiesto](/manifiesto.md)
 - [findme](/findme.md)

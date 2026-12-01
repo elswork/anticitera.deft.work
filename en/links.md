@@ -1,5 +1,5 @@
 # Links Section
-Fecha: Tue Dec 01 2026 07:59:13 GMT+0000 (Coordinated Universal Time)
+Fecha: Tue Dec 01 2026 21:43:51 GMT+0000 (Coordinated Universal Time)
 URL: https://anticitera.deft.work/en/links/
 
 ---
@@ -11,8 +11,6 @@ Antikythera Links
 
 
 
-[- YouTube](https://youtu.be/1lidJfCEAI8)
-Enjoy the videos and music you love, upload original content, and share it all with friends, family, and the world on YouTube.
 
 
 
@@ -32,8 +30,6 @@ Enjoy the videos and music you love, upload original content, and share it all w
 
 
 
-[- YouTube](https://youtu.be/Ndi6pCrKOB8?si=9BgPM2knBjCllLSs)
-Enjoy the videos and music you love, upload original content, and share it all with friends, family, and the world on YouTube.
 
 
 
@@ -53,8 +49,12 @@ Enjoy the videos and music you love, upload original content, and share it all w
 
 
 
-[- YouTube](https://youtu.be/mPPQBbWpBkQ?si=ndqNKDNTR9EhMFoP)
-Enjoy the videos and music you love, upload original content, and share it all with friends, family, and the world on YouTube.
+
+
+
+
+
+
 
 
 
@@ -109,8 +109,6 @@ Descubierto en un barco hundido a comienzos del siglo XX, sigue sorprendiendo a 
 
 
 
-[- YouTube](https://youtu.be/AriKIdJTeak)
-Enjoy the videos and music you love, upload original content, and share it all with friends, family, and the world on YouTube.
 
 
 
@@ -130,8 +128,10 @@ Enjoy the videos and music you love, upload original content, and share it all w
 
 
 
-[- YouTube](https://youtu.be/PNA0f05zsC4)
-Enjoy the videos and music you love, upload original content, and share it all with friends, family, and the world on YouTube.
+
+
+
+
 
 
 
@@ -221,8 +221,6 @@ El equipo internacional de expertos que investiga el fabuloso artilugio acaba de
 
 
 
-[- YouTube](https://youtu.be/SWR4_OiTZdc?si=yn7ZqQhwmkgzo0Tp)
-Enjoy the videos and music you love, upload original content, and share it all with friends, family, and the world on YouTube.
 
 
 
@@ -242,8 +240,6 @@ Enjoy the videos and music you love, upload original content, and share it all w
 
 
 
-[- YouTube](https://youtu.be/ailRl_hUUEE)
-Enjoy the videos and music you love, upload original content, and share it all with friends, family, and the world on YouTube.
 
 
 
@@ -263,8 +259,12 @@ Enjoy the videos and music you love, upload original content, and share it all w
 
 
 
-[- YouTube](https://youtu.be/7NlBDeqgRIs)
-Enjoy the videos and music you love, upload original content, and share it all with friends, family, and the world on YouTube.
+
+
+
+
+
+
 
 
 
@@ -472,7 +472,7 @@ El equipo internacional de expertos que investiga el fabuloso artilugio acaba de
 ![Related image](https://www.latercera.com/resizer/v2/LNTX4CAJLZGAFJCQTL2EWO7STA.jpg?auth=9d190a9c367914860440827b4cabd17409892544b709bb1efa29e47eb3112d08&focal=600%2C315&width=800&height=450&quality=70)
 
 
-![Related image](https://www.latercera.com/resizer/v2/NRNNDB3MGVEZVFDC5PVL3IX37E.jpg?auth=6af94ab2ef42ed4dbca9a43342fad8a0338283f9ea279b082b48709d2252ce28&smart=true&width=100&height=56&quality=70)
+![Related image](https://www.latercera.com/resizer/v2/4M2I2WL66JA2JHZPO6DYMUQGBU.jpg?auth=25c041b68030642bed92d70026865c6f47f99affaa55af3d9f9ce8047cce5788&smart=true&width=100&height=56&quality=70)
 
 
 
@@ -523,8 +523,6 @@ Homero no deja indiferente a nadie, al igual que Pandora y su famosa caja, Zeus,
 
 
 
-[- YouTube](https://youtu.be/WN8uUl4rbkE)
-Enjoy the videos and music you love, upload original content, and share it all with friends, family, and the world on YouTube.
 
 
 
@@ -544,8 +542,6 @@ Enjoy the videos and music you love, upload original content, and share it all w
 
 
 
-[- YouTube](https://youtu.be/XmB8h_FDJCk)
-Enjoy the videos and music you love, upload original content, and share it all with friends, family, and the world on YouTube.
 
 
 
@@ -565,8 +561,12 @@ Enjoy the videos and music you love, upload original content, and share it all w
 
 
 
-[- YouTube](https://youtu.be/CIGZ54b3c1I)
-Enjoy the videos and music you love, upload original content, and share it all with friends, family, and the world on YouTube.
+
+
+
+
+
+
 
 
 
