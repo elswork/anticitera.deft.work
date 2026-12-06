@@ -10,15 +10,6 @@
 			"path": "../Archimedes"
 		},
 		{
-			"path": "../odisea.deft.work"
-		},
-		{
-			"path": "../homero.deft.work"
-		},
-		{
-			"path": "../union.deft.work"
-		},
-		{
 			"path": "../love.deft.work"
 		},
 		{
@@ -26,6 +17,12 @@
 		},
 		{
 			"path": "../antikythera"
+		},
+		{
+			"path": "../asal.deft.work"
+		},
+		{
+			"path": "../stocks.deft.work"
 		}
 	]
 }
