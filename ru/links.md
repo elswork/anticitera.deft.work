@@ -1,5 +1,5 @@
 # Раздел ссылок
-Fecha: Sun Dec 06 2026 23:00:51 GMT+0000 (Coordinated Universal Time)
+Fecha: Tue Dec 08 2026 22:35:50 GMT+0000 (Coordinated Universal Time)
 URL: https://anticitera.deft.work/ru/links/
 
 ---
@@ -472,7 +472,7 @@ El equipo internacional de expertos que investiga el fabuloso artilugio acaba de
 ![Imagen relacionada](https://www.latercera.com/resizer/v2/LNTX4CAJLZGAFJCQTL2EWO7STA.jpg?auth=9d190a9c367914860440827b4cabd17409892544b709bb1efa29e47eb3112d08&focal=600%2C315&width=800&height=450&quality=70)
 
 
-![Imagen relacionada](https://www.latercera.com/resizer/v2/634NNFUHMNA55IEKFB7AB54VJU.jpeg?auth=89552a389a79fcb98ea7a934da1260c2e644015d7a61684cf0948180d6953058&smart=true&width=100&height=56&quality=70)
+![Imagen relacionada](https://www.latercera.com/resizer/v2/MBUKUPBVQNABFAS6XOLMSAJ7FI.jpeg?auth=f5ef8d5e961da2b7ad8a93de0eb6da89ac29ce97c8c14ee3906f519ad86a3b31&smart=true&width=100&height=56&quality=70)
 
 
 
