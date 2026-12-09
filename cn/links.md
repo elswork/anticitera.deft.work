@@ -1,5 +1,5 @@
 # 链接部分
-Fecha: Tue Dec 08 2026 22:35:50 GMT+0000 (Coordinated Universal Time)
+Fecha: Wed Dec 09 2026 21:46:34 GMT+0000 (Coordinated Universal Time)
 URL: https://anticitera.deft.work/cn/links/
 
 ---
@@ -472,7 +472,7 @@ El equipo internacional de expertos que investiga el fabuloso artilugio acaba de
 ![相关图片](https://www.latercera.com/resizer/v2/LNTX4CAJLZGAFJCQTL2EWO7STA.jpg?auth=9d190a9c367914860440827b4cabd17409892544b709bb1efa29e47eb3112d08&focal=600%2C315&width=800&height=450&quality=70)
 
 
-![相关图片](https://www.latercera.com/resizer/v2/MBUKUPBVQNABFAS6XOLMSAJ7FI.jpeg?auth=f5ef8d5e961da2b7ad8a93de0eb6da89ac29ce97c8c14ee3906f519ad86a3b31&smart=true&width=100&height=56&quality=70)
+![相关图片](https://www.latercera.com/resizer/v2/MRRK5QN4MJGDVNH5N7CW2D5KW4.jpg?auth=24093b1144abb9b34b23b2066cf38238fae04f82aaba80378c5e5730c2cdcc3c&smart=true&width=100&height=56&quality=70)
 
 
 
@@ -544,8 +544,8 @@ Enjoy the videos and music you love, upload original content, and share it all w
 
 
 
-[- YouTube](https://youtu.be/XmB8h_FDJCk)
-Enjoy the videos and music you love, upload original content, and share it all with friends, family, and the world on YouTube.
+[IA y la antigua Grecia: ¿Sabías esto? 🏛️🤖](https://youtu.be/XmB8h_FDJCk)
+Descubre cómo la inteligencia artificial tiene sus raíces en la antigua Grecia, donde filósofos y científicos ya soñaban con máquinas capaces de pensar y act...
 
 
 
