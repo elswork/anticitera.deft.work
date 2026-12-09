@@ -35,7 +35,7 @@ flowchart TD
 - [x] **Casa de S.M. el Rey y S.M. la Reina** — Presentación institucional de la Decisión `C(2026) 7098`.
 - [ ] **Fundación Princesa de Asturias** y **Fundación Princesa de Girona** — *Ángulo:* innovación cívica europea, talento joven y soberanía tecnológica humanista.
 - [x] **Real Academia Española (RAE) — Proyecto LEIA** (*Lengua Española e Inteligencia Artificial*, Santiago Muñoz Machado / Asunción Gómez-Pérez) — *Ángulo:* más de 600 millones de hablantes de lenguas romances dicen **IA**, no *AI*; `.ia` protege el español en la arquitectura de nombres de Internet.
-- [ ] **Instituto Cervantes** (Luis García Montero) — *Ángulo:* proyección internacional del español en la era digital y movilización de ciudadanos europeos hispanohablantes en el exterior.
+- [x] **Instituto Cervantes** (Luis García Montero) — *Ángulo:* proyección internacional del español en la era digital y movilización de ciudadanos europeos hispanohablantes en el exterior.
 - [x] **AESIA** (*Agencia Española de Supervisión de la Inteligencia Artificial*, A Coruña — Ignasi Belda) — *Ángulo:* España alberga la primera agencia supervisora de IA de Europa; el Objetivo 3 (`.ia` con AI Act + eIDAS 2.0) es su complemento natural.
 - [ ] **Red.es (`Dominios .es`)**, **INCIBE** y **SEDIA** (*Secretaría de Estado de Digitalización e IA*) — *Ángulo:* ciberseguridad frente al fraude en dominios `.ai` sin jurisdicción europea y precedente técnico de gestión de ccTLD.
 - [ ] **AEPD** (*Agencia Española de Protección de Datos*) y **Defensor del Pueblo** (Ángel Gabilondo) — *Ángulo:* protección de derechos fundamentales y menores (Art. 16 TFUE reconocido en la Decisión).
@@ -59,7 +59,7 @@ flowchart TD
 | Entidad | Sede / Ámbito | Por qué es clave para `.IA` | Qué proponerles |
 | :--- | :--- | :--- | :--- |
 | **[x] EURid** | Bélgica (`.eu`) | Gestor oficial de `.eu` y `.ею` / `.ευ` (precedente jurídico directo de nuestra ICE). | Mesa de diálogo técnico sobre cómo se operaría `.ia` bajo el modelo `.eu`. |
-| **CENTR** | Bruselas (Pan-UE) | Agrupa a todos los registros nacionales europeos (`Red.es`, `AFNIC .fr`, `Registro.it`, `DENIC .de`, `DNS.PT`, `ICS-FORTH .gr`, `SIDN .nl`). | Presentar la iniciativa a su grupo de política regulatoria europea. |
+| **[x] CENTR** | Bruselas (Pan-UE) | Agrupa a todos los registros nacionales europeos (`Red.es`, `AFNIC .fr`, `Registro.it`, `DENIC .de`, `DNS.PT`, `ICS-FORTH .gr`, `SIDN .nl`). | Presentar la iniciativa a su grupo de política regulatoria europea. |
 | **Internet Society (ISOC Europe + Capítulos ES, FR, EL, PT, IT)** | Pan-UE | Gobernanza abierta y multi-stakeholder de Internet (ya contamos con Ibrahim Moussa, ISOC Chad). | Webinars conjuntos y difusión a socios europeos a partir de abril de 2027. |
 | **RIPE NCC** y **GÉANT** | Países Bajos / Pan-UE | Infraestructura técnica de redes académicas y direccionamiento en Europa. | Difusión técnica en foros de comunidad (`RIPE Labs`, boletines académicos). |
 | **W3C Europe (ERCIM)** | Francia / UE | Estándares web abiertos, credenciales verificables e identidad digital. | Sinergia con el Objetivo 3 (verificación criptográfica / eIDAS 2.0 en `.ia`). |
@@ -72,8 +72,8 @@ flowchart TD
 
 ### Fundaciones de Software Libre e Infraestructura Abierta
 - [x] **Linux Foundation Europe** (Gabriele Columbro) y **LF AI & Data**.
-- [ ] **Eclipse Foundation AISBL** (Mike Milinkovich / Gaël Blondelle — sede europea en Bruselas) — *Ángulo:* lideran los grupos de soberanía digital europea y cumplimiento abierto de regulaciones UE (CRA / AI Act).
-- [ ] **FSFE** (*Free Software Foundation Europe*) — *Ángulo:* «Public Money? Public Code!» e infraestructura digital pública europea no dependiente de jurisdicciones opacas.
+- [x] **Eclipse Foundation AISBL** (Mike Milinkovich / Gaël Blondelle — sede europea en Bruselas) — *Ángulo:* lideran los grupos de soberanía digital europea y cumplimiento abierto de regulaciones UE (CRA / AI Act).
+- [x] **FSFE** (*Free Software Foundation Europe*) — *Ángulo:* «Public Money? Public Code!» e infraestructura digital pública europea no dependiente de jurisdicciones opacas.
 - [ ] **NLnet Foundation** (Países Bajos — gestora de fondos **NGI / Next Generation Internet**) — *Ángulo:* financian protocolos abiertos de DNS, identidad y soberanía europea.
 - [ ] **Mozilla Foundation (Europa)** — *Ángulo:* campaña global por una *Trustworthy AI* (IA auditable y con etiqueta de confianza).
 - [ ] **Wikimedia Europe** (Bruselas) y **Wikimedia España / France / Italia / Deutschland** — *Ángulo:* protección del conocimiento libre y trazabilidad de fuentes frente a modelos opacos.
@@ -81,12 +81,12 @@ flowchart TD
 - [ ] **Framasoft** (Francia) y **European Alternatives (`european-alternatives.eu`)** — *Ángulo:* motores directos del movimiento ciudadano *BuyFromEU*.
 
 ### Centros de IA Abierta Europea y Supercomputación
-- [ ] **Barcelona Supercomputing Center (BSC-CNS)** — *Ángulo:* proyecto **ALIA** (modelos públicos de IA en español y lenguas cooficiales).
-- [ ] **ELLIS** (*European Laboratory for Learning and Intelligent Systems* — red de excelencia científica en IA en 14+ países europeos) y **CLAIRE** (*Confederation of Laboratories for AI Research in Europe*).
+- [x] **Barcelona Supercomputing Center (BSC-CNS)** — *Ángulo:* proyecto **ALIA** (modelos públicos de IA en español y lenguas cooficiales).
+- [x] **ELLIS** (*European Laboratory for Learning and Intelligent Systems* — red de excelencia científica en IA en 14+ países europeos) y [ ] **CLAIRE** (*Confederation of Laboratories for AI Research in Europe*).
 - [ ] **Hugging Face** (comunidad abierta franco-europea), **LAION** (Alemania — datasets abiertos) y **Gaia-X** (federación europea de datos).
 
 ### Organizaciones de Derechos Digitales y Transparencia
-- [ ] **EDRi** (*European Digital Rights*, Bruselas — red de 45+ ONG europeas de derechos digitales).
+- [x] **EDRi** (*European Digital Rights*, Bruselas — red de 45+ ONG europeas de derechos digitales).
 - [ ] **NOYB** (*None of Your Business*, Austria — fundada por Max Schrems).
 - [ ] **Chaos Computer Club (CCC)** (Alemania — clave absoluta para superar las `69.120` firmas de umbral alemán).
 - [ ] **La Quadrature du Net** (Francia), **Bits of Freedom** (Países Bajos), **Hermes Center** (Italia), **D3 — Defesa dos Direitos Digitais** (Portugal), **Homo Digitalis** (Grecia).
@@ -97,15 +97,15 @@ flowchart TD
 ## 4. Personajes Públicos, Científicos e Intelectuales a Contactar
 
 ### En España (Ciencia, Tecnología, Lengua y Cultura)
-1. [ ] **Mateo Valero** — Director del Barcelona Supercomputing Center (BSC-CNS). Autoridad máxima en soberanía computacional europea.
-2. [ ] **Nuria Oliver** — Directora de ELLIS Alicante, referente europea en IA centrada en las personas.
+1. [x] **Mateo Valero** — Director del Barcelona Supercomputing Center (BSC-CNS). Autoridad máxima en soberanía computacional europea.
+2. [x] **Nuria Oliver** — Directora de ELLIS Alicante, referente europea en IA centrada en las personas.
 3. [ ] **Carme Artigas** — Ex copresidenta del Órgano Consultivo de IA de la ONU y ex Secretaria de Estado de IA (impulsora del primer sandbox europeo del AI Act).
 4. [ ] **Chema Alonso** — Referente de ciberseguridad e IA con gran capacidad de amplificación mediática y técnica.
 5. [ ] **Asunción Gómez-Pérez** — Catedrática de IA en la UPM y académica de la RAE (puente perfecto entre ingeniería de IA y lengua española).
 6. [ ] **Ramón López de Mántaras** — Fundador del IIIA-CSIC, Premio Nacional de Investigación y voz crítica por una IA ética europea.
 7. [ ] **Bernardo Quintero** — Fundador de VirusTotal e impulsor del polo de ciberseguridad de Málaga (el ángulo de seguridad de dominios `.ia` frente a abusos en `.ai` es su terreno).
 8. [ ] **Simona Levi** (Xnet) y **Marta Peirano** (periodista y ensayista sobre poder tecnológico y soberanía infraestructural).
-9. [ ] **Luis García Montero** (Director del Instituto Cervantes) y **Irene Vallejo** (autora de *El infinito en un junco* — puente extraordinario con el mundo clásico griego, Alejandría/Anticitera y la cultura europea).
+9. [x] **Luis García Montero** (Director del Instituto Cervantes) y [ ] **Irene Vallejo** (autora de *El infinito en un junco* — puente extraordinario con el mundo clásico griego, Alejandría/Anticitera y la cultura europea).
 10. [ ] **Pau Gasol** (Gasol Foundation — protección de menores y bienestar digital) o **Antonio Banderas** (embajador cultural europeo muy vinculado a la innovación en Málaga).
 11. [x] **Jaime Gómez-Obregón** — Ingeniero e investigador de datos abiertos y transparencia pública.
 
@@ -145,7 +145,7 @@ flowchart TD
 ## 6. Redes Universitarias y Estudiantiles de los 27 Países
 
 - [ ] **ESN (*Erasmus Student Network*)** (Bruselas + +500 secciones locales en 40+ países) — jóvenes proeuropeos hiperconectados.
-- [ ] **ESU (*European Students' Union*)**, **CREUP** (España) y **RITSI** (*Reunión de Estudiantes de Ingenierías Técnicas y Superiores en Informática* — presencia directa en casi todas las facultades de informática de España).
+- [ ] **ESU (*European Students' Union*)**, [ ] **CREUP** (España) y [x] **RITSI** (*Reunión de Estudiantes de Ingenierías Técnicas y Superiores en Informática* — presencia directa en casi todas las facultades de informática de España).
 - [ ] **Alianzas de Universidades Europeas:** **CIVIS**, **UNA Europa**, **ARQUS**, **EUTOPIA**, **CHARM-EU** y **EELISA** (Alianza Europea de Ingeniería).
 - [ ] **Universidad Nacional y Capodistriaca de Atenas (NKUA)**, **NTUA (Politécnica de Atenas)** y **Universidad de Chipre** (foco simbólico Anticitera + umbral rápido).
 
