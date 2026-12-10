@@ -1,5 +1,5 @@
 # Официальные коммюнике и Блог | Антикитера .IA
-Fecha: Thu Dec 10 2026 11:55:29 GMT+0000 (Coordinated Universal Time)
+Fecha: Thu Dec 10 2026 12:11:54 GMT+0000 (Coordinated Universal Time)
 URL: https://anticitera.deft.work/ru/blog/
 
 ---
