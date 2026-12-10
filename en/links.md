@@ -1,5 +1,5 @@
 # Links Section
-Fecha: Thu Dec 10 2026 10:49:16 GMT+0000 (Coordinated Universal Time)
+Fecha: Thu Dec 10 2026 11:55:29 GMT+0000 (Coordinated Universal Time)
 URL: https://anticitera.deft.work/en/links/
 
 ---
@@ -12,7 +12,7 @@ Antikythera Links
 
 
 [- YouTube](https://youtu.be/1lidJfCEAI8)
-Enjoy the videos and music that you love, upload original content and share it all with friends, family and the world on YouTube.
+Enjoy the videos and music you love, upload original content, and share it all with friends, family, and the world on YouTube.
 
 
 
@@ -33,7 +33,7 @@ Enjoy the videos and music that you love, upload original content and share it a
 
 
 [- YouTube](https://youtu.be/Ndi6pCrKOB8?si=9BgPM2knBjCllLSs)
-Enjoy the videos and music that you love, upload original content and share it all with friends, family and the world on YouTube.
+Enjoy the videos and music you love, upload original content, and share it all with friends, family, and the world on YouTube.
 
 
 
@@ -54,7 +54,7 @@ Enjoy the videos and music that you love, upload original content and share it a
 
 
 [- YouTube](https://youtu.be/mPPQBbWpBkQ?si=ndqNKDNTR9EhMFoP)
-Enjoy the videos and music that you love, upload original content and share it all with friends, family and the world on YouTube.
+Enjoy the videos and music you love, upload original content, and share it all with friends, family, and the world on YouTube.
 
 
 
@@ -110,7 +110,7 @@ Descubierto en un barco hundido a comienzos del siglo XX, sigue sorprendiendo a 
 
 
 [- YouTube](https://youtu.be/AriKIdJTeak)
-Enjoy the videos and music that you love, upload original content and share it all with friends, family and the world on YouTube.
+Enjoy the videos and music you love, upload original content, and share it all with friends, family, and the world on YouTube.
 
 
 
@@ -131,7 +131,7 @@ Enjoy the videos and music that you love, upload original content and share it a
 
 
 [- YouTube](https://youtu.be/PNA0f05zsC4)
-Enjoy the videos and music that you love, upload original content and share it all with friends, family and the world on YouTube.
+Enjoy the videos and music you love, upload original content, and share it all with friends, family, and the world on YouTube.
 
 
 
@@ -222,7 +222,7 @@ El equipo internacional de expertos que investiga el fabuloso artilugio acaba de
 
 
 [- YouTube](https://youtu.be/SWR4_OiTZdc?si=yn7ZqQhwmkgzo0Tp)
-Enjoy the videos and music that you love, upload original content and share it all with friends, family and the world on YouTube.
+Enjoy the videos and music you love, upload original content, and share it all with friends, family, and the world on YouTube.
 
 
 
@@ -243,7 +243,7 @@ Enjoy the videos and music that you love, upload original content and share it a
 
 
 [- YouTube](https://youtu.be/ailRl_hUUEE)
-Enjoy the videos and music that you love, upload original content and share it all with friends, family and the world on YouTube.
+Enjoy the videos and music you love, upload original content, and share it all with friends, family, and the world on YouTube.
 
 
 
@@ -264,7 +264,7 @@ Enjoy the videos and music that you love, upload original content and share it a
 
 
 [- YouTube](https://youtu.be/7NlBDeqgRIs)
-Enjoy the videos and music that you love, upload original content and share it all with friends, family and the world on YouTube.
+Enjoy the videos and music you love, upload original content, and share it all with friends, family, and the world on YouTube.
 
 
 
@@ -472,7 +472,7 @@ El equipo internacional de expertos que investiga el fabuloso artilugio acaba de
 ![Related image](https://www.latercera.com/resizer/v2/LNTX4CAJLZGAFJCQTL2EWO7STA.jpg?auth=9d190a9c367914860440827b4cabd17409892544b709bb1efa29e47eb3112d08&focal=600%2C315&width=800&height=450&quality=70)
 
 
-![Related image](https://www.latercera.com/resizer/v2/JEPFGURLEFHJXKPDTTL2TDCKDU.jpg?auth=3912dcf4cb94064d7823df1c8a684ade4cfed00e5ee1ab75dc45fff01524d2d5&smart=true&width=100&height=56&quality=70)
+![Related image](https://www.latercera.com/resizer/v2/KAYSV7RT6RH6NOWLUUWFHOGKDA.jpg?auth=83d33b43fa667288fdef1c75f5d340868af38a71a81a93aaac50641e7a9f5fb7&smart=true&width=100&height=56&quality=70)
 
 
 
@@ -524,7 +524,7 @@ Homero no deja indiferente a nadie, al igual que Pandora y su famosa caja, Zeus,
 
 
 [- YouTube](https://youtu.be/WN8uUl4rbkE)
-Enjoy the videos and music that you love, upload original content and share it all with friends, family and the world on YouTube.
+Enjoy the videos and music you love, upload original content, and share it all with friends, family, and the world on YouTube.
 
 
 
@@ -545,7 +545,7 @@ Enjoy the videos and music that you love, upload original content and share it a
 
 
 [- YouTube](https://youtu.be/XmB8h_FDJCk)
-Enjoy the videos and music that you love, upload original content and share it all with friends, family and the world on YouTube.
+Enjoy the videos and music you love, upload original content, and share it all with friends, family, and the world on YouTube.
 
 
 
@@ -566,7 +566,7 @@ Enjoy the videos and music that you love, upload original content and share it a
 
 
 [- YouTube](https://youtu.be/CIGZ54b3c1I)
-Enjoy the videos and music that you love, upload original content and share it all with friends, family and the world on YouTube.
+Enjoy the videos and music you love, upload original content, and share it all with friends, family, and the world on YouTube.
 
 
 

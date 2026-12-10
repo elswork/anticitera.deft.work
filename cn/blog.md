@@ -1,5 +1,5 @@
 # 官方公报与博客 | 安提基特拉 .IA
-Fecha: Thu Dec 10 2026 10:49:16 GMT+0000 (Coordinated Universal Time)
+Fecha: Thu Dec 10 2026 11:55:29 GMT+0000 (Coordinated Universal Time)
 URL: https://anticitera.deft.work/cn/blog/
 
 ---
