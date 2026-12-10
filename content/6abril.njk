@@ -3,7 +3,7 @@ permalink: /6abril/index.html
 eleventyExcludeFromCollections: true
 ---
 <!doctype html>
-<html lang="es" id="htmlRoot" data-theme="dark">
+<html lang="es" id="htmlRoot" data-theme="light">
 <head>
 	<meta charset="utf-8">
 	<meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -11,7 +11,7 @@ eleventyExcludeFromCollections: true
 		(function() {
 			try {
 				var saved = localStorage.getItem('ice6AbrilTheme');
-				var theme = saved || (window.matchMedia && window.matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark');
+				var theme = saved || 'light';
 				document.documentElement.setAttribute('data-theme', theme);
 			} catch(e) {}
 		})();
