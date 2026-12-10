@@ -5741,8 +5741,7 @@ document.addEventListener("DOMContentLoaded", () => {
     const themeToggleIcon = document.getElementById("themeToggleIcon");
     const themeToggleLabel = document.getElementById("themeToggleLabel");
 
-    let currentTheme = localStorage.getItem("ice6AbrilTheme") ||
-        (window.matchMedia && window.matchMedia("(prefers-color-scheme: light)").matches ? "light" : "dark");
+    let currentTheme = localStorage.getItem("ice6AbrilTheme") || "light";
 
     function updateThemeToggleUI() {
         const texts = dictionary[currentLang] || dictionary.es;
