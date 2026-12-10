@@ -1,5 +1,5 @@
-# Proyecto .IA Isla Anticitera
-Fecha: Wed Dec 09 2026 21:46:34 GMT+0000 (Coordinated Universal Time)
+# Sobre el Proyecto .IA Isla Anticitera | ECI(2026)000012
+Fecha: Thu Dec 10 2026 10:49:16 GMT+0000 (Coordinated Universal Time)
 URL: https://anticitera.deft.work/about/
 
 ---
@@ -7,186 +7,122 @@ URL: https://anticitera.deft.work/about/
 Proyecto .IA Isla Anticitera [#](#proyecto-ia-isla-anticitera)
 
 
-Este repositorio contiene documentos, recursos y material de referencia relacionados con el proyecto de promoción del Dominio de Nivel Superior de Código de País (ccTLD) .IA, asociado al territorio de Isla de Anticitera. El proyecto busca establecer un nuevo dominio de internet y rendir homenaje al mecanismo de Anticitera, símbolo de los orígenes de la Inteligencia Artificial y la innovación tecnológica.
+El Proyecto .IA Isla Anticitera es una iniciativa ciudadana europea independiente que impulsa la creación del Dominio de Nivel Superior .IA asociado al histórico territorio de la Isla de Anticitera (Grecia) y administrado bajo principios democráticos como bien público europeo.
 
 
-Objetivos del Proyecto [#](#objetivos-del-proyecto)
+Frente a sus costas se descubrió el Mecanismo de Anticitera (c. 150–100 a.C.), reconocido universalmente como la primera computadora mecánica y analógica de la humanidad. Vincular el dominio .IA a este enclave une dos milenios de patrimonio científico europeo con la gobernanza ética de la Inteligencia Aumentada.
 
 
 
-* Promover la creación y adopción del Dominio de Nivel Superior de Código de País (ccTLD) .IA.
+Hitos Institucionales (2022 – 2027) [#](#hitos-institucionales-2022-2027)
 
 
-* Destacar la importancia histórica y cultural del Mecanismo de Anticitera.
 
+* Origen de la Tesis (2022–2023): Publicación de los primeros ensayos sobre la anomalía lingüística y geopolítica del dominio .AI (bajo jurisdicción de Anguila) frente a la ausencia de un dominio .IA que represente al español, francés, italiano, portugués, rumano y a una visión humanista de la inteligencia tecnológica.
 
-* Fomentar la colaboración y el networking para apoyar la iniciativa.
 
+* Constitución del Comité Europeo (2025–2026): Articulación de un comité ciudadano multinacional integrado por representantes de 7 Estados miembros de la Unión Europea (España, Francia, Portugal, Grecia, Chipre, Croacia y Hungría).
 
 
-Cómo Contribuir [#](#como-contribuir)
+* Admisión Oficial en Estrasburgo — ECI(2026)000012 (Octubre 2026): Mediante la Decisión de Ejecución C(2026) 7098 final, la Comisión Europea registró formalmente nuestra Iniciativa Ciudadana Europea «Creación del Distrito Digital Europeo (.IA) para la Gobernanza de la IA Soberana», reconociendo la competencia jurídica de la Unión sobre esta infraestructura digital.
 
 
+* Apertura de la Urna Electrónica Europea (6 de Abril de 2027): Inicio oficial del periodo reglamentario de 12 meses para reunir hasta 1.000.000 de firmas verificadas en toda la Unión Europea.
 
-* 
-Participación en la Comunidad: Únase a nuestra [Lista de 📧 Correo](https://docs.google.com/forms/d/e/1FAIpQLSeptFS3-XMVTeBFQzDEl1O55hkXhtOgYmMSEfpLLJk11UZEOA/viewform?usp=sf_link) y participe en discusiones y planificaciones.
 
 
 
+Ecosistema del Proyecto [#](#ecosistema-del-proyecto)
 
 
-* 
-Colaboraciones Estratégicas: Establezca contactos y relaciones con entidades interesadas.
 
+* [Campaña Oficial 6 de Abril · ECI(2026)000012](https://anticitera.deft.work/6abril.md): Dossier jurídico completo en las 24 lenguas oficiales de la UE, cuenta atrás y registro en la Lista de Pioneros Día 1.
 
 
+* [Libro Interactivo «La Odisea de la .IA»](https://odisea.deft.work): Crónica documental en 9 idiomas con audiolibro neuronal sincronizado palabra a palabra y ediciones abiertas en EPUB y PDF.
 
 
-* 
-Difusión y Promoción: Ayude a difundir la idea compartiéndola en redes sociales y otros canales.
+* [Portal de Reserva de Dominios .IA](https://dominio.deft.work): Registro comunitario de interés para futuros nombres bajo el espacio .IA.
 
 
+* [Embajadores de Anticitera](https://anticitera.deft.work/embajadores.md): Red internacional de académicos, ingenieros y defensores de la gobernanza abierta de Internet.
 
-* [Facebook](https://www.facebook.com/sharer/sharer.php?u=https://anticitera.deft.work) [X/Twitter](https://twitter.com/intent/tweet?url=https://anticitera.deft.work&text=.IA%20Isla%20Anticitera) [LinkedIn](https://www.linkedin.com/shareArticle?mini=true&url=https://anticitera.deft.work&title=.IA%20Isla%20Anticitera&summary=Descripci%C3%B3n%20personalizada) [WhatsApp](https://api.whatsapp.com/send?text=https://anticitera.deft.work)
 
+* [Manifiesto de Anticitera](https://anticitera.deft.work/manifiesto.md) y [Ciudadanía Digital](https://anticitera.deft.work/ciudadania.md).
 
 
+* [Boletín Oficial y Comité](https://anticitera.deft.work/comite.md) · [Comunidad en Telegram](https://t.me/+oAeZGMsePDg2ZDI0).
 
 
 
 
-Enlaces Importantes [#](#enlaces-importantes)
+Prensa, Entrevistas y Artículos Fundacionales [#](#prensa-entrevistas-y-articulos-fundacionales)
 
 
+Artículos de origen (Eloy López Sánchez) [#](#articulos-de-origen-eloy-lopez-sanchez)
 
-* [OpenAI GPTs Anticitera](https://chat.openai.com/g/g-fnpHOClUW-anticitera) es el 🤖 asistente que me ayuda en este proyecto.
 
 
-* [Reserva tu Dominio .IA](https://docs.google.com/forms/d/e/1FAIpQLScj1paIvOUbqugD76fKncZ65ZOqL-f5bILycZComuxKhJeRPg/viewform?usp=sf_link) 📄 formulario de reservas.
+* [Isla Anticitera — Cuna de la Inteligencia Artificial (2022)](https://deft.work/blog/2022/09/16/isla-anticitera-cuna-de-la-inteligencia-artificial/)
 
 
-* [✍️ Lista Oficial de Reservas](https://docs.google.com/spreadsheets/d/1y-aLEKfQySJeDgZd4QeHa57G9P9Pp4mqWhLJSqxcB0o/edit?usp=sharing)
+* [Isla Anticitera: ¿El futuro de la Inteligencia Artificial? (2023)](https://deft.work/blog/2023/04/03/isla-anticitera-el-futuro-de-la-inteligencia-artificial/)
 
 
-* [Tabla de Personas y Organizaciones](https://docs.google.com/spreadsheets/d/1-6lBWrMexLKKDpfI2u8zKnvit3mXeZT9Zs6ngZk4glI/edit?usp=sharing)
+* [Reserva comunitaria del dominio .IA (2023)](https://deft.work/blog/2023/04/13/isla-anticitera-no-esperes-m%C3%A1s-reserva-ahora-tu-dominio-.ia/)
 
 
-* [Solicitemos la Creación del Nuevo Dominio de Nivel Superior ccTLD .IA](https://chng.it/hqCyzBpwgW) Propuesta en Change.org
 
+Medios, entrevistas y podcasts [#](#medios-entrevistas-y-podcasts)
 
-* [Impulsando la Innovación y la Herencia Cultural con el Dominio .IA de la Isla de Anticitera](https://citizens-initiative-forum.europa.eu/discuss/idea/impulsando-la-innovacion-y-la-herencia-cultural-con-el-dominio-ia-de-la-isla-de_es) Propuesta en Foro de la Iniciativa Ciudadana Europea.
 
 
-* [Propuesta para Crear Dominio .IA](https://futureu.europa.eu/processes/Digital/f/15/proposals/27592?locale=es) Propuesta en la plataforma Europea Futureu.
+* Un informático en el lado del mal (Chema Alonso):
 
+* [El proyecto del Country-Code Top-Level-Domain .IA para la Isla Anticitera](https://www.elladodelmal.com/2023/12/el-proyecto-del-country-code-top-level.html)
 
-* [Suscripción a la Lista de 📧 Correo](https://docs.google.com/forms/d/e/1FAIpQLSeptFS3-XMVTeBFQzDEl1O55hkXhtOgYmMSEfpLLJk11UZEOA/viewform?usp=sf_link) prometemos no compartir vuestro correo, no enviar publicidad, ni enviar demasiados correos.
 
+* [Apoya la petición del Proyecto de Anticitera a la Unión Europea](https://www.elladodelmal.com/2024/02/apoya-la-peticion-del-proyecto-de.html)
 
 
-Estructura del Repositorio [#](#estructura-del-repositorio)
+* [Entrevista a Eloy López Sánchez, impulsor del dominio .IA de la Isla de Anticitera](https://www.elladodelmal.com/2024/06/entrevista-eloy-lopez-sanchez-impulsor.html)
 
 
 
-* 
-Posts: Artículos y entradas de blog que promueven la iniciativa del Dominio de Nivel Superior de Código de País (ccTLD) .IA.
 
 
 
+* OpenExpo Europe: [Un nuevo amanecer para la .IA: El Dominio .IA](https://openexpoeurope.com/es/un-nuevo-amanecer-para-la-ia-el-dominio-ia/)
 
 
-* 
-_site: Directorios relacionados con la configuración y estructura del sitio web del proyecto.
+* Bit Life Media: [Un nuevo paradigma para la IA: el potencial del ccTLD .IA](https://bitlifemedia.com/2024/03/un-nuevo-paradigma-para-la-ia-el-potencial-del-cctld-ia/)
 
 
+* MyPublicImpact: [El Proyecto .IA Anticitera como Puente entre Épocas](https://mypublicimpact.com/2024/02/02/el-proyecto-ia-anticitera-como-puente-entre-epocas-entrevista-con-eloy-lopez-sanchez/)
 
 
+* Hack by Security: [Entrevista a Eloy López](https://www.hackbysecurity.com/blog/entrevista-a-eloy-lopez)
 
-* 
-Origen: Los siguientes enlaces detallan la historia y relevancia de la Isla de Anticitera y su relación con la Inteligencia Artificial.
 
+* Cosas de Hackers (Vídeo): [Eloy López y el Domain Hack .IA de Isla Anticitera](https://www.youtube.com/live/AriKIdJTeak)
 
 
-* [Isla Anticitera - Cuna de la Inteligencia Artificial](https://deft.work/blog/2022/09/16/isla-anticitera-cuna-de-la-inteligencia-artificial/)
+* Día Zero por Capa8 (Podcast): [Anticitera: la conexión entre la historia y la innovación](https://open.spotify.com/episode/4xM1ANXTokj1RdTU9QmIFB) · [Ver todos los episodios en Podcasts](https://anticitera.deft.work/podcasts.md)
 
 
-* [Isla Anticitera: ¿El futuro de la Inteligencia Artificial?](https://deft.work/blog/2023/04/03/isla-anticitera-el-futuro-de-la-inteligencia-artificial/)
 
 
-* [Isla Anticitera - No esperes más, reserva ahora tu dominio .IA](https://deft.work/blog/2023/04/13/isla-anticitera-no-esperes-m%C3%A1s-reserva-ahora-tu-dominio-.ia/)
+Transparencia y Apoyo Independiente [#](#transparencia-y-apoyo-independiente)
 
 
+Esta iniciativa se mantiene de forma independiente, abierta y sin financiación de grandes corporaciones tecnológicas. El código fuente de este portal es público en [GitHub (elswork/anticitera.deft.work)](https://github.com/elswork/anticitera.deft.work).
 
 
+Si deseas respaldar el mantenimiento técnico y documental del proyecto de forma voluntaria:
 
 
-* 
-Otros: Otros enlaces
 
+* [GitHub Sponsors (@elswork)](https://github.com/sponsors/elswork) · [Donación vía PayPal](https://www.paypal.com/donate/?business=LFKA5YRJAFYR6&no_recurring=0&item_name=Donaci%C3%B3n+para+C%C3%B3digo+Abierto¤cy_code=EUR)
 
 
-* [Un informático en el lado del mal: El proyecto del Country-Code Top-Level-Domain .IA para la Isla Anticitera](https://www.elladodelmal.com/2023/12/el-proyecto-del-country-code-top-level.html?m=1)
-
-
-* [Un informático en el lado del mal: Apoya la petición del Proyecto de Anticitera a la Unión Europea](https://www.elladodelmal.com/2024/02/apoya-la-peticion-del-proyecto-de.html)
-
-
-* [Un informático en el lado del mal: Entrevista a Eloy López Sánchez, impulsor del dominio .IA de la "Isla de Anticitera"](https://www.elladodelmal.com/2024/06/entrevista-eloy-lopez-sanchez-impulsor.html)
-
-
-* [Descubriendo Anticitera: El Puente entre la Historia y el Futuro de la IA](https://elswork.wordpress.com/2023/12/03/descubriendo-anticitera-el-puente-entre-la-historia-y-el-futuro-de-la-ia/)
-
-
-* [Entrevista MyPublicImpact - El Proyecto .IA Anticitera como Puente entre Épocas](https://mypublicimpact.com/2024/02/02/el-proyecto-ia-anticitera-como-puente-entre-epocas-entrevista-con-eloy-lopez-sanchez/)
-
-
-* [Bit Life Media - Un nuevo paradigma para la IA: el potencial del ccTLD .IA](https://bitlifemedia.com/2024/03/un-nuevo-paradigma-para-la-ia-el-potencial-del-cctld-ia/)
-
-
-* [OpenExpo Europe - Un nuevo amanecer para la .IA: El Dominio .IA](https://openexpoeurope.com/es/un-nuevo-amanecer-para-la-ia-el-dominio-ia/)
-
-
-* [Día Zero por Capa8 - Anticitera la conexión entre la historia y la innovación con Eloy Lopéz](https://open.spotify.com/episode/4xM1ANXTokj1RdTU9QmIFB?go=1&sp_cid=66afdca16c3716c81e696097aeb7df6b&utm_source=embed_player_p&utm_medium=desktop&nd=1&dlsi=8b3675c242d54d2b)
-
-
-* [Entrevista CosasdeHackers - Eloy López y el DOMAIN HACK .IA de ISLA ANTICITERA](https://www.youtube.com/live/AriKIdJTeak?si=g1KsUQkfZrWh2DoS)
-
-
-* [Entrevista Hack by Security](https://www.hackbysecurity.com/blog/entrevista-a-eloy-lopez)
-
-
-
-
-
-
-
-[¡Patrocíname!](https://github.com/sponsors/elswork) Juntos seremos imparables.
-
-
-Otras formas de financiarme:
-
-
-[![GitHub Sponsors](https://img.shields.io/github/sponsors/elswork)](https://github.com/sponsors/elswork) [![Donar PayPal](https://img.shields.io/badge/Donar-PayPal-green.svg)](https://www.paypal.com/donate/?business=LFKA5YRJAFYR6&no_recurring=0&item_name=Donaci%C3%B3n+para+C%C3%B3digo+Abierto¤cy_code=EUR) [#](#)
-
-
-Donar con Bitcoin (BTC):
-
-
-bc1qfxsxxcr2akh2l26m6am0vpwwkhnsua04lmgfef
-
-
-[Ver en Blockchain.com](https://www.blockchain.com/btc/address/bc1qfxsxxcr2akh2l26m6am0vpwwkhnsua04lmgfef)
-
-
-
-Donar con Ethereum (ETH):
-
-
-0x186b91982CbB6450Af5Ab6F32edf074dFCE8771c
-
-
-[Ver en Etherscan](https://etherscan.io/address/0x186b91982CbB6450Af5Ab6F32edf074dFCE8771c)
-
-
-
-Ten en cuenta que las donaciones son voluntarias y no son reembolsables. ¡Gracias por tu generosidad!
+* BTC: bc1qfxsxxcr2akh2l26m6am0vpwwkhnsua04lmgfef · ETH: 0x186b91982CbB6450Af5Ab6F32edf074dFCE8771c

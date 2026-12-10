@@ -1,5 +1,5 @@
-# Ciudadanía Digital
-Fecha: Wed Dec 09 2026 21:46:34 GMT+0000 (Coordinated Universal Time)
+# Ciudadanía Digital | Nación Digital Anticitera
+Fecha: Thu Dec 10 2026 10:49:16 GMT+0000 (Coordinated Universal Time)
 URL: https://anticitera.deft.work/ciudadania/
 
 ---
@@ -7,114 +7,90 @@ URL: https://anticitera.deft.work/ciudadania/
 Ciudadanía Digital de Anticitera [#](#ciudadania-digital-de-anticitera)
 
 
-![Pasaporte Digital](https://anticitera.deft.work/img/anticitera-header.webp)
+![Mecanismo e Identidad de Anticitera](https://anticitera.deft.work/img/anticitera-header.webp)
 
 
 
-"Ser ciudadano de Anticitera no se define por dónde naciste, sino por lo que creas."
+"Ser ciudadano de Anticitera no se define por dónde naciste, sino por lo que construyes y defiendes en común."
 
 
 
 
 
-¿Qué es la Ciudadanía Anticitera? [#](#que-es-la-ciudadania-anticitera)
+¿Qué es la Ciudadanía de Anticitera? [#](#que-es-la-ciudadania-de-anticitera)
 
 
-La ciudadanía en nuestra Nación Digital no es un documento burocrático; es una llave criptográfica y un pacto de colaboración. Representa tu pertenencia a la Alianza Algorítmica y tu compromiso con la preservación del conocimiento y la ética digital.
+La ciudadanía en nuestra Nación Digital no es un trámite burocrático cerrado; es un pacto cívico de colaboración abierta. Representa tu pertenencia a una comunidad internacional comprometida con la soberanía cognitiva, el software libre, la preservación del conocimiento y la gobernanza democrática del dominio .IA.
 
 
-No somos un club exclusivo. Somos una red abierta de nodos pensantes.
+No somos un club exclusivo: somos una red abierta de ingenieros, humanistas, juristas, divulgadores y ciudadanos de a pie.
 
 
-Derechos y Responsabilidades [#](#derechos-y-responsabilidades)
 
+Derechos y Compromisos en el Ecosistema [#](#derechos-y-compromisos-en-el-ecosistema)
 
-Como ciudadano, adquieres derechos fundamentales en nuestro ecosistema (futuro DAO):
 
+Como miembro activo de la comunidad adquieres voz directa en nuestra red colaborativa:
 
 
-* Voz y Voto: Participación en las decisiones de gobernanza del proyecto.
 
+* Voz y Deliberación: Participación en las propuestas estratégicas, técnicas y culturales del proyecto.
 
-* Identidad Soberana: Tu perfil y tus contribuciones te pertenecen, asegurados por criptografía.
 
+* Identidad Abierta: Reconocimiento público de tus aportaciones en nuestros repositorios, crónicas y red de nodos.
 
-* Acceso al Núcleo: Prioridad en el acceso a herramientas experimentales y repositorios profundos.
 
+* Acceso Temprano: Participación prioritaria en herramientas abiertas del ecosistema (como el motor Homero, el oráculo Prometeo o los grupos de trabajo rumbo al 6 de Abril de 2027).
 
 
-A cambio, esperamo:
 
+A cambio, esperamos tres principios básicos:
 
 
-* Contribución: Código, arte, filosofía o divulgación.
 
+* Contribución: Código, investigación jurídica, arte, traducción, filosofía o divulgación ciudadana.
 
-* Respeto: Mantener el Código de Conducta.
 
+* Respeto: Cumplir nuestro Código de Conducta y mantener un debate constructivo.
 
-* Defensa: Proteger la integridad del conocimiento libre.
 
+* Defensa del Bien Común: Proteger la integridad del conocimiento libre frente a la captura monopolística.
 
 
-¿Cómo convertirme en Ciudadano? [#](#como-convertirme-en-ciudadano)
 
 
-Actualmente, estamos en la Fase 0 (Génesis). La ciudadanía se otorga por mérito y participación activa.
+Tres Formas de Incorporarte Hoy [#](#tres-formas-de-incorporarte-hoy)
 
 
-Pasos para la Naturalización Digital: [#](#pasos-para-la-naturalizacion-digital)
+Según tu perfil y disponibilidad, puedes sumarte por cualquiera de estas vías:
 
 
 
-* 
-Explora: Lee nuestro [Manifiesto](https://anticitera.deft.work/manifiesto.md).
+* Lista de Pioneros Día 1 (Ciudadanía Europea): Si eres ciudadano con derecho a firma en la Unión Europea, regístrate en la [Campaña Oficial del 6 de Abril](https://anticitera.deft.work/6abril.md) o en el [Boletín del Comité](https://anticitera.deft.work/comite.md) para recibir el aviso de apertura de la urna electrónica oficial de ECI(2026)000012.
 
 
+* Red de Embajadores: Si deseas representar públicamente la iniciativa desde tu país, universidad o sector profesional, conoce a nuestros [Embajadores de Anticitera](https://anticitera.deft.work/embajadores.md).
 
 
+* Nodo Colaborador (Código y Documentación):
 
-* 
-Contribuye: Visita nuestra [Guía de Contribución](https://anticitera.deft.work/CONTRIBUTING.md) y realiza tu primer Pull Request o abre un Issue relevante.
+* Lee nuestro [Manifiesto de Anticitera](https://anticitera.deft.work/manifiesto.md).
 
 
+* Abre una propuesta o solicitud de nodo colaborador en nuestro repositorio público: [Iniciar Solicitud en GitHub ↗](https://github.com/elswork/anticitera.deft.work/issues/new?title=Solicitud%20de%20Ciudadania%20%5BNODO%5D&body=%23%20Solicitud%20de%20Nodo%20Colaborador%0A%0A**Nombre%20o%20Alias:**%20%5BInserta%20tu%20nombre%5D%0A**%C3%81rea%20Principal:**%20(Ingenier%C3%ADa%20%2F%20Derecho%20%2F%20Filosof%C3%ADa%20%2F%20Divulgaci%C3%B3n%20%2F%20Arte)%0A**Compromiso:**%20He%20le%C3%ADdo%20el%20Manifiesto%20y%20acepto%20el%20C%C3%B3digo%20de%20Conducta.%0A%0A---%0A*Aportaci%C3%B3n%20propuesta:*%20(Describe%20brevemente%20c%C3%B3mo%20te%20gustar%C3%ADa%20colaborar)).
 
 
 
-* 
-Solicita: [INICIAR PROTOCOLO DE CIUDADANÍA](https://github.com/elswork/anticitera.deft.work/issues/new?title=Solicitud%20de%20Ciudadania%20%5BGENESIS%5D&body=%23%20Solicitud%20de%20Ciudadan%C3%ADa%20Digital%0A%0A**Nombre%20o%20Alias:**%20%5BInserta%20tu%20nombre%5D%0A**Rol%20Principal:**%20(Dev%20%2F%20Filosof%C3%ADa%20%2F%20Arte%20%2F%20Historia)%0A**Juramento:**%20He%20le%C3%ADdo%20el%20Manifiesto%20y%20acepto%20el%20C%C3%B3digo%20de%20Conducta.%0A%0A---%0A*M%C3%A9rito:*%20(Describe%20brevemente%20tu%20primera%20contribuci%C3%B3n))
 
 
 
-Nota: Al hacer clic, se abrirá una plantilla de Issue en GitHub.
 
-
-
-
-
-
-
-
-
-Estructura del Pasaporte (Preview) [#](#estructura-del-pasaporte-preview)
+Esquema Técnico de Identidad Soberana (DID Preview) [#](#esquema-tecnico-de-identidad-soberana-did-preview)
 
 
 {
-  "citizend_id": "did:antikythera:node:12345...",
-  "genesis_block": "83e6fbf5aa239b24dbf...",
-  "roles": ["contributor", "philosophical_node"],
-  "reputation": {
-    "code": 150,
-    "ethics": 300
-  }
+  "citizen_id": "did:antikythera:node:eu-eci-2026-000012",
+  "protocol": "Antikythera Sovereign Identity v2",
+  "roles": ["pioneer", "contributor"],
+  "principles": ["cognitive_sovereignty", "open_knowledge", "augmented_intelligence"]
 }
-
-
-ESTADO ACTUAL: Registro Abierto (Beta).
-POBLACIÓN ACTUAL: 2 (Arquímedes, El Fundador) + Contribuidores
-
-
-
-
-
-[Explorar el Código en GitHub](https://github.com/elswork/anticitera.deft.work)

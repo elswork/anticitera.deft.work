@@ -1,5 +1,5 @@
 # Раздел ссылок
-Fecha: Wed Dec 09 2026 21:46:34 GMT+0000 (Coordinated Universal Time)
+Fecha: Thu Dec 10 2026 10:49:16 GMT+0000 (Coordinated Universal Time)
 URL: https://anticitera.deft.work/ru/links/
 
 ---
@@ -12,7 +12,7 @@ URL: https://anticitera.deft.work/ru/links/
 
 
 [- YouTube](https://youtu.be/1lidJfCEAI8)
-Enjoy the videos and music you love, upload original content, and share it all with friends, family, and the world on YouTube.
+Enjoy the videos and music that you love, upload original content and share it all with friends, family and the world on YouTube.
 
 
 
@@ -33,7 +33,7 @@ Enjoy the videos and music you love, upload original content, and share it all w
 
 
 [- YouTube](https://youtu.be/Ndi6pCrKOB8?si=9BgPM2knBjCllLSs)
-Enjoy the videos and music you love, upload original content, and share it all with friends, family, and the world on YouTube.
+Enjoy the videos and music that you love, upload original content and share it all with friends, family and the world on YouTube.
 
 
 
@@ -54,7 +54,7 @@ Enjoy the videos and music you love, upload original content, and share it all w
 
 
 [- YouTube](https://youtu.be/mPPQBbWpBkQ?si=ndqNKDNTR9EhMFoP)
-Enjoy the videos and music you love, upload original content, and share it all with friends, family, and the world on YouTube.
+Enjoy the videos and music that you love, upload original content and share it all with friends, family and the world on YouTube.
 
 
 
@@ -110,7 +110,7 @@ Descubierto en un barco hundido a comienzos del siglo XX, sigue sorprendiendo a 
 
 
 [- YouTube](https://youtu.be/AriKIdJTeak)
-Enjoy the videos and music you love, upload original content, and share it all with friends, family, and the world on YouTube.
+Enjoy the videos and music that you love, upload original content and share it all with friends, family and the world on YouTube.
 
 
 
@@ -131,7 +131,7 @@ Enjoy the videos and music you love, upload original content, and share it all w
 
 
 [- YouTube](https://youtu.be/PNA0f05zsC4)
-Enjoy the videos and music you love, upload original content, and share it all with friends, family, and the world on YouTube.
+Enjoy the videos and music that you love, upload original content and share it all with friends, family and the world on YouTube.
 
 
 
@@ -222,7 +222,7 @@ El equipo internacional de expertos que investiga el fabuloso artilugio acaba de
 
 
 [- YouTube](https://youtu.be/SWR4_OiTZdc?si=yn7ZqQhwmkgzo0Tp)
-Enjoy the videos and music you love, upload original content, and share it all with friends, family, and the world on YouTube.
+Enjoy the videos and music that you love, upload original content and share it all with friends, family and the world on YouTube.
 
 
 
@@ -243,7 +243,7 @@ Enjoy the videos and music you love, upload original content, and share it all w
 
 
 [- YouTube](https://youtu.be/ailRl_hUUEE)
-Enjoy the videos and music you love, upload original content, and share it all with friends, family, and the world on YouTube.
+Enjoy the videos and music that you love, upload original content and share it all with friends, family and the world on YouTube.
 
 
 
@@ -264,7 +264,7 @@ Enjoy the videos and music you love, upload original content, and share it all w
 
 
 [- YouTube](https://youtu.be/7NlBDeqgRIs)
-Enjoy the videos and music you love, upload original content, and share it all with friends, family, and the world on YouTube.
+Enjoy the videos and music that you love, upload original content and share it all with friends, family and the world on YouTube.
 
 
 
@@ -472,7 +472,7 @@ El equipo internacional de expertos que investiga el fabuloso artilugio acaba de
 ![Imagen relacionada](https://www.latercera.com/resizer/v2/LNTX4CAJLZGAFJCQTL2EWO7STA.jpg?auth=9d190a9c367914860440827b4cabd17409892544b709bb1efa29e47eb3112d08&focal=600%2C315&width=800&height=450&quality=70)
 
 
-![Imagen relacionada](https://www.latercera.com/resizer/v2/MRRK5QN4MJGDVNH5N7CW2D5KW4.jpg?auth=24093b1144abb9b34b23b2066cf38238fae04f82aaba80378c5e5730c2cdcc3c&smart=true&width=100&height=56&quality=70)
+![Imagen relacionada](https://www.latercera.com/resizer/v2/JEPFGURLEFHJXKPDTTL2TDCKDU.jpg?auth=3912dcf4cb94064d7823df1c8a684ade4cfed00e5ee1ab75dc45fff01524d2d5&smart=true&width=100&height=56&quality=70)
 
 
 
@@ -524,7 +524,7 @@ Homero no deja indiferente a nadie, al igual que Pandora y su famosa caja, Zeus,
 
 
 [- YouTube](https://youtu.be/WN8uUl4rbkE)
-Enjoy the videos and music you love, upload original content, and share it all with friends, family, and the world on YouTube.
+Enjoy the videos and music that you love, upload original content and share it all with friends, family and the world on YouTube.
 
 
 
@@ -544,8 +544,8 @@ Enjoy the videos and music you love, upload original content, and share it all w
 
 
 
-[IA y la antigua Grecia: ¿Sabías esto? 🏛️🤖](https://youtu.be/XmB8h_FDJCk)
-Descubre cómo la inteligencia artificial tiene sus raíces en la antigua Grecia, donde filósofos y científicos ya soñaban con máquinas capaces de pensar y act...
+[- YouTube](https://youtu.be/XmB8h_FDJCk)
+Enjoy the videos and music that you love, upload original content and share it all with friends, family and the world on YouTube.
 
 
 
@@ -566,7 +566,7 @@ Descubre cómo la inteligencia artificial tiene sus raíces en la antigua Grecia
 
 
 [- YouTube](https://youtu.be/CIGZ54b3c1I)
-Enjoy the videos and music you love, upload original content, and share it all with friends, family, and the world on YouTube.
+Enjoy the videos and music that you love, upload original content and share it all with friends, family and the world on YouTube.
 
 
 

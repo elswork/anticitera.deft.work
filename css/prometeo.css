@@ -1,38 +1,38 @@
-/* Widget Prometeo - Estética Anticitera */
+/* Widget Prometeo — Estética Anticitera (Dark + Light + Mobile Safe) */
 
 #prometeo-widget-container {
     position: fixed;
-    bottom: 30px;
-    right: 30px;
-    z-index: 1000;
-    font-family: 'Inter', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    bottom: 22px;
+    right: 22px;
+    z-index: 950;
+    font-family: 'Plus Jakarta Sans', 'Inter', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
 }
 
 #prometeo-bubble {
-    width: 65px;
-    height: 65px;
-    background: linear-gradient(135deg, #1a1a1a 0%, #0d0d0d 100%);
-    border: 2px solid #c5a059; /* Dorado/Bronce */
+    width: 58px;
+    height: 58px;
+    background: linear-gradient(135deg, #101829 0%, #050811 100%);
+    border: 2px solid #C89D3C;
     border-radius: 50%;
     display: flex;
     align-items: center;
     justify-content: center;
     cursor: pointer;
-    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.5);
-    transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+    box-shadow: 0 8px 28px rgba(0, 0, 0, 0.48);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
     position: relative;
     overflow: hidden;
 }
 
 #prometeo-bubble:hover {
-    transform: scale(1.1) rotate(5deg);
-    box-shadow: 0 12px 40px rgba(197, 160, 89, 0.3);
+    transform: scale(1.08);
+    box-shadow: 0 12px 34px rgba(200, 157, 60, 0.35);
 }
 
 #prometeo-bubble svg {
-    width: 35px;
-    height: 35px;
-    fill: #c5a059;
+    width: 30px;
+    height: 30px;
+    fill: #C89D3C;
 }
 
 #prometeo-bubble img {
@@ -45,37 +45,44 @@
 /* Glassmorphism Chat Box */
 #prometeo-chat-box {
     position: absolute;
-    bottom: 85px;
+    bottom: 72px;
     right: 0;
-    width: 380px;
-    height: 550px;
-    background: rgba(13, 13, 13, 0.85);
-    backdrop-filter: blur(15px);
-    -webkit-backdrop-filter: blur(15px);
-    border: 1px solid rgba(197, 160, 89, 0.4);
+    width: 370px;
+    height: 520px;
+    max-height: calc(100vh - 120px);
+    background: rgba(8, 14, 28, 0.94);
+    backdrop-filter: blur(16px);
+    -webkit-backdrop-filter: blur(16px);
+    border: 1px solid rgba(200, 157, 60, 0.42);
     border-radius: 20px;
     display: none;
     flex-direction: column;
     overflow: hidden;
-    box-shadow: 0 20px 50px rgba(0, 0, 0, 0.6);
+    box-shadow: 0 22px 54px rgba(0, 0, 0, 0.65);
     transform-origin: bottom right;
-    transition: transform 0.3s ease, opacity 0.3s ease;
+    transition: transform 0.28s ease, opacity 0.28s ease;
+}
+
+html[data-theme="light"] #prometeo-chat-box {
+    background: rgba(255, 255, 255, 0.96);
+    border-color: rgba(140, 94, 19, 0.35);
+    box-shadow: 0 20px 50px rgba(15, 23, 42, 0.18);
 }
 
 #prometeo-chat-box.active {
     display: flex;
-    animation: slideIn 0.3s ease-out forwards;
+    animation: slideIn 0.28s ease-out forwards;
 }
 
 @keyframes slideIn {
-    from { transform: scale(0.8) translateY(20px); opacity: 0; }
+    from { transform: scale(0.9) translateY(14px); opacity: 0; }
     to { transform: scale(1) translateY(0); opacity: 1; }
 }
 
 #prometeo-header {
-    padding: 20px;
-    background: rgba(197, 160, 89, 0.1);
-    border-bottom: 1px solid rgba(197, 160, 89, 0.2);
+    padding: 16px 18px;
+    background: rgba(200, 157, 60, 0.12);
+    border-bottom: 1px solid rgba(200, 157, 60, 0.22);
     display: flex;
     justify-content: space-between;
     align-items: center;
@@ -83,73 +90,94 @@
 
 #prometeo-header h3 {
     margin: 0;
-    color: #c5a059;
-    font-size: 1.1rem;
-    letter-spacing: 1px;
+    font-family: 'Cinzel', Georgia, serif;
+    color: #F2D98D;
+    font-size: 1rem;
+    letter-spacing: 0.08em;
     text-transform: uppercase;
+}
+
+html[data-theme="light"] #prometeo-header h3 {
+    color: #5C3D0B;
 }
 
 #prometeo-close {
     cursor: pointer;
-    color: #888;
-    font-size: 1.5rem;
+    color: #94A3B8;
+    font-size: 1.45rem;
+    line-height: 1;
 }
 
 #prometeo-messages {
     flex: 1;
     overflow-y: auto;
-    padding: 20px;
+    padding: 18px;
     display: flex;
     flex-direction: column;
-    gap: 15px;
+    gap: 13px;
 }
 
 .prometeo-msg {
-    max-width: 85%;
-    padding: 12px 16px;
-    border-radius: 15px;
-    font-size: 0.95rem;
-    line-height: 1.4;
+    max-width: 86%;
+    padding: 11px 15px;
+    border-radius: 14px;
+    font-size: 0.92rem;
+    line-height: 1.48;
 }
 
 .prometeo-msg.ai {
-    background: rgba(197, 160, 89, 0.1);
-    color: #e0e0e0;
+    background: rgba(200, 157, 60, 0.10);
+    color: #E2E8F0;
     align-self: flex-start;
-    border-bottom-left-radius: 2px;
-    border: 1px solid rgba(197, 160, 89, 0.2);
+    border-bottom-left-radius: 3px;
+    border: 1px solid rgba(200, 157, 60, 0.24);
+}
+
+html[data-theme="light"] .prometeo-msg.ai {
+    background: rgba(140, 94, 19, 0.08);
+    color: #1E293B;
+    border-color: rgba(140, 94, 19, 0.22);
 }
 
 .prometeo-msg.user {
-    background: #c5a059;
-    color: #000;
+    background: linear-gradient(135deg, #F2D98D 0%, #C89D3C 100%);
+    color: #050811;
+    font-weight: 500;
     align-self: flex-end;
-    border-bottom-right-radius: 2px;
+    border-bottom-right-radius: 3px;
 }
 
 #prometeo-input-area {
-    padding: 20px;
+    padding: 14px 16px;
     display: flex;
-    gap: 10px;
-    border-top: 1px solid rgba(255, 255, 255, 0.05);
+    gap: 8px;
+    border-top: 1px solid rgba(148, 163, 184, 0.14);
 }
 
 #prometeo-input {
     flex: 1;
-    background: rgba(255, 255, 255, 0.05);
-    border: 1px solid rgba(197, 160, 89, 0.3);
+    background: rgba(255, 255, 255, 0.06);
+    border: 1px solid rgba(200, 157, 60, 0.32);
     border-radius: 10px;
-    padding: 10px 15px;
-    color: #fff;
+    padding: 10px 14px;
+    color: #F8F6F0;
+    font-family: inherit;
+    font-size: 0.9rem;
     outline: none;
 }
 
+html[data-theme="light"] #prometeo-input {
+    background: #F8F7F4;
+    color: #0F172A;
+    border-color: rgba(140, 94, 19, 0.3);
+}
+
 #prometeo-input:focus {
-    border-color: #c5a059;
+    border-color: #C89D3C;
 }
 
 #prometeo-send {
-    background: #c5a059;
+    background: #C89D3C;
     border: none;
     border-radius: 10px;
     width: 40px;
@@ -158,44 +186,45 @@
     align-items: center;
     justify-content: center;
     cursor: pointer;
+    flex-shrink: 0;
 }
 
-/* Typing Indicator */
 .typing {
     font-style: italic;
     font-size: 0.8rem;
-    color: #888;
-    margin-bottom: 10px;
+    color: #94A3B8;
+    margin-bottom: 8px;
 }
 
-.prometeo-msg.ai p { margin: 0 0 10px 0; }
+.prometeo-msg.ai p { margin: 0 0 8px 0; color: inherit; }
 .prometeo-msg.ai p:last-child { margin-bottom: 0; }
-.prometeo-msg.ai ul, .prometeo-msg.ai ol { margin: 10px 0; padding-left: 20px; }
-.prometeo-msg.ai li { margin-bottom: 5px; }
-.prometeo-msg.ai strong { color: #c5a059; font-weight: 600; }
-.prometeo-msg.ai hr { border: 0; border-top: 1px solid rgba(197, 160, 89, 0.2); margin: 15px 0; }
+.prometeo-msg.ai ul, .prometeo-msg.ai ol { margin: 8px 0; padding-left: 18px; }
+.prometeo-msg.ai li { margin-bottom: 4px; color: inherit; }
+.prometeo-msg.ai strong { color: #F2D98D; font-weight: 600; }
+html[data-theme="light"] .prometeo-msg.ai strong { color: #5C3D0B; }
+.prometeo-msg.ai hr { border: 0; border-top: 1px solid rgba(200, 157, 60, 0.2); margin: 12px 0; }
 
 .prometeo-sources {
     margin-top: 10px;
-    font-size: 0.85rem;
+    font-size: 0.82rem;
 }
-.prometeo-sources p { margin-bottom: 5px !important; color: #888; }
-.prometeo-sources ul { 
-    list-style: none !important; 
-    padding-left: 0 !important; 
-    margin: 5px 0 !important; 
+.prometeo-sources p { margin-bottom: 5px !important; color: #94A3B8; }
+.prometeo-sources ul {
+    list-style: none !important;
+    padding-left: 0 !important;
+    margin: 5px 0 !important;
     display: flex;
     flex-wrap: wrap;
-    gap: 8px;
+    gap: 6px;
 }
 .prometeo-sources li { margin-bottom: 0 !important; }
 .prometeo-sources a {
-    color: #c5a059;
+    color: #C89D3C;
     text-decoration: none;
-    background: rgba(197, 160, 89, 0.1);
+    background: rgba(200, 157, 60, 0.1);
     padding: 2px 8px;
     border-radius: 5px;
-    border: 1px solid rgba(197, 160, 89, 0.2);
+    border: 1px solid rgba(200, 157, 60, 0.25);
     transition: all 0.2s ease;
     display: inline-block;
     max-width: 150px;
@@ -204,26 +233,44 @@
     text-overflow: ellipsis;
 }
 .prometeo-sources a:hover {
-    background: rgba(197, 160, 89, 0.2);
-    transform: translateY(-1px);
+    background: rgba(200, 157, 60, 0.2);
 }
 
-/* Animations */
 @keyframes pulse-gold {
-    0% { box-shadow: 0 0 0 0 rgba(197, 160, 89, 0.4); }
-    70% { box-shadow: 0 0 0 15px rgba(197, 160, 89, 0); }
-    100% { box-shadow: 0 0 0 0 rgba(197, 160, 89, 0); }
+    0% { box-shadow: 0 0 0 0 rgba(200, 157, 60, 0.35); }
+    70% { box-shadow: 0 0 0 12px rgba(200, 157, 60, 0); }
+    100% { box-shadow: 0 0 0 0 rgba(200, 157, 60, 0); }
 }
 
 .pulse {
-    animation: pulse-gold 2s infinite;
+    animation: pulse-gold 2.4s infinite;
 }
 
-/* Scrollbar */
 #prometeo-messages::-webkit-scrollbar {
     width: 5px;
 }
 #prometeo-messages::-webkit-scrollbar-thumb {
-    background: rgba(197, 160, 89, 0.3);
+    background: rgba(200, 157, 60, 0.3);
     border-radius: 10px;
+}
+
+/* Mobile Compact Layout so bubble never overlaps body reading column */
+@media (max-width: 640px) {
+    #prometeo-widget-container {
+        bottom: 14px;
+        right: 14px;
+    }
+
+    #prometeo-bubble {
+        width: 48px;
+        height: 48px;
+        opacity: 0.92;
+    }
+
+    #prometeo-chat-box {
+        width: calc(100vw - 28px);
+        height: min(460px, calc(100vh - 96px));
+        bottom: 60px;
+        right: 0;
+    }
 }
