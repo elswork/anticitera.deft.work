@@ -1,28 +1,213 @@
 ---
 layout: layouts/base.njk
+isHomeLayout: true
 ---
-<!-- Delete this message, it will also remove the component CSS from the bundle -->
-{%- css %}{% include "public/css/message-box.css" %}{% endcss %}
-<br>
-<h3>{{ home[lang].title }}</h3>
+{%- set curLang = lang or metadata.language or "es" -%}
+{%- set t = home[curLang] or home.es -%}
+{%- set ui = t.ui or home.es.ui -%}
+{%- set L = t.landing or home.es.landing -%}
+{%- set langPrefix = "" if curLang == "es" else "/" + curLang -%}
+{%- set allLangPosts = collections.posts_by_lang[curLang] or [] -%}
+{%- set latestCount = numberOfLatestPostsToShow or 3 -%}
+{%- set recentPosts = allLangPosts | head(-1 * latestCount) | reverse -%}
+{%- set totalPosts = allLangPosts | length -%}
 
-<p>
-	{{ home[lang].paragraph1 }}
-	{{ home[lang].paragraph2 }}
-	<br>
-	<a href="{{ home[lang].link.url }}">{{ home[lang].link.text }}</a>
-</p>
-<div class="message-box">
-	<ol>
-		<li>{{ home[lang].messageBox.item1 }}</li>
-    	<li>{{ home[lang].messageBox.item2 }}</li>
-		<li>{{ home[lang].messageBox.item3 | safe }}</li>
-	</ol>
-	<p><em>{{ home[lang].messageBox.footer | safe }}</em></p>
-</div>
-{% youtube "https://youtu.be/x1DeBF8bBVc" %}
-<!-- Stop deleting -->
+<!-- 1. HERO INSTITUCIONAL -->
+<section class="hero-section">
+	<div class="home-container">
+		<div class="hero-grid">
+			<div class="hero-content">
+				<div class="hero-eyebrow">
+					<span class="eyebrow-dot" aria-hidden="true"></span>
+					<span>{{ L.eyebrow }}</span>
+				</div>
+
+				<h1 class="hero-title">
+					{{ L.heroTitleStart }}
+					<span class="hero-title-accent">{{ L.heroTitleAccent }}</span>
+				</h1>
+
+				<p class="hero-lead">{{ L.heroLead }}</p>
+
+				<div class="hero-actions">
+					<a href="{{ ui.nav6AbrilUrl }}" class="btn-primary">
+						<span>{{ L.ctaPrimary }}</span>
+					</a>
+					<a href="https://dominio.deft.work" target="_blank" rel="noopener" class="btn-secondary">
+						<span>{{ L.ctaSecondary }} ↗</span>
+					</a>
+				</div>
+
+				<div class="hero-pills" aria-label="Key facts">
+					<span class="hero-pill">{{ L.pill1 }}</span>
+					<span class="hero-pill">{{ L.pill2 }}</span>
+					<span class="hero-pill">{{ L.pill3 }}</span>
+				</div>
+			</div>
+
+			<div class="hero-showcase">
+				<div class="artifact-card">
+					<div class="artifact-topbar">
+						<span>{{ L.artifactCoords }}</span>
+						<span class="artifact-badge-live">{{ L.artifactLive }}</span>
+					</div>
+					<div class="artifact-media">
+						<img src="/img/anticitera_museum.png" alt="Mecanismo de Anticitera — Fragmento A" width="760" height="520" loading="eager">
+					</div>
+					<div class="artifact-body">
+						<span class="artifact-caption-kicker">{{ L.artifactKicker }}</span>
+						<p class="artifact-caption-text">{{ L.artifactText }}</p>
+
+						<div class="eci-roadmap-mini">
+							<div class="eci-step is-done">
+								<span class="eci-step-tag">{{ L.step1Tag }}</span>
+								<span class="eci-step-label">{{ L.step1Label }}</span>
+							</div>
+							<div class="eci-step is-active">
+								<span class="eci-step-tag">{{ L.step2Tag }}</span>
+								<span class="eci-step-label">{{ L.step2Label }}</span>
+							</div>
+							<div class="eci-step">
+								<span class="eci-step-tag">{{ L.step3Tag }}</span>
+								<span class="eci-step-label">{{ L.step3Label }}</span>
+							</div>
+						</div>
+					</div>
+				</div>
+			</div>
+		</div>
+	</div>
+</section>
+
+<!-- 2. LOS TRES PILARES -->
+<section class="home-section">
+	<div class="home-container">
+		<div class="section-header">
+			<div>
+				<span class="section-kicker">{{ L.pillarsKicker }}</span>
+				<h2 class="section-title">{{ L.pillarsTitle }}</h2>
+				<p class="section-subtitle">{{ L.pillarsSubtitle }}</p>
+			</div>
+		</div>
+
+		<div class="pillars-grid">
+			<article class="pillar-card">
+				<span class="pillar-num">01 // .IA</span>
+				<h3 class="pillar-title">{{ L.pillar1Title }}</h3>
+				<p class="pillar-body">{{ L.pillar1Body }}</p>
+				<a href="{{ langPrefix }}/about/" class="pillar-link">{{ L.pillar1LinkText }}</a>
+			</article>
+
+			<article class="pillar-card">
+				<span class="pillar-num">02 // 150 BCE</span>
+				<h3 class="pillar-title">{{ L.pillar2Title }}</h3>
+				<p class="pillar-body">{{ L.pillar2Body }}</p>
+				<a href="/manifiesto/" class="pillar-link">{{ L.pillar2LinkText }}</a>
+			</article>
+
+			<article class="pillar-card">
+				<span class="pillar-num">03 // ECI(2026)000012</span>
+				<h3 class="pillar-title">{{ L.pillar3Title }}</h3>
+				<p class="pillar-body">{{ L.pillar3Body }}</p>
+				<a href="{{ ui.nav6AbrilUrl }}" class="pillar-link">{{ L.pillar3LinkText }}</a>
+			</article>
+		</div>
+	</div>
+</section>
+
+<!-- 3. RELATO Y DOCUMENTACIÓN: LA ODISEA DE LA .IA + DOCUMENTAL -->
+<section class="home-section">
+	<div class="home-container">
+		<div class="section-header">
+			<div>
+				<span class="section-kicker">{{ L.ecoKicker }}</span>
+				<h2 class="section-title">{{ L.ecoTitle }}</h2>
+			</div>
+		</div>
+
+		<div class="ecosystem-grid">
+			<article class="feature-card">
+				<div class="odisea-layout">
+					<a href="https://odisea.deft.work" target="_blank" rel="noopener">
+						<img src="/img/portada-la-odisea-de-la-ia.webp" alt="Portada de La Odisea de la .IA" class="odisea-cover" loading="lazy" width="270" height="405">
+					</a>
+					<div>
+						<span class="feature-tag">{{ L.odiseaTag }}</span>
+						<h3 class="feature-title">{{ L.odiseaTitle }}</h3>
+						<p class="feature-desc">{{ L.odiseaDesc }}</p>
+					</div>
+				</div>
+				<div class="feature-actions">
+					<a href="https://odisea.deft.work" target="_blank" rel="noopener" class="btn-primary">{{ L.odiseaCta }}</a>
+					<a href="/podcasts/" class="btn-secondary">{{ ui.linkPodcasts }}</a>
+				</div>
+			</article>
+
+			<article class="feature-card">
+				<div>
+					<span class="feature-tag">{{ L.videoTag }}</span>
+					<h3 class="feature-title">{{ L.videoTitle }}</h3>
+					<p class="feature-desc">{{ L.videoDesc }}</p>
+				</div>
+				<div class="video-frame-wrap">
+					<lite-youtube videoid="x1DeBF8bBVc" style="background-image: url('/img/chema-6abril/img_04_cronografo_6abril_anticitera.jpg');" playlabel="{{ L.videoTitle }}"></lite-youtube>
+				</div>
+			</article>
+		</div>
+	</div>
+</section>
+
+<!-- 4. ÚLTIMOS COMUNICADOS Y ENSAYOS -->
+{%- if recentPosts.length > 0 %}
+<section class="home-section">
+	<div class="home-container">
+		<div class="section-header">
+			<div>
+				<span class="section-kicker">{{ L.postsKicker }}</span>
+				<h2 class="section-title">{{ L.postsTitle }}</h2>
+			</div>
+			<a href="{{ langPrefix }}/blog/" class="section-link">
+				<span>{{ ui.viewAllPosts }} ({{ totalPosts }})</span>
+				<span aria-hidden="true">→</span>
+			</a>
+		</div>
+
+		<div class="posts-grid">
+			{%- for post in recentPosts %}
+			<article class="post-card">
+				<div>
+					<div class="post-card-meta">
+						<time datetime="{{ post.date | htmlDateString }}">{{ post.date | readableDate("dd LLLL yyyy", "utc", curLang) }}</time>
+						<span class="post-card-num">#{{ totalPosts - loop.index0 }}</span>
+					</div>
+					<h3 class="post-card-title">
+						<a href="{{ post.url }}">{{ post.data.title or post.url }}</a>
+					</h3>
+					{%- if post.data.description %}
+					<p class="post-card-desc">{{ post.data.description }}</p>
+					{%- endif %}
+				</div>
+				<a href="{{ post.url }}" class="post-card-read">{{ ui.readArticle }}</a>
+			</article>
+			{%- endfor %}
+		</div>
+	</div>
+</section>
+{%- endif %}
+
+<!-- 5. COMUNIDAD Y PARTICIPACIÓN -->
+<section class="home-container">
+	<div class="community-strip">
+		<div class="community-copy">
+			<h2>{{ L.commTitle }}</h2>
+			<p>{{ L.commDesc }}</p>
+		</div>
+		<div class="community-links">
+			<a href="/comite/" class="btn-primary">{{ L.commBtnCommittee }}</a>
+			<a href="https://t.me/+oAeZGMsePDg2ZDI0" target="_blank" rel="noopener" class="btn-secondary">{{ L.commBtnTelegram }} ↗</a>
+			<a href="/embajadores/" class="btn-secondary">{{ L.commBtnAmbassadors }}</a>
+		</div>
+	</div>
+</section>
 
 {{ content | safe }}
-
-{% include "popup_6abril.njk" %}

@@ -1,28 +1,31 @@
 ---
 layout: layouts/base.njk
 ---
+{%- set curLang = lang or metadata.language or "es" -%}
+{%- set t = home[curLang] or home.es -%}
+{%- set ui = t.ui or home.es.ui -%}
 {# Only include the syntax highlighter CSS on blog posts #}
 {%- css %}{% include "node_modules/prismjs/themes/prism-okaidia.css" %}{% endcss %}
 {%- css %}{% include "public/css/prism-diff.css" %}{%- endcss %}
 <h1>{{ title }}</h1>
 
 <ul class="post-metadata">
-	<li><time datetime="{{ page.date | htmlDateString }}">{{ page.date | readableDate }}</time></li>
+	<li><time datetime="{{ page.date | htmlDateString }}">{{ page.date | readableDate("dd LLLL yyyy", "utc", curLang) }}</time></li>
 	{%- for tag in tags | filterTagList %}
-	{%- set tagUrl %}/{% if lang != "es" %}{{ lang }}/{% endif %}tags/{{ tag | slugify }}/{% endset %}
-	<li><a href="{{ tagUrl }}" class="post-tag">{{ tag }}</a>{%- if not loop.last %}, {% endif %}</li>
+	{%- set tagUrl %}/{% if curLang != "es" %}{{ curLang }}/{% endif %}tags/{{ tag | slugify }}/{% endset %}
+	<li><a href="{{ tagUrl }}" class="post-tag">#{{ tag }}</a></li>
 	{%- endfor %}
 </ul>
 
 {{ content | safe }}
 
-{%- if collections.posts_by_lang[lang] %}
-{%- set previousPost = collections.posts_by_lang[lang] | getPreviousCollectionItem %}
-{%- set nextPost = collections.posts_by_lang[lang] | getNextCollectionItem %}
+{%- if collections.posts_by_lang[curLang] %}
+{%- set previousPost = collections.posts_by_lang[curLang] | getPreviousCollectionItem %}
+{%- set nextPost = collections.posts_by_lang[curLang] | getNextCollectionItem %}
 {%- if nextPost or previousPost %}
 <ul class="links-nextprev">
-	{%- if previousPost %}<li>Previous: <a href="{{ previousPost.url }}">{{ previousPost.data.title }}</a></li>{% endif %}
-	{%- if nextPost %}<li>Next: <a href="{{ nextPost.url }}">{{ nextPost.data.title }}</a></li>{% endif %}
+	{%- if previousPost %}<li>← {{ ui.prevPost }}: <a href="{{ previousPost.url }}">{{ previousPost.data.title }}</a></li>{% endif %}
+	{%- if nextPost %}<li>{{ ui.nextPost }}: <a href="{{ nextPost.url }}">{{ nextPost.data.title }}</a> →</li>{% endif %}
 </ul>
 {%- endif %}
 {%- endif %}

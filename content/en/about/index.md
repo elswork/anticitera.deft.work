@@ -1,87 +1,56 @@
 ---
 layout: layouts/base.njk
-title: .IA Antikythera Island Project
-description: Relevant information about the .IA Antikythera Island Project.
+title: "About the .IA Antikythera Project | ECI(2026)000012"
+description: "Vision, history, official European Union milestones, and press coverage of the .IA Antikythera Island Project."
 date: Last Modified
 eleventyNavigation:
   key: Project
   order: 3
 lang: "en"
 ---
-# .IA Antikythera Island Project
+# The .IA Antikythera Island Project
 
-This repository contains documents, resources, and reference material related to the project for the promotion of the Country Code Top-Level Domain (ccTLD) .IA, associated with the territory of the Island of Antikythera. The project seeks to establish a new internet domain and pay tribute to the Antikythera mechanism, a symbol of the origins of Artificial Intelligence and technological innovation.
+The **.IA Antikythera Island Project** is an independent European citizens' initiative advocating for the creation of the **`.IA`** top-level domain anchored in the historic Greek island of **Antikythera** and governed democratically as a European public good.
 
-## Project Objectives
-
-- Promote the creation and adoption of the Country Code Top-Level Domain (ccTLD) .IA.
-- Highlight the historical and cultural importance of the Antikythera Mechanism.
-- Foster collaboration and networking to support the initiative.
-
-## How to Contribute
-
-- **Community Participation**: Join our [📧 Mailing List](https://docs.google.com/forms/d/e/1FAIpQLSeptFS3-XMVTeBFQzDEl1O55hkXhtOgYmMSEfpLLJk11UZEOA/viewform?usp=sf_link) and participate in discussions and planning.
-
-- **Strategic Collaborations**: Establish contacts and relationships with interested entities.
-
-- **Dissemination and Promotion**: Help spread the idea by sharing it on social media and other channels.
-  - [Facebook](https://www.facebook.com/sharer/sharer.php?u=https://anticitera.deft.work) [X/Twitter](https://twitter.com/intent/tweet?url=https://anticitera.deft.work&text=.IA%20Antikythera%20Island) [LinkedIn](https://www.linkedin.com/shareArticle?mini=true&url=https://anticitera.deft.work&title=.IA%20Antikythera%20Island&summary=Custom%20description) [WhatsApp](https://api.whatsapp.com/send?text=https://anticitera.deft.work)
-
-## Important Links
-
-- [OpenAI GPTs Antikythera](https://chat.openai.com/g/g-fnpHOClUW-anticitera) is the 🤖 assistant that helps me with this project.
-- [Reserve your .IA Domain](https://docs.google.com/forms/d/e/1FAIpQLScj1paIvOUbqugD76fKncZ65ZOqL-f5bILycZComuxKhJeRPg/viewform?usp=sf_link) 📄 reservation form.
-- [✍️ Official Reservation List](https://docs.google.com/spreadsheets/d/1y-aLEKfQySJeDgZd4QeHa57G9P9Pp4mqWhLJSqxcB0o/edit?usp=sharing)
-- [Table of People and Organizations](https://docs.google.com/spreadsheets/d/1-6lBWrMexLKKDpfI2u8zKnvit3mXeZT9Zs6ngZk4glI/edit?usp=sharing)
-- [Let's Request the Creation of the New ccTLD .IA Top-Level Domain](https://chng.it/hqCyzBpwgW) Proposal on Change.org
-- [Driving Innovation and Cultural Heritage with the .IA Domain of the Island of Antikythera](https://citizens-initiative-forum.europa.eu/discuss/idea/impulsando-la-innovacion-y-la-herencia-cultural-con-el-dominio-ia-de-la-isla-de_es) Proposal on the European Citizens' Initiative Forum.
-- [~~Proposal to Create .IA Domain~~](https://futureu.europa.eu/processes/Digital/f/15/proposals/27592?locale=es) ~~Proposal on the European Futureu platform.~~
-- [Subscribe to the 📧 Mailing List](https://docs.google.com/forms/d/e/1FAIpQLSeptFS3-XMVTeBFQzDEl1O55hkXhtOgYmMSEfpLLJk11UZEOA/viewform?usp=sf_link) we promise not to share your email, send advertising, or send too many emails.
-
-## Repository Structure
-
-- **Posts**: Articles and blog entries that promote the initiative of the Country Code Top-Level Domain (ccTLD) .IA.
-
-- **_site**: Directories related to the configuration and structure of the project's website.
-
-- **Origin**: The following links detail the history and relevance of the Island of Antikythera and its relationship with Artificial Intelligence.
-  - [Antikythera Island - Cradle of Artificial Intelligence](https://deft.work/blog/2022/09/16/isla-anticitera-cuna-de-la-inteligencia-artificial/)
-  - [Antikythera Island: The future of Artificial Intelligence?](https://deft.work/blog/2023/04/03/isla-anticitera-el-futuro-de-la-inteligencia-artificial/)
-  - [Antikythera Island - Don't wait any longer, reserve your .IA domain now](https://deft.work/blog/2023/04/13/isla-anticitera-no-esperes-m%C3%A1s-reserva-ahora-tu-dominio-.ia/)
-
-- **Others**: Other links
-  - [A computer scientist on the dark side: The project of the Country-Code Top-Level-Domain .IA for the Island of Antikythera](https://www.elladodelmal.com/2023/12/el-proyecto-del-country-code-top-level.html?m=1)
-  - [A computer scientist on the dark side: Support the Antikythera Project's petition to the European Union](https://www.elladodelmal.com/2024/02/apoya-la-peticion-del-proyecto-de.html)
-  - [A computer scientist on the dark side: Interview with Eloy López Sánchez, promoter of the .IA domain of the "Island of Antikythera"](https://www.elladodelmal.com/2024/06/entrevista-eloy-lopez-sanchez-impulsor.html)
-  - [Discovering Antikythera: The Bridge between History and the Future of AI](https://elswork.wordpress.com/2023/12/03/descubriendo-anticitera-el-puente-entre-la-historia-y-el-futuro-de-la-ia/)
-  - [MyPublicImpact Interview - The .IA Antikythera Project as a Bridge between Eras](https://mypublicimpact.com/2024/02/02/el-proyecto-ia-anticitera-como-puente-entre-epocas-entrevista-con-eloy-lopez-sanchez/)
-  - [Bit Life Media - A new paradigm for AI: the potential of the ccTLD .IA](https://bitlifemedia.com/2024/03/un-nuevo-paradigma-para-la-ia-el-potencial-del-cctld-ia/)
-  - [OpenExpo Europe - A new dawn for .IA: The .IA Domain](https://openexpoeurope.com/es/un-nuevo-amanecer-para-la-ia-el-dominio-ia/)
-  - [Día Zero by Capa8 - Antikythera the connection between history and innovation with Eloy Lopéz](https://open.spotify.com/episode/4xM1ANXTokj1RdTU9QmIFB?go=1&sp_cid=66afdca16c3716c81e696097aeb7df6b&utm_source=embed_player_p&utm_medium=desktop&nd=1&dlsi=8b3675c242d54d2b)
-  - [CosasdeHackers Interview - Eloy López and the .IA DOMAIN HACK of ANTICITERA ISLAND](https://www.youtube.com/live/AriKIdJTeak?si=g1KsUQkfZrWh2DoS)
-  - [Hack by Security Interview](https://www.hackbysecurity.com/blog/entrevista-a-eloy-lopez)
-
-**[Sponsor me!](https://github.com/sponsors/elswork) Together we will be unstoppable.**
-
-Other ways to fund me:
-
-[![GitHub Sponsors](https://img.shields.io/github/sponsors/elswork)](https://github.com/sponsors/elswork) [![Donate PayPal](https://img.shields.io/badge/Donate-PayPal-green.svg)](https://www.paypal.com/donate/?business=LFKA5YRJAFYR6&no_recurring=0&item_name=Donation+for+Open+Source&currency_code=EUR)
----
-
-**Donate with Bitcoin (BTC):**
-
-`bc1qfxsxxcr2akh2l26m6am0vpwwkhnsua04lmgfef`
-
-[View on Blockchain.com](https://www.blockchain.com/btc/address/bc1qfxsxxcr2akh2l26m6am0vpwwkhnsua04lmgfef)
+Off the coast of Antikythera, archaeologists recovered the **Antikythera Mechanism** (c. 150–100 BCE), universally recognized as humanity's earliest mechanical analog computer. Connecting `.IA` to Antikythera bridges two millennia of European scientific heritage with sovereign, human-centric **Augmented Intelligence**.
 
 ---
 
-**Donate with Ethereum (ETH):**
+## Institutional Milestones (2022 – 2027)
 
-`0x186b91982CbB6450Af5Ab6F32edf074dFCE8771c`
-
-[View on Etherscan](https://etherscan.io/address/0x186b91982CbB6450Af5Ab6F32edf074dFCE8771c)
+1. **Foundational Thesis (2022–2023):** First essays highlighting why `.IA` is essential alongside `.AI`—giving natural linguistic representation to hundreds of millions of speakers across Romance languages and establishing sovereign digital infrastructure.
+2. **Multinational EU Citizens' Committee (2025–2026):** Formation of the official organizing committee across **7 EU Member States** (Spain, France, Portugal, Greece, Cyprus, Croatia, and Hungary).
+3. **Official Registration in Strasbourg — `ECI(2026)000012` (October 2026):** Through **Commission Implementing Decision C(2026) 7098 final**, the European Commission legally registered *"Creation of the European Digital District (.IA) for Sovereign AI Governance"*.
+4. **European Electronic Ballot Opens (6 April 2027):** Official start of the 12-month signature collection window toward **1,000,000 verified EU citizens' signatures**.
 
 ---
 
-*Please note that donations are voluntary and non-refundable. Thank you for your generosity!*
+## Project Ecosystem
+
+- **[April 6 Campaign · ECI(2026)000012](/6abril/?lang=en):** Official dossier in all 24 EU languages, live countdown, and the **Day-1 Pioneers List**.
+- **[Interactive Book «The .IA Odyssey»](https://odisea.deft.work):** First-person chronicle in 9 languages with word-synced neural audiobook and free EPUB/PDF editions.
+- **[.IA Domain Reservation Portal](https://dominio.deft.work):** Community registry of interest for future `.IA` domain names.
+- **[Ambassadors of Antikythera](/embajadores/):** International network of researchers, engineers, and open-internet advocates.
+- **[Official Newsletter & Committee](/comite/)** · **[Telegram Community](https://t.me/+oAeZGMsePDg2ZDI0)**.
+
+---
+
+## Selected Press, Interviews & Media
+
+- **Un informático en el lado del mal (Chema Alonso):**
+  - [The ccTLD .IA Project for the Island of Antikythera](https://www.elladodelmal.com/2023/12/el-proyecto-del-country-code-top-level.html)
+  - [Support the Antikythera Project's Petition to the European Union](https://www.elladodelmal.com/2024/02/apoya-la-peticion-del-proyecto-de.html)
+  - [Interview with Eloy López Sánchez, Founder of the .IA Antikythera Initiative](https://www.elladodelmal.com/2024/06/entrevista-eloy-lopez-sanchez-impulsor.html)
+- **OpenExpo Europe:** [A New Dawn for .IA: The .IA Domain](https://openexpoeurope.com/es/un-nuevo-amanecer-para-la-ia-el-dominio-ia/)
+- **Bit Life Media:** [A New Paradigm for AI: The Potential of ccTLD .IA](https://bitlifemedia.com/2024/03/un-nuevo-paradigma-para-la-ia-el-potencial-del-cctld-ia/)
+- **MyPublicImpact:** [The .IA Antikythera Project as a Bridge Between Eras](https://mypublicimpact.com/2024/02/02/el-proyecto-ia-anticitera-como-puente-entre-epocas-entrevista-con-eloy-lopez-sanchez/)
+- **Cosas de Hackers:** [Live Interview on the .IA Domain Initiative](https://www.youtube.com/live/AriKIdJTeak)
+
+---
+
+## Open Source & Independent Support
+
+This initiative operates independently without corporate tech lobbying. The source code of this portal is open on [GitHub (`elswork/anticitera.deft.work`)](https://github.com/elswork/anticitera.deft.work).
+
+Voluntary contributions to support technical infrastructure:
+- **[GitHub Sponsors (@elswork)](https://github.com/sponsors/elswork)** · **[PayPal Donation](https://www.paypal.com/donate/?business=LFKA5YRJAFYR6&no_recurring=0&item_name=Donation+for+Open+Source&currency_code=EUR)**

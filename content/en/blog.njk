@@ -1,11 +1,13 @@
 ---
-layout: layouts/home.njk
+layout: layouts/base.njk
+title: "Official Dispatches & Blog | Antikythera .IA"
 eleventyNavigation:
   key: Blog
   order: 2
 lang: "en"
 ---
-<h1>Blog</h1>
+<h1>Official Dispatches & Archive</h1>
+<p>Institutional updates on European Citizens' Initiative <strong>ECI(2026)000012</strong> and essays on digital sovereignty and Augmented Intelligence.</p>
 
 {% set postslist = collections.posts_by_lang[lang] %}
 {% include "postslist.njk" %}

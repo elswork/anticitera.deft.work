@@ -1,11 +1,13 @@
 ---
-layout: layouts/home.njk
+layout: layouts/base.njk
+title: "Communiqués Officiels & Blog | Anticythère .IA"
 eleventyNavigation:
   key: Blog
   order: 2
 lang: "fr"
 ---
-<h1>Blog</h1>
+<h1>Communiqués Officiels et Archives</h1>
+<p>Mises à jour institutionnelles sur l'Initiative Citoyenne Européenne <strong>ECI(2026)000012</strong> et essais sur la souveraineté numérique.</p>
 
 {% set postslist = collections.posts_by_lang[lang] %}
 {% include "postslist.njk" %}

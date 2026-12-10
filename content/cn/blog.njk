@@ -1,10 +1,13 @@
 ---
-layout: layouts/home.njk
+layout: layouts/base.njk
+title: "官方公报与博客 | 安提基特拉 .IA"
 eleventyNavigation:
-  key: Blog
+  key: 博客
   order: 2
+lang: "cn"
 ---
-<h1>Blog</h1>
+<h1>官方公报与文章归档</h1>
+<p>关于欧洲公民倡议 <strong>ECI(2026)000012</strong> 的官方进展及数字主权深度评论。</p>
 
 {% set postslist = collections.posts_by_lang[lang] %}
 {% include "postslist.njk" %}

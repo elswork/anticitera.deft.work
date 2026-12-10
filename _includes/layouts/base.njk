@@ -1,9 +1,14 @@
+{%- set curLang = lang or metadata.language or "es" -%}
+{%- set t = home[curLang] or home.es -%}
+{%- set ui = t.ui or home.es.ui -%}
+{%- set langPrefix = "" if curLang == "es" else "/" + curLang -%}
 <!doctype html>
-<html lang="{{ lang or metadata.language }}">
+<html lang="{{ curLang }}">
 	<head>
 		<meta charset="utf-8">
 		<meta name="viewport" content="width=device-width, initial-scale=1.0">
 		<title>{{ title or metadata.title }}</title>
+		<meta name="description" content="{{ description or metadata.description }}">
 		<script>
 			(function() {
 				const saved = localStorage.getItem('theme');
@@ -16,8 +21,7 @@
 
 		<link rel="preconnect" href="https://fonts.googleapis.com">
 		<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-		<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@500;600;700;800&family=GFS+Didot&display=swap" rel="stylesheet">
-
+		<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700&family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,400;1,600&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
 
 		{#- Atom and JSON feeds included by default #}
 		<link rel="alternate" href="/feed/feed.xml" type="application/atom+xml" title="{{ metadata.title }}">
@@ -25,53 +29,33 @@
 
 		<meta name="twitter:card" content="summary_large_image">
 		<meta name="twitter:site" content="@elswork">
-		<meta name="twitter:title" content="{{ metadata.title }}">
-		<meta name="twitter:description" content="{{ metadata.description }}">
+		<meta name="twitter:title" content="{{ title or metadata.title }}">
+		<meta name="twitter:description" content="{{ description or metadata.description }}">
 		<meta name="twitter:image" content="{{ metadata.url }}img/anticitera-og.webp">
 
-		<meta property="og:title" content="{{ metadata.title }}">
-		<meta property="og:description" content="{{ metadata.description }}">
+		<meta property="og:title" content="{{ title or metadata.title }}">
+		<meta property="og:description" content="{{ description or metadata.description }}">
 		<meta property="og:image" content="{{ metadata.url }}img/anticitera-og.webp">
-		<meta property="og:url" content="{{ metadata.url }}">
+		<meta property="og:url" content="{{ metadata.url }}{{ page.url | replace('/', '', 1) }}">
 		<meta property="og:type" content="website">
 
 		{#- Hreflang tags for multilingual support #}
 		{%- set hreflangUrls = page.url | hreflangUrls(collections) %}
-		{%- for lang, url in hreflangUrls %}
-		<link rel="alternate" hreflang="{{ lang }}" href="{{ metadata.url }}{{ url | replace('/', '', 1) }}">
+		{%- for hLang, url in hreflangUrls %}
+		<link rel="alternate" hreflang="{{ hLang }}" href="{{ metadata.url }}{{ url | replace('/', '', 1) }}">
 		{%- endfor %}
-		{#- x-default points to Spanish version if it exists #}
 		{%- if hreflangUrls.es %}
 		<link rel="alternate" hreflang="x-default" href="{{ metadata.url }}{{ hreflangUrls.es | replace('/', '', 1) }}">
 		{%- endif %}
 
-
-		{#- Uncomment this if you’d like folks to know that you used Eleventy to build your site!  #}
-		{#- <meta name="generator" content="{{ eleventy.generator }}"> #}
-
-		{#-
-		CSS bundles are provided via the `eleventy-plugin-bundle` plugin:
-		1. You can add to them using `{% css %}`
-		2. You can get from them using `{% getBundle "css" %}` or `{% getBundleFileUrl "css" %}`
-		3. You can do the same for JS: {% js %}{% endjs %} and <script>{% getBundle "js" %}</script>
-		4. Learn more: https://github.com/11ty/eleventy-plugin-bundle
-		#}
-
-		{#- Add an arbitrary string to the bundle #}
 		{%- css %}* { box-sizing: border-box; }{% endcss %}
-		{#- Add the contents of a file to the bundle #}
 		{%- css %}{% include "public/css/index.css" %}{% endcss %}
 		{%- css %}{% include "public/css/language-selector.css" %}{% endcss %}
-		{#- Or add from node_modules #}
 		{%- css %}{% include "node_modules/lite-youtube-embed/src/lite-yt-embed.css" %}{% endcss %}
-		{# {%- css %}{% include "node_modules/prismjs/themes/prism-okaidia.css" %}{% endcss %} #}
 
-		{#- Render the CSS bundle using Inlined CSS (for the fastest site performance in production) #}
-				<style>{% getBundle "css" %}</style>
+		<style>{% getBundle "css" %}</style>
 
 		{%- js %}{% include "node_modules/lite-youtube-embed/src/lite-yt-embed.js" %}{% endjs %}
-		{#- Renders the CSS bundle using a separate file, if you can't set CSP directive style-src: 'unsafe-inline' #}
-		{#- <link rel="stylesheet" href="{% getBundleFileUrl "css" %}"> #}
 		<link rel="stylesheet" href="/css/bundle.css">
 		<link rel="stylesheet" href="/css/prometeo.css">
 
@@ -81,7 +65,6 @@
 		window.dataLayer = window.dataLayer || [];
 		function gtag(){dataLayer.push(arguments);}
 		gtag('js', new Date());
-
 		gtag('config', '{{ metadata.analytics }}');
 		</script>
 		<!-- Google Tag Manager -->
@@ -91,7 +74,7 @@
 		'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
 		})(window,document,'script','dataLayer','{{ metadata.googletag }}');gtag('config', 'AW-956770534');</script>
 		<!-- End Google Tag Manager -->
-		<!-- Event snippet for VisitaPagina conversion page --> <script> gtag('event', 'conversion', {'send_to': 'AW-956770534/OpQvCP2479EaEObRnMgD'}); </script>
+		<script> gtag('event', 'conversion', {'send_to': 'AW-956770534/OpQvCP2479EaEObRnMgD'}); </script>
 		<script type="application/ld+json">
 		{
 		  "@context": "https://schema.org",
@@ -99,7 +82,7 @@
 		  "name": "Nación Digital Anticitera",
 		  "url": "{{ metadata.url }}",
 		  "logo": "{{ metadata.url }}img/anticitera-og.webp",
-		  "description": "El origen computacional. Iniciativa por la Sobeanía Digital y creadores del dominio .IA."
+		  "description": "El origen computacional. Iniciativa por la Soberanía Digital y creadores del dominio .IA."
 		}
 		</script>
 	</head>
@@ -107,255 +90,322 @@
 		<!-- Google Tag Manager (noscript) -->
 		<noscript><iframe src="https://www.googletagmanager.com/ns.html?id={{ metadata.googletag }}"
 		height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
-		<!-- End Google Tag Manager (noscript) -->
 
-		<a href="#skip" class="visually-hidden">Skip to main content</a>
+		<div class="scroll-progress-bar" aria-hidden="true"></div>
+		<a href="#skip" class="visually-hidden skip-link">Skip to main content</a>
 
-		<header>
-		<div class="header-banner">
-			<!-- Añadir la imagen del banner aquí -->
-			{% image "/public/img/NuevoBanner.webp", "Cabecera Proyecto .IA Isla Anticitera", ["auto"], "100vw", "eager" %}
-		</div>
-			<div class="header-nav-container">
-				<!-- <a href="/" class="home-link">{{ metadata.title }}</a> -->
-				{#- Read more about `eleventy-navigation` at https://www.11ty.dev/docs/plugins/navigation/ #}
-				<nav>
-					<h2 class="visually-hidden">Top level navigation menu</h2>
-					<ul class="nav">
-					{%- set dropdownItems = [] %}
-					{%- for entry in collections.all | eleventyNavigation %}
-						{%- set isLangMatch = false %}
-						{%- if lang == 'en' and entry.url and entry.url.startsWith('/en/') %}{%- set isLangMatch = true %}
-						{%- elif lang == 'fr' and entry.url and entry.url.startsWith('/fr/') %}{%- set isLangMatch = true %}
-						{%- elif lang == 'pt' and entry.url and entry.url.startsWith('/pt/') %}{%- set isLangMatch = true %}
-						{%- elif lang == 'it' and entry.url and entry.url.startsWith('/it/') %}{%- set isLangMatch = true %}
-						{%- elif lang == 'de' and entry.url and entry.url.startsWith('/de/') %}{%- set isLangMatch = true %}
-						{%- elif lang == 'el' and entry.url and entry.url.startsWith('/el/') %}{%- set isLangMatch = true %}
-						{%- elif lang == 'cn' and entry.url and entry.url.startsWith('/cn/') %}{%- set isLangMatch = true %}
-						{%- elif lang == 'ru' and entry.url and entry.url.startsWith('/ru/') %}{%- set isLangMatch = true %}
-						{%- elif (not lang or lang == 'es') and entry.url and not entry.url.startsWith('/en/') and not entry.url.startsWith('/fr/') and not entry.url.startsWith('/pt/') and not entry.url.startsWith('/it/') and not entry.url.startsWith('/de/') and not entry.url.startsWith('/el/') and not entry.url.startsWith('/cn/') and not entry.url.startsWith('/ru/') %}{%- set isLangMatch = true %}
-						{%- endif %}
+		<header class="site-header" id="siteHeader">
+			<div class="topbar-inner">
+				<a href="{{ langPrefix }}/" class="brand-lockup" aria-label="Anticitera .IA">
+					<span class="brand-emblem" aria-hidden="true">
+						<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+							<circle cx="12" cy="12" r="8.5"></circle>
+							<circle cx="12" cy="12" r="3.5"></circle>
+							<line x1="12" y1="1.5" x2="12" y2="3.5"></line>
+							<line x1="12" y1="20.5" x2="12" y2="22.5"></line>
+							<line x1="1.5" y1="12" x2="3.5" y2="12"></line>
+							<line x1="20.5" y1="12" x2="22.5" y2="12"></line>
+							<line x1="4.58" y1="4.58" x2="6" y2="6"></line>
+							<line x1="18" y1="18" x2="19.42" y2="19.42"></line>
+							<line x1="19.42" y1="4.58" x2="18" y2="6"></line>
+							<line x1="6" y1="18" x2="4.58" y2="19.42"></line>
+						</svg>
+					</span>
+					<span class="brand-text">
+						<span class="brand-title">ANTICITERA <span class="brand-tld">.IA</span></span>
+						<span class="brand-sub">{{ ui.brandSub }}</span>
+					</span>
+				</a>
 
-						{%- if isLangMatch %}
-							{%- set keyLower = (entry.key or entry.title or '') | lower %}
-							{# Ocultar Manifiesto y Ciudadania #}
-							{%- if 'manifiesto' in keyLower or 'manifesto' in keyLower or 'manifeste' in keyLower or 'manifest' in keyLower or '宣言' in keyLower or 'ciudadania' in keyLower or 'ciudadanía' in keyLower %}
-								{# skip #}
-							{# Agrupar Links, Foro, X, Podcasts en desplegable #}
-							{%- elif 'link' in keyLower or 'foro' in keyLower or 'forum' in keyLower or '论坛' in keyLower or keyLower == 'x' or 'podcast' in keyLower or '播客' in keyLower %}
-								{%- set _ = dropdownItems.push(entry) %}
-							{%- else %}
-								<li class="nav-item"><a href="{{ entry.url }}"{% if entry.url == page.url %} aria-current="page"{% endif %}>{{ entry.title }}</a></li>
+				<button type="button" class="mobile-menu-toggle" id="mobileMenuToggle" aria-label="{{ ui.menuLabel }}" aria-expanded="false" aria-controls="topbarMenu">
+					<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+						<line x1="3" y1="6" x2="21" y2="6"></line>
+						<line x1="3" y1="12" x2="21" y2="12"></line>
+						<line x1="3" y1="18" x2="21" y2="18"></line>
+					</svg>
+				</button>
+
+				<div class="topbar-menu" id="topbarMenu">
+					<nav aria-label="Primary">
+						<h2 class="visually-hidden">Top level navigation menu</h2>
+						<ul class="nav">
+						{%- set dropdownItems = [] %}
+						{%- for entry in collections.all | eleventyNavigation %}
+							{%- set isLangMatch = false %}
+							{%- if curLang == 'en' and entry.url and entry.url.startsWith('/en/') %}{%- set isLangMatch = true %}
+							{%- elif curLang == 'fr' and entry.url and entry.url.startsWith('/fr/') %}{%- set isLangMatch = true %}
+							{%- elif curLang == 'pt' and entry.url and entry.url.startsWith('/pt/') %}{%- set isLangMatch = true %}
+							{%- elif curLang == 'it' and entry.url and entry.url.startsWith('/it/') %}{%- set isLangMatch = true %}
+							{%- elif curLang == 'de' and entry.url and entry.url.startsWith('/de/') %}{%- set isLangMatch = true %}
+							{%- elif curLang == 'el' and entry.url and entry.url.startsWith('/el/') %}{%- set isLangMatch = true %}
+							{%- elif curLang == 'cn' and entry.url and entry.url.startsWith('/cn/') %}{%- set isLangMatch = true %}
+							{%- elif curLang == 'ru' and entry.url and entry.url.startsWith('/ru/') %}{%- set isLangMatch = true %}
+							{%- elif (curLang == 'es') and entry.url and not entry.url.startsWith('/en/') and not entry.url.startsWith('/fr/') and not entry.url.startsWith('/pt/') and not entry.url.startsWith('/it/') and not entry.url.startsWith('/de/') and not entry.url.startsWith('/el/') and not entry.url.startsWith('/cn/') and not entry.url.startsWith('/ru/') %}{%- set isLangMatch = true %}
 							{%- endif %}
-						{%- endif %}
-					{%- endfor %}
 
-					{%- if dropdownItems.length > 0 %}
-						<li class="nav-item dropdown">
-							<a href="#" class="dropdown-toggle" onclick="event.preventDefault();" aria-expanded="false">Links <span class="dropdown-arrow">▾</span></a>
-							<ul class="dropdown-menu">
-								{%- for item in dropdownItems %}
-									<li><a href="{{ item.url }}"{% if item.url == page.url %} aria-current="page"{% endif %}>{{ item.title }}</a></li>
-								{%- endfor %}
-							</ul>
-						</li>
-					{%- endif %}
-					</ul>
-					{%- set hreflangUrls = page.url | hreflangUrls(collections) %}
-					{% languageSelector lang, page.url, languages, hreflangUrls %}
-					<button id="theme-toggle" class="theme-toggle-btn" aria-label="Cambiar Tema" title="Cambiar Tema Claro / Oscuro">
-						<span class="theme-icon-dark">🌙</span>
-						<span class="theme-icon-light" style="display:none;">☀️</span>
-					</button>
-					<a href="https://dominio.deft.work" class="cta-button">Reservar 🌍 Dominio .IA</a>
-				</nav>
+							{%- if isLangMatch %}
+								{%- set keyLower = (entry.key or entry.title or '') | lower %}
+								{%- if 'manifiesto' in keyLower or 'manifesto' in keyLower or 'manifeste' in keyLower or 'manifest' in keyLower or '宣言' in keyLower or 'ciudadania' in keyLower or 'ciudadanía' in keyLower %}
+									{%- set _ = dropdownItems.push(entry) %}
+								{%- elif 'link' in keyLower or 'foro' in keyLower or 'forum' in keyLower or '论坛' in keyLower or keyLower == 'x' or 'podcast' in keyLower or '播客' in keyLower %}
+									{%- set _ = dropdownItems.push(entry) %}
+								{%- else %}
+									<li class="nav-item"><a href="{{ entry.url }}"{% if entry.url == page.url %} aria-current="page"{% endif %}>{{ entry.title }}</a></li>
+								{%- endif %}
+							{%- endif %}
+						{%- endfor %}
+
+							<li class="nav-item">
+								<a href="{{ ui.nav6AbrilUrl }}">
+									<span class="nav-live-dot" aria-hidden="true"></span>
+									<span>{{ ui.nav6Abril }}</span>
+								</a>
+							</li>
+							<li class="nav-item">
+								<a href="/embajadores/"{% if page.url == '/embajadores/' %} aria-current="page"{% endif %}>{{ ui.navAmbassadors }}</a>
+							</li>
+
+							<li class="nav-item dropdown">
+								<a href="#" class="dropdown-toggle" onclick="event.preventDefault(); this.parentElement.classList.toggle('is-open');" aria-expanded="false">
+									<span>{{ ui.navMore }}</span>
+									<span class="dropdown-arrow" aria-hidden="true">▾</span>
+								</a>
+								<ul class="dropdown-menu">
+									<li><a href="https://odisea.deft.work" target="_blank" rel="noopener">{{ ui.linkOdyssey }} ↗</a></li>
+									<li><a href="/comite/">{{ ui.linkCommittee }}</a></li>
+									{%- for item in dropdownItems %}
+										<li><a href="{{ item.url }}"{% if item.url == page.url %} aria-current="page"{% endif %}>{{ item.title }}</a></li>
+									{%- endfor %}
+								</ul>
+							</li>
+						</ul>
+					</nav>
+
+					<div class="topbar-actions">
+						{% languageSelector curLang, page.url, languages, hreflangUrls %}
+						<button id="theme-toggle" class="theme-toggle-btn" type="button" aria-label="{{ ui.themeLabel }}" title="{{ ui.themeLabel }}">
+							<span class="theme-icon-dark" aria-hidden="true">🌙</span>
+							<span class="theme-icon-light" style="display:none;" aria-hidden="true">☀️</span>
+						</button>
+						<a href="https://dominio.deft.work" class="cta-button" target="_blank" rel="noopener">{{ ui.ctaDomain }} ↗</a>
+					</div>
+				</div>
 			</div>
 		</header>
-		<script>
-			document.addEventListener('DOMContentLoaded', () => {
-				const btn = document.getElementById('theme-toggle');
-				if (!btn) return;
-				const iconDark = btn.querySelector('.theme-icon-dark');
-				const iconLight = btn.querySelector('.theme-icon-light');
-				const updateUi = () => {
-					const isLight = document.documentElement.getAttribute('data-theme') === 'light';
-					if (iconDark && iconLight) {
-						iconDark.style.display = isLight ? 'none' : 'inline';
-						iconLight.style.display = isLight ? 'inline' : 'none';
-					}
-				};
-				updateUi();
-				btn.addEventListener('click', () => {
-					const curr = document.documentElement.getAttribute('data-theme');
-					const next = curr === 'light' ? 'dark' : 'light';
-					document.documentElement.setAttribute('data-theme', next);
-					localStorage.setItem('theme', next);
-					updateUi();
-				});
-			});
-		</script>
 
 		<main id="skip">
-		<ul class="post-metadata">
-			<li>				
-				<button onclick="window.open('https://github.com/elswork/anticitera.deft.work/edit/main{{ page.inputPath | replace('./', '/') }}', '_blank', 'noopener')" id="edit-github-btn">
-					{{ home[lang].buttons.edit_github }} {% icon "simpleicon:github", class="icon" %} GitHub
-				</button>
-				<button onclick="window.open('https://chng.it/hqCyzBpwgW', '_blank', 'noopener')" id="vote-change-org">
-					{{ home[lang].buttons.vote_change_org }} {% icon "simpleicon:c", class="icon" %}. Change.org
-				</button>
-				<button onclick="window.open('https://t.me/+oAeZGMsePDg2ZDI0', '_blank', 'noopener')" id="telegram-group">
-					{{ home[lang].buttons.telegram_group }} {% icon "simpleicon:telegram", class="icon" %} Telegram
-				</button>
-				<button onclick="window.open('https://anticitera.deft.work/comite/', '_blank', 'noopener')" id="suscribe-mail-list">
-					{{ home[lang].buttons.suscribe_mail_list }} {% icon "simpleicon:gmail", class="icon" %} {{ home[lang].buttons.mail_noun }}
-				</button>
-				<button onclick="if(navigator.share){navigator.share({title:document.title,url:window.location.href}).catch(()=>{});}else{const el=document.getElementById('footer-share-links');if(el)el.scrollIntoView({behavior:'smooth'});}" id="share-page-btn">
-					{{ home[lang].buttons.share or 'Compartir' }} 🔗
-				</button>
-			</li>
-		</ul>
-		<br>
-			{{ content | safe }}
-		<br>
+			{%- if isHomeLayout %}
+				{{ content | safe }}
+			{%- else %}
+				<div class="page-shell">
+					<article class="prose-card">
+						{{ content | safe }}
 
-
+						<div class="article-utility-bar">
+							<div class="utility-actions">
+								<a href="https://t.me/+oAeZGMsePDg2ZDI0" target="_blank" rel="noopener" class="utility-btn">
+									{% icon "simpleicon:telegram", class="icon" %}
+									<span>Telegram</span>
+								</a>
+								<a href="/comite/" class="utility-btn">
+									<span>{{ ui.linkCommittee }}</span>
+								</a>
+								<button type="button" class="utility-btn" onclick="if(navigator.share){navigator.share({title:document.title,url:window.location.href}).catch(()=>{});}else{const el=document.getElementById('footer-share-links');if(el)el.scrollIntoView({behavior:'smooth'});}">
+									<span>{{ ui.shareLabel }}</span>
+									<span aria-hidden="true">↗</span>
+								</button>
+							</div>
+							<a href="https://github.com/elswork/anticitera.deft.work/edit/main{{ page.inputPath | replace('./', '/') }}" target="_blank" rel="noopener" class="utility-btn">
+								{% icon "simpleicon:github", class="icon" %}
+								<span>{{ ui.editGithub }}</span>
+							</a>
+						</div>
+					</article>
+				</div>
+			{%- endif %}
 		</main>
 
-		<footer>
-			<div class="container">
-				<div class="social-media">
-					<!-- Botones para redes sociales -->
-					<button onclick="window.open('https://x.com/elswork', '_blank', 'noopener')" class="twitter-icon" title="Perfil en X" aria-label="Perfil en X">{% icon "simpleicon:x", class="icon_plus" %}</button>
-					<button onclick="window.open('https://github.dev/elswork/anticitera.deft.work', '_blank', 'noopener')" class="vscode-icon">{% icon "simpleicon:visualstudiocode", class="icon_plus" %}</button>
-					<button onclick="window.open('https://github.com/elswork/anticitera.deft.work', '_blank', 'noopener')" class="github-icon">{% icon "simpleicon:github", class="icon_plus" %}</button>
-					<button onclick="window.open('https://www.reddit.com/r/IslaAnticitera', '_blank', 'noopener')" class="reddit-icon">{% icon "simpleicon:reddit", class="icon_plus" %}</button>
-					<button onclick="window.open('/feed/feed.json', '_blank', 'noopener')" class="json-icon">{% icon "simpleicon:json", class="icon_plus" %}</button>
-					<button onclick="window.open('/feed/feed.xml', '_blank', 'noopener')" class="feedly-icon">{% icon "simpleicon:feedly", class="icon_plus" %}</button>
-					<button onclick="window.open('/llms.txt', '_blank', 'noopener')" class="robot-icon" title="llms.txt (IA & Bots)" aria-label="llms.txt">🤖</button>
+		<footer class="site-footer">
+			<div class="footer-inner">
+				<div class="footer-grid">
+					<div>
+						<a href="{{ langPrefix }}/" class="brand-lockup">
+							<span class="brand-emblem" aria-hidden="true">
+								<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75">
+									<circle cx="12" cy="12" r="8.5"></circle>
+									<circle cx="12" cy="12" r="3.5"></circle>
+								</svg>
+							</span>
+							<span class="brand-text">
+								<span class="brand-title">ANTICITERA <span class="brand-tld">.IA</span></span>
+							</span>
+						</a>
+						<p class="footer-desc">{{ ui.footerDesc }}</p>
+						<span class="footer-eci-badge">🏛️ ECI(2026)000012 · C(2026) 7098 final</span>
+					</div>
+
+					<div>
+						<h3 class="footer-heading">{{ ui.footerColInitiative }}</h3>
+						<ul class="footer-links">
+							<li><a href="{{ ui.nav6AbrilUrl }}">{{ ui.nav6Abril }} · 2027</a></li>
+							<li><a href="{{ langPrefix }}/about/">{{ ui.navProject }}</a></li>
+							<li><a href="/manifiesto/">{{ ui.linkManifesto }}</a></li>
+							<li><a href="/ciudadania/">{{ ui.linkCitizenship }}</a></li>
+							<li><a href="/embajadores/">{{ ui.navAmbassadors }}</a></li>
+						</ul>
+					</div>
+
+					<div>
+						<h3 class="footer-heading">{{ ui.footerColEcosystem }}</h3>
+						<ul class="footer-links">
+							<li><a href="https://dominio.deft.work" target="_blank" rel="noopener">{{ ui.ctaDomain }} ↗</a></li>
+							<li><a href="https://odisea.deft.work" target="_blank" rel="noopener">{{ ui.linkOdyssey }} ↗</a></li>
+							<li><a href="{{ langPrefix }}/blog/">{{ ui.navBlog }}</a></li>
+							<li><a href="/comite/">{{ ui.linkCommittee }}</a></li>
+							<li><a href="/podcasts/">{{ ui.linkPodcasts }}</a></li>
+						</ul>
+					</div>
+
+					<div>
+						<h3 class="footer-heading">{{ ui.footerColCommunity }}</h3>
+						<div class="footer-socials">
+							<a href="https://x.com/elswork" target="_blank" rel="noopener" class="social-btn" title="X (@elswork)" aria-label="X">{% icon "simpleicon:x", class="icon_plus" %}</a>
+							<a href="https://t.me/+oAeZGMsePDg2ZDI0" target="_blank" rel="noopener" class="social-btn" title="Telegram" aria-label="Telegram">{% icon "simpleicon:telegram", class="icon_plus" %}</a>
+							<a href="https://www.reddit.com/r/IslaAnticitera" target="_blank" rel="noopener" class="social-btn" title="Reddit" aria-label="Reddit">{% icon "simpleicon:reddit", class="icon_plus" %}</a>
+							<a href="https://github.com/elswork/anticitera.deft.work" target="_blank" rel="noopener" class="social-btn" title="GitHub" aria-label="GitHub">{% icon "simpleicon:github", class="icon_plus" %}</a>
+							<a href="/feed/feed.xml" target="_blank" rel="noopener" class="social-btn" title="RSS / Atom Feed" aria-label="RSS Feed">{% icon "simpleicon:feedly", class="icon_plus" %}</a>
+							<a href="/feed/feed.json" target="_blank" rel="noopener" class="social-btn" title="JSON Feed" aria-label="JSON Feed">{% icon "simpleicon:json", class="icon_plus" %}</a>
+							<a href="/llms.txt" target="_blank" rel="noopener" class="social-btn" title="llms.txt (IA & Agents)" aria-label="llms.txt">🤖</a>
+						</div>
+						<ul class="footer-links">
+							<li><a href="https://github.com/elswork/anticitera.deft.work/edit/main{{ page.inputPath | replace('./', '/') }}" target="_blank" rel="noopener">{{ ui.editGithub }} ↗</a></li>
+						</ul>
+					</div>
 				</div>
-				<p>Anticitera // Nación Digital 🌍 {{ 'now' | currentYear }}</p>
-				<div class="share-links" id="footer-share-links">
-					<!-- Botones para compartir -->
-					<button onclick="window.open('https://x.com/intent/post?text=' + encodeURIComponent(document.title + ' ' + window.location.href), '_blank', 'noopener')" class="twitter-icon" title="Compartir en X" aria-label="Compartir en X">{% icon "simpleicon:x", class="icon_plus" %}</button>
-					<button onclick="window.open('https://www.linkedin.com/feed/?shareActive=true&text=' + encodeURIComponent(document.title + ' ' + window.location.href), '_blank', 'noopener')" class="linkedin-icon" title="Compartir en LinkedIn" aria-label="Compartir en LinkedIn">{% icon "simpleicon:linkedin", class="icon_plus" %}</button>
-					<button onclick="window.open('https://wa.me/?text=' + encodeURIComponent(document.title + ' ' + window.location.href), '_blank', 'noopener')" class="whatsapp-icon" title="Compartir en WhatsApp" aria-label="Compartir en WhatsApp">{% icon "simpleicon:whatsapp", class="icon_plus" %}</button>
-					<button onclick="window.open('https://t.me/share/url?url=' + encodeURIComponent(window.location.href) + '&text=' + encodeURIComponent(document.title), '_blank', 'noopener')" class="telegram-icon" title="Compartir en Telegram" aria-label="Compartir en Telegram">{% icon "simpleicon:telegram", class="icon_plus" %}</button>
+
+				<div class="footer-bottom">
+					<p>© {{ 'now' | currentYear }} Anticitera · Nación Digital (.IA)</p>
+					<div class="footer-share-group" id="footer-share-links">
+						<span class="footer-share-label">{{ ui.shareLabel }}:</span>
+						<button type="button" onclick="window.open('https://x.com/intent/post?text=' + encodeURIComponent(document.title + ' ' + window.location.href), '_blank', 'noopener')" class="social-btn" title="X" aria-label="Share on X">{% icon "simpleicon:x", class="icon_plus" %}</button>
+						<button type="button" onclick="window.open('https://www.linkedin.com/feed/?shareActive=true&text=' + encodeURIComponent(document.title + ' ' + window.location.href), '_blank', 'noopener')" class="social-btn" title="LinkedIn" aria-label="Share on LinkedIn">{% icon "simpleicon:linkedin", class="icon_plus" %}</button>
+						<button type="button" onclick="window.open('https://wa.me/?text=' + encodeURIComponent(document.title + ' ' + window.location.href), '_blank', 'noopener')" class="social-btn" title="WhatsApp" aria-label="Share on WhatsApp">{% icon "simpleicon:whatsapp", class="icon_plus" %}</button>
+						<button type="button" onclick="window.open('https://t.me/share/url?url=' + encodeURIComponent(window.location.href) + '&text=' + encodeURIComponent(document.title), '_blank', 'noopener')" class="social-btn" title="Telegram" aria-label="Share on Telegram">{% icon "simpleicon:telegram", class="icon_plus" %}</button>
+					</div>
 				</div>
 			</div>
 		</footer>
 
-		<!-- Current page: {{ page.url | htmlBaseUrl }} -->
 		<script>
 			document.addEventListener('DOMContentLoaded', () => {
-				// Emoji support detection
+				// Theme toggle
+				const themeBtn = document.getElementById('theme-toggle');
+				if (themeBtn) {
+					const iconDark = themeBtn.querySelector('.theme-icon-dark');
+					const iconLight = themeBtn.querySelector('.theme-icon-light');
+					const updateThemeUi = () => {
+						const isLight = document.documentElement.getAttribute('data-theme') === 'light';
+						if (iconDark && iconLight) {
+							iconDark.style.display = isLight ? 'none' : 'inline';
+							iconLight.style.display = isLight ? 'inline' : 'none';
+						}
+					};
+					updateThemeUi();
+					themeBtn.addEventListener('click', () => {
+						const curr = document.documentElement.getAttribute('data-theme');
+						const next = curr === 'light' ? 'dark' : 'light';
+						document.documentElement.setAttribute('data-theme', next);
+						localStorage.setItem('theme', next);
+						updateThemeUi();
+					});
+				}
+
+				// Mobile drawer toggle
+				const siteHeader = document.getElementById('siteHeader');
+				const mobileToggle = document.getElementById('mobileMenuToggle');
+				if (siteHeader && mobileToggle) {
+					mobileToggle.addEventListener('click', () => {
+						const isOpen = siteHeader.classList.toggle('menu-open');
+						mobileToggle.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+					});
+				}
+
+				// Close custom dropdowns on outside click
+				document.addEventListener('click', (e) => {
+					document.querySelectorAll('.nav-item.dropdown.is-open').forEach(dd => {
+						if (!dd.contains(e.target)) dd.classList.remove('is-open');
+					});
+				});
+
+				// Emoji flag fallback detection
 				function hasEmojiSupport() {
 					const canvas = document.createElement('canvas');
 					const ctx = canvas.getContext('2d');
+					if (!ctx) return true;
 					canvas.width = 20;
 					canvas.height = 20;
-					
 					ctx.textBaseline = 'middle';
 					ctx.textAlign = 'center';
 					ctx.fillStyle = '#000';
 					ctx.font = '16px Arial';
 					ctx.fillText('🇪🇸', 10, 10);
-					
-					const imageData = ctx.getImageData(0, 0, 20, 20);
-					const data = imageData.data;
-					
-					// Check if pixels have color (not just black/white)
+					const data = ctx.getImageData(0, 0, 20, 20).data;
 					for (let i = 0; i < data.length; i += 4) {
-						const r = data[i];
-						const g = data[i + 1];
-						const b = data[i + 2];
-						const a = data[i + 3];
-						
-						if (a > 0 && (r !== g || g !== b)) {
+						if (data[i + 3] > 0 && (data[i] !== data[i + 1] || data[i + 1] !== data[i + 2])) {
 							return true;
 						}
 					}
 					return false;
 				}
-				
-				// If no emoji support, show SVG flags
+
 				if (!hasEmojiSupport()) {
-					document.querySelectorAll('.flag-emoji').forEach(emoji => {
-						emoji.style.display = 'none';
-					});
-					document.querySelectorAll('.flag-svg').forEach(svg => {
-						svg.style.display = 'block';
-					});
+					document.querySelectorAll('.flag-emoji').forEach(el => { el.style.display = 'none'; });
+					document.querySelectorAll('.flag-svg').forEach(el => { el.style.display = 'block'; });
 				}
 
-				// Language selector functionality
+				// Language selector dropdown
 				const languageSelector = document.querySelector('.language-selector');
 				if (languageSelector) {
 					const button = languageSelector.querySelector('.language-selector-button');
 					const dropdown = languageSelector.querySelector('.language-dropdown');
-					
-					button.addEventListener('click', (e) => {
-						e.stopPropagation();
-						languageSelector.classList.toggle('open');
-					});
-					
-					// Close dropdown when clicking outside
-					document.addEventListener('click', () => {
-						languageSelector.classList.remove('open');
-					});
-					
-					// Prevent dropdown from closing when clicking inside it
-					dropdown.addEventListener('click', (e) => {
-						e.stopPropagation();
-					});
-					
-					// Close dropdown on escape key
-					document.addEventListener('keydown', (e) => {
-						if (e.key === 'Escape') {
+					if (button && dropdown) {
+						button.addEventListener('click', (e) => {
+							e.stopPropagation();
+							languageSelector.classList.toggle('open');
+						});
+						document.addEventListener('click', () => {
 							languageSelector.classList.remove('open');
-						}
-					});
+						});
+						dropdown.addEventListener('click', (e) => {
+							e.stopPropagation();
+						});
+						document.addEventListener('keydown', (e) => {
+							if (e.key === 'Escape') languageSelector.classList.remove('open');
+						});
+					}
 				}
 
-
-			});
-		</script>
-		<script>
-			document.addEventListener('DOMContentLoaded', () => {
-				const galleries = document.querySelectorAll('.gallery');
-
-				galleries.forEach(gallery => {
+				// Galleries (/links/)
+				document.querySelectorAll('.gallery').forEach(gallery => {
 					const images = gallery.querySelectorAll('img');
-					let currentImageIndex = 0;
-					if (images.length > 0) {
-						images[currentImageIndex].style.display = 'block';
-					}
-
-					const showImage = (index) => {
-						if (images.length > 0) {
-							images[currentImageIndex].style.display = 'none';
-							currentImageIndex = (index + images.length) % images.length;
-							images[currentImageIndex].style.display = 'block';
-						}
+					let idx = 0;
+					if (images.length > 0) images[idx].style.display = 'block';
+					const showImage = (nextIdx) => {
+						if (!images.length) return;
+						images[idx].style.display = 'none';
+						idx = (nextIdx + images.length) % images.length;
+						images[idx].style.display = 'block';
 					};
-
-					const prevButton = gallery.querySelector('.gallery-prev');
-					const nextButton = gallery.querySelector('.gallery-next');
-
-					if (prevButton && nextButton) {
-						prevButton.addEventListener('click', () => {
-							showImage(currentImageIndex - 1);
-						});
-
-						nextButton.addEventListener('click', () => {
-							showImage(currentImageIndex + 1);
-						});
+					const prevBtn = gallery.querySelector('.gallery-prev');
+					const nextBtn = gallery.querySelector('.gallery-next');
+					if (prevBtn && nextBtn) {
+						prevBtn.addEventListener('click', () => showImage(idx - 1));
+						nextBtn.addEventListener('click', () => showImage(idx + 1));
 					}
 				});
 			});
 		</script>
-			<script type="module" src="{{ '/js/lite-yt-embed.js' | url }}"></script>
-			<script>{% getBundle "js" %}</script>
+		<script>{% getBundle "js" %}</script>
 		{% include "prometeo_widget.njk" %}
 		<script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
 		<script src="/js/prometeo.js"></script>

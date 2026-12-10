@@ -4,7 +4,7 @@ pagination:
   size: 1
   alias: tag
   addAllPagesToCollections: true
-layout: layouts/home.njk
+layout: layouts/base.njk
 eleventyComputed:
   title: "Записи с тегом “{{ tag }}”"
 permalink: /ru/tags/{{ tag | slugify }}/

@@ -1,21 +1,16 @@
 ---
-layout: layouts/home.njk
-pagination:
-  data: collections.germanPosts
-  size: 100
-  alias: posts
-  reverse: true
-permalink: /de/blog{% if pagination.pageNumber > 0 %}/page-{{ pagination.pageNumber + 1 }}{% endif %}/
+layout: layouts/base.njk
+title: "Offizielle Mitteilungen & Blog | Antikythera .IA"
+permalink: /de/blog/
 lang: "de"
 eleventyNavigation:
   key: Blog
   title: Blog
   url: /de/blog/
   order: 2
-eleventyComputed:
-  title: "{% if pagination.pageNumber > 0 %}Blog Seite {{ pagination.pageNumber + 1}} - {% endif %}Archiv"
 ---
+<h1>Offizielle Mitteilungen & Archiv</h1>
+<p>Institutionelle Berichte zur Europäischen Bürgerinitiative <strong>ECI(2026)000012</strong> und Essays zur digitalen Souveränität.</p>
 
-{% set postslist = posts %}
-{% set postslistCounter = postslist | length %}
+{% set postslist = collections.posts_by_lang[lang] %}
 {% include "postslist.njk" %}

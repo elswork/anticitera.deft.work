@@ -1,329 +1,245 @@
+/* ==========================================================================
+   BUNDLE.CSS — COMPONENTES SECUNDARIOS (FORO GITHUB, LINKS, GALERÍAS, ICONOS)
+   Adaptados al sistema visual Obsidiana / Mármol / Bronce
+   ========================================================================== */
+
 .icon {
-    width: 1em;  /* o el tamaño que prefieras en relación con el tamaño de fuente circundante */
-    height: 1em;
-}
-
-img {
-    max-width: 100%;
-}
-img[width] {
-    width: auto; /* Defer to max-width */
-}
-img[width][height] {
-    height: auto; /* Preserve aspect ratio */
-}
-
-footer {
-    background-color: #997d7d; /* Color de fondo del footer */
-    color: white; /* Color del texto */
-    padding: 20px 0; /* Espaciado interno */
-    font-size: 0.9em; /* Tamaño de la fuente */
-}
-
-footer .container {
-    width: 80%;
-    margin: 0 auto; /* Centrado del contenido */
-    display: flex;
-    flex-direction: row;
-    flex-wrap: wrap;
-    align-items: center;
-    gap: 15px;
-    justify-content: space-between;
-}
-
-footer .social-media{
-    display: flex;
-    gap: 15px;
-    justify-content: center;
-}
-
-footer .share-links {
-    display: flex;
-    gap: 15px;
-    justify-content: center;
-}
-
-footer a {
-    color: white; /* Color de los enlaces */
-    text-decoration: none; /* Remueve el subrayado de los enlaces */
-    transition: color 0.3s ease; /* Transición suave para el color */
-}
-
-footer a:hover {
-    color: #aaa; /* Color de los enlaces al pasar el ratón por encima */
+	width: 1em;
+	height: 1em;
+	vertical-align: -0.125em;
 }
 
 .icon_plus {
-    width: 1.5em; /* Tamaño de los iconos */
-    height: 1.5em;
+	width: 1.15em;
+	height: 1.15em;
 }
 
-footer p {
-    margin: 0; /* Remueve el margen por defecto del párrafo */
-    text-align: center;
+img {
+	max-width: 100%;
 }
 
-button {
-    background: none;
-    border: none;
-    cursor: pointer;
-    padding: 0;
-    margin: 0;
+img[width] {
+	width: auto;
 }
 
-button:focus {
-    outline: none;
+img[width][height] {
+	height: auto;
 }
 
-/* Estilos específicos para cada icono de redes sociales */
-.twitter-icon { color: #333; }
-.vscode-icon { color: #007ACC; }
-.github-icon { color: #333; }
-.reddit-icon { color: #ff4500; }
-.json-icon { color: #F5A623; }
-.feedly-icon { color: #2BB24C; }
-.robot-icon { color: #00f2fe; font-size: 1.1em; cursor: pointer; transition: transform 0.2s ease; }
-.robot-icon:hover { transform: scale(1.2); }
-.linkedin-icon { color: #0077B5; }
-.whatsapp-icon { color: #25D366; }
-.facebook-icon { color: #4267B2; }
-
+/* GitHub Issues / Foro Comunitario */
 .issue-container {
-    background-color: #f9f9f9;
-    border: 1px solid #ddd;
-    padding: 15px;
-    margin-bottom: 20px;
-    border-radius: 5px;
+	background: var(--surface-card, rgba(11, 19, 38, 0.82));
+	border: 1px solid var(--bronze-border, rgba(200, 157, 60, 0.24));
+	padding: 1.25rem;
+	margin-bottom: 1.25rem;
+	border-radius: 16px;
+	box-shadow: var(--shadow-card);
 }
 
 .issue-header {
-    background-color: #007bff;
-    color: white;
-    padding: 10px;
-    border-radius: 5px;
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    margin-bottom: 15px;
+	background: var(--surface-subtle, rgba(200, 157, 60, 0.08));
+	border: 1px solid var(--border-neutral, rgba(148, 163, 184, 0.16));
+	color: var(--text-primary);
+	padding: 0.75rem 1rem;
+	border-radius: 10px;
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+	flex-wrap: wrap;
+	gap: 0.5rem;
+	margin-bottom: 1rem;
 }
 
-.issue-header h3, .issue-header .issue-user {
-    margin: 0;
+.issue-header h3,
+.issue-header .issue-user {
+	margin: 0;
+	font-size: 1.05rem;
 }
 
 .issue-author-avatar {
-    width: 25px;
-    height: 25px;
-    border-radius: 50%;
-    margin-right: 10px;
+	width: 26px;
+	height: 26px;
+	border-radius: 50%;
+	margin-right: 8px;
+	vertical-align: middle;
 }
 
 .issue-author-link {
-    color: white;
-    text-decoration: none;
+	color: var(--bronze-light) !important;
+	text-decoration: none;
+	font-weight: 600;
 }
 
 .issue-author-link:hover {
-    text-decoration: underline;
+	text-decoration: underline;
 }
 
 .issue-body {
-    margin-bottom: 15px;
-    font-size: 1em;
-    line-height: 1.6;
-    color: #555;
+	margin-bottom: 1rem;
+	font-size: 0.96rem;
+	line-height: 1.65;
+	color: var(--text-secondary);
 }
 
 .issue-footer {
-    background-color: #e7f3ff; /* Color claro acorde a la cabecera */
-    padding: 10px;
-    border-radius: 5px;
-    display: flex;
-    justify-content: space-between;
-    flex-wrap: wrap;
-    margin: 0 auto; /* Centrado del contenido */
-    flex-direction: row;
-    align-items: center;
-    gap: 15px;
+	background: var(--surface-subtle, rgba(200, 157, 60, 0.06));
+	padding: 0.65rem 0.9rem;
+	border-radius: 10px;
+	display: flex;
+	justify-content: space-between;
+	flex-wrap: wrap;
+	align-items: center;
+	gap: 0.75rem;
+	font-size: 0.84rem;
+	color: var(--text-muted);
 }
 
-.issue-footer-left, .issue-footer-right {
-    display: flex;
-    align-items: center;
-}
-
-.issue-footer-left > span, .issue-footer-right > span {
-    margin-right: 15px; /* Espaciado entre elementos */
+.issue-footer-left,
+.issue-footer-right {
+	display: flex;
+	align-items: center;
+	gap: 0.75rem;
 }
 
 .issue-created-at {
-    position: relative;
-    display: inline-block;
+	position: relative;
+	display: inline-block;
 }
 
 .issue-updated-at {
-    display: none;
-    position: absolute;
-    background-color: #f9f9f9;
-    padding: 5px;
-    border: 1px solid #ddd;
-    border-radius: 3px;
-    left: 0;
-    top: 100%;
+	display: none;
+	position: absolute;
+	background: var(--bg-deep, #080E1C);
+	color: var(--text-primary);
+	padding: 0.35rem 0.6rem;
+	border: 1px solid var(--bronze-border);
+	border-radius: 6px;
+	left: 0;
+	top: calc(100% + 4px);
+	white-space: nowrap;
+	z-index: 20;
 }
 
 .issue-created-at:hover .issue-updated-at {
-    display: block;
+	display: block;
 }
 
-#edit-github-btn, #vote-change-org, #telegram-group, #suscribe-mail-list, #toggle-comments-btn {
-    background: rgba(30, 41, 59, 0.7);
-    color: #e2e8f0;
-    border: 1px solid rgba(255, 255, 255, 0.1);
-    padding: 10px 18px;
-    font-size: 0.9em;
-    font-weight: 600;
-    font-family: 'Inter', sans-serif;
-    cursor: pointer;
-    border-radius: 12px;
-    display: inline-flex;
-    align-items: center;
-    gap: 8px;
-    margin: 4px;
-    transition: all 0.25s ease;
-    backdrop-filter: blur(8px);
+.issue-link,
+.issue-link-create,
+#toggle-comments-btn {
+	background: var(--surface-subtle);
+	color: var(--bronze-light) !important;
+	border: 1px solid var(--bronze-border);
+	padding: 0.52rem 1rem;
+	text-decoration: none !important;
+	font-size: 0.86rem;
+	font-weight: 600;
+	cursor: pointer;
+	border-radius: 999px;
+	display: inline-flex;
+	align-items: center;
+	gap: 0.4rem;
+	margin: 4px;
+	transition: all 0.2s ease;
 }
 
-#edit-github-btn:hover {
-    background: rgba(240, 80, 50, 0.15);
-    border-color: rgba(240, 80, 50, 0.4);
-    color: #ff7a59;
-    transform: translateY(-2px);
-    box-shadow: 0 6px 16px rgba(240, 80, 50, 0.2);
+.issue-link:hover,
+.issue-link-create:hover,
+#toggle-comments-btn:hover {
+	background: rgba(200, 157, 60, 0.18);
+	border-color: var(--bronze-border-strong);
+	transform: translateY(-1px);
 }
 
-#vote-change-org:hover {
-    background: rgba(147, 51, 234, 0.15);
-    border-color: rgba(147, 51, 234, 0.4);
-    color: #c084fc;
-    transform: translateY(-2px);
-    box-shadow: 0 6px 16px rgba(147, 51, 234, 0.2);
-}
-
-#telegram-group:hover {
-    background: rgba(56, 189, 248, 0.15);
-    border-color: rgba(56, 189, 248, 0.4);
-    color: #38bdf8;
-    transform: translateY(-2px);
-    box-shadow: 0 6px 16px rgba(56, 189, 248, 0.2);
-}
-
-#suscribe-mail-list:hover {
-    background: rgba(234, 179, 8, 0.15);
-    border-color: rgba(234, 179, 8, 0.4);
-    color: #fde047;
-    transform: translateY(-2px);
-    box-shadow: 0 6px 16px rgba(234, 179, 8, 0.2);
-}
-
-
-
-/* Estilos existentes para el modo claro */
-.issue-link, .issue-link-create {
-    background-color: #28a745; /* Color de fondo */
-    color: white; /* Color del texto */
-    border: none; /* Sin bordes */
-    padding: 10px 15px; /* Espaciado interno */
-    text-decoration: none; /* Sin subrayado */
-    font-size: 1em; /* Tamaño de la fuente */
-    cursor: pointer; /* Cursor como puntero */
-    border-radius: 5px; /* Bordes redondeados */
-    display: inline-block; /* Alineación con otros elementos */
-    margin: 5px; /* Margen alrededor del botón */
-    transition: background-color 0.3s; /* Transición suave para el hover */
-}
-
-.issue-link:hover, .issue-link-create:hover {
-    background-color: #218838; /* Color de fondo al pasar el ratón por encima */
-}
-
-/* Ajustes específicos para el modo oscuro */
-@media (prefers-color-scheme: dark) {
-    .issue-link, .issue-link-create {
-        background-color: #4caf50; /* Un verde más claro para mayor contraste */
-        color: #000000; /* Texto negro para mayor visibilidad */
-    }
-
-    .issue-link:hover, .issue-link-create:hover {
-        background-color: #388e3c; /* Un verde más oscuro para el efecto hover */
-    }
-}
-
+/* Links Directory (/links/) */
 .links-container {
-    margin: 0;
-    padding: 0;
+	margin: 1.5rem 0 0;
+	padding: 0;
+	display: grid;
+	gap: 1.25rem;
 }
 
 .link-item {
-    margin-bottom: 20px;
-    border: 1px solid #ddd;
-    padding: 10px;
-    border-radius: 5px;
+	background: var(--surface-subtle, rgba(200, 157, 60, 0.06));
+	border: 1px solid var(--bronze-border, rgba(200, 157, 60, 0.24));
+	padding: 1.35rem;
+	border-radius: 16px;
 }
 
 .link-title {
-    font-size: 1.2em;
-    color: #007bff;
-    text-decoration: none;
+	font-family: var(--font-family-serif, Georgia, serif);
+	font-size: 1.3rem;
+	font-weight: 700;
+	color: var(--text-primary) !important;
+	text-decoration: none !important;
+}
+
+.link-title:hover {
+	color: var(--bronze-light) !important;
 }
 
 .link-description {
-    margin: 10px 0;
+	margin: 0.6rem 0 1rem;
+	color: var(--text-secondary);
+	font-size: 0.94rem;
 }
 
+/* Galleries & Responsive Video Containers */
 .gallery {
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    position: relative;
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	position: relative;
+	min-height: 80px;
 }
 
 .gallery img {
-    max-height: 300px;
-    width: auto;
-    display: none;
+	max-height: 320px;
+	width: auto;
+	display: none;
+	border-radius: 12px;
 }
 
-.gallery-prev, .gallery-next {
-    position: absolute;
-    top: 50%;
-    transform: translateY(-50%);
-    background-color: #ddd;
-    border: none;
-    padding: 5px 10px;
-    cursor: pointer;
-}
-
-.gallery-prev {
-    left: 10px;
-}
-
+.gallery-prev,
 .gallery-next {
-    right: 10px;
+	position: absolute;
+	top: 50%;
+	transform: translateY(-50%);
+	background: var(--surface-glass, rgba(5, 8, 17, 0.82));
+	color: var(--text-primary);
+	border: 1px solid var(--bronze-border);
+	border-radius: 999px;
+	width: 36px;
+	height: 36px;
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	cursor: pointer;
+	z-index: 5;
 }
+
+.gallery-prev:hover,
+.gallery-next:hover {
+	border-color: var(--bronze-gold);
+}
+
+.gallery-prev { left: 10px; }
+.gallery-next { right: 10px; }
 
 .video-container {
-    position: relative;
-    width: 100%; /* O un ancho máximo específico si lo prefieres */
-    padding-top: 56.25%; /* Proporción para vídeos de YouTube (16:9) */
-    margin: 15px 0;
+	position: relative;
+	width: 100%;
+	padding-top: 56.25%;
+	margin: 1rem 0;
+	border-radius: 14px;
+	overflow: hidden;
+	border: 1px solid var(--bronze-border);
 }
 
 .video-container iframe {
-    position: absolute;
-    top: 0;
-    left: 0;
-    width: 100%;
-    height: 100%;
+	position: absolute;
+	top: 0;
+	left: 0;
+	width: 100%;
+	height: 100%;
 }
-

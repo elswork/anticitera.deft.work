@@ -1,11 +1,13 @@
 ---
-layout: layouts/home.njk
+layout: layouts/base.njk
+title: "Официальные коммюнике и Блог | Антикитера .IA"
 eleventyNavigation:
   key: Блог
   order: 2
 lang: "ru"
 ---
-<h1>Блог</h1>
+<h1>Официальные коммюнике и Архив</h1>
+<p>Официальные новости Европейской гражданской инициативы <strong>ECI(2026)000012</strong> и эссе о цифровом суверенитете.</p>
 
 {% set postslist = collections.posts_by_lang[lang] %}
 {% include "postslist.njk" %}

@@ -277,9 +277,15 @@ module.exports = function (eleventyConfig) {
 	});
 
 	// Filters
-	eleventyConfig.addFilter("readableDate", (dateObj, format, zone) => {
+	eleventyConfig.addFilter("readableDate", (dateObj, format, zone, locale) => {
 		// Formatting tokens for Luxon: https://moment.github.io/luxon/#/formatting?id=table-of-tokens
-		return DateTime.fromJSDate(dateObj, { zone: zone || "utc" }).toFormat(format || "dd LLLL yyyy");
+		const langCode = locale || "es";
+		const luxonLocale = langCode === "cn" ? "zh-CN" : langCode;
+		const dt = DateTime.fromJSDate(dateObj, { zone: zone || "utc" }).setLocale(luxonLocale);
+		if (langCode === "cn" && (!format || format.includes("LLLL"))) {
+			return dt.toFormat("yyyy年LL月dd日");
+		}
+		return dt.toFormat(format || "dd LLLL yyyy");
 	});
 
 	eleventyConfig.addFilter('htmlDateString', (dateObj) => {

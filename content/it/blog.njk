@@ -1,12 +1,14 @@
 ---
-layout: layouts/home.njk
+layout: layouts/base.njk
+title: "Comunicati Ufficiali & Blog | Anticitera .IA"
 eleventyNavigation:
   key: Blog
   order: 2
 permalink: /it/blog/
 lang: "it"
 ---
-<h1>Blog</h1>
+<h1>Comunicati Ufficiali e Archivio</h1>
+<p>Aggiornamenti istituzionali sull'Iniziativa dei Cittadini Europei <strong>ECI(2026)000012</strong> e saggi sulla sovranità digitale.</p>
 
 {% set postslist = collections.posts_by_lang[lang] %}
 {% include "postslist.njk" %}

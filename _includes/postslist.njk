@@ -1,9 +1,15 @@
+{%- set curLang = lang or metadata.language or "es" -%}
 {%- css %}.postlist { counter-reset: start-from {{ (postslistCounter or postslist.length) + 1 }} }{% endcss %}
 <ol reversed class="postlist">
 {% for post in postslist | reverse %}
 	<li class="postlist-item{% if post.url == url %} postlist-item-active{% endif %}">
+		<div class="postlist-meta-row">
+			<time class="postlist-date" datetime="{{ post.date | htmlDateString }}">{{ post.date | readableDate("dd LLLL yyyy", "utc", curLang) }}</time>
+		</div>
 		<a href="{{ post.url }}" class="postlist-link">{% if post.data.title %}{{ post.data.title }}{% else %}<code>{{ post.url }}</code>{% endif %}</a>
-		<time class="postlist-date" datetime="{{ post.date | htmlDateString }}">{{ post.date | readableDate("LLLL yyyy") }}</time>
+		{%- if post.data.description %}
+		<p class="postlist-excerpt">{{ post.data.description }}</p>
+		{%- endif %}
 	</li>
 {% endfor %}
 </ol>

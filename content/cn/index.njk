@@ -1,19 +1,9 @@
 ---
 layout: layouts/home.njk
+title: "安提基特拉数字国度 | 主权域名 .IA 与 ECI(2026)000012"
 eleventyNavigation:
-  key: Home
+  key: 首页
   order: 1
 numberOfLatestPostsToShow: 3
+lang: "cn"
 ---
-{% set postsCount = collections.posts_by_lang[lang] | length %}
-{% set latestPostsCount = postsCount | min(numberOfLatestPostsToShow) %}
-<h1>最新的 {{ latestPostsCount }}篇文章</h1>
-
-{% set postslist = collections.posts_by_lang[lang] | head(-1 * numberOfLatestPostsToShow) %}
-{% set postslistCounter = postsCount %}
-{% include "postslist.njk" %}
-
-{% set morePosts = postsCount - numberOfLatestPostsToShow %}
-{% if morePosts > 0 %}
-<p>更多 {{ morePosts }} 篇文章可以在<a href="/{{ lang }}/blog/">存档</a>中找到。</p>
-{% endif %}

@@ -1,11 +1,13 @@
 ---
-layout: layouts/home.njk
+layout: layouts/base.njk
+title: "Comunicados Oficiales y Blog | Anticitera .IA"
 eleventyNavigation:
   key: Blog
   order: 2
 lang: "es"
 ---
-<h1>Blog</h1>
+<h1>Comunicados Oficiales y Archivo</h1>
+<p>Crónicas, comunicados institucionales sobre el expediente europeo <strong>ECI(2026)000012</strong> y ensayos sobre soberanía digital e Inteligencia Aumentada.</p>
 
 {% set postslist = collections.posts_by_lang[lang] %}
 {% include "postslist.njk" %}
