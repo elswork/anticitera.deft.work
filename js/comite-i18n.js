@@ -413,21 +413,6 @@ document.addEventListener('DOMContentLoaded', () => {
     const langSwitch = document.getElementById('langSwitch');
     const form = document.getElementById('iceForm');
     const successMsg = document.getElementById('successMsg');
-    
-    // 1. Detect language
-    const browserLang = (navigator.language || navigator.userLanguage).split('-')[0];
-    let currentLang = localStorage.getItem('iceLang') || (dictionary[browserLang] ? browserLang : 'es');
-    
-    // Set initial value
-    langSwitch.value = currentLang;
-    applyLanguage(currentLang);
-
-    // 2. Handle change
-    langSwitch.addEventListener('change', (e) => {
-        currentLang = e.target.value;
-        localStorage.setItem('iceLang', currentLang);
-        applyLanguage(currentLang);
-    });
 
     const shareLabelByLang = {
         es: "Compartir en redes sociales", en: "Share on social media", fr: "Partager sur les réseaux sociaux",
@@ -439,6 +424,25 @@ document.addEventListener('DOMContentLoaded', () => {
         nl: "Delen op sociale media", pl: "Udostępnij w mediach społecznościowych", ro: "Distribuie pe rețelele sociale",
         sk: "Zdieľať na sociálnych sieťach", sl: "Deli na družbenih omrežjih", sv: "Dela i sociala medier"
     };
+
+    // 1. Detect language
+    const browserLang = (navigator.language || navigator.userLanguage).split('-')[0];
+    let currentLang = localStorage.getItem('iceLang') || (dictionary[browserLang] ? browserLang : 'es');
+
+    // Set initial value
+    if (langSwitch) {
+        langSwitch.value = currentLang;
+    }
+    applyLanguage(currentLang);
+
+    // 2. Handle change
+    if (langSwitch) {
+        langSwitch.addEventListener('change', (e) => {
+            currentLang = e.target.value;
+            localStorage.setItem('iceLang', currentLang);
+            applyLanguage(currentLang);
+        });
+    }
 
     function applyLanguage(lang) {
         const texts = dictionary[lang];
@@ -472,37 +476,39 @@ document.addEventListener('DOMContentLoaded', () => {
     }
 
     // 3. Handle Form Submit
-    form.addEventListener('submit', async (e) => {
-        e.preventDefault();
-        const email = document.getElementById('emailInput').value;
-        const button = form.querySelector('button');
-        const originalText = button.textContent;
-        button.textContent = "...";
-        button.disabled = true;
-        
-        try {
-            // Apuntamos al proxy inverso en el subdominio dedicado
-            const apiUrl = 'https://us-central1-dominio-deft-work.cloudfunctions.net/subscribeICE';
-                
-            const response = await fetch(apiUrl, {
-                method: 'POST',
-                headers: { 'Content-Type': 'application/json' },
-                body: JSON.stringify({ email, lang: currentLang })
-            });
+    if (form) {
+        form.addEventListener('submit', async (e) => {
+            e.preventDefault();
+            const email = document.getElementById('emailInput').value;
+            const button = form.querySelector('button');
+            const originalText = button.textContent;
+            button.textContent = "...";
+            button.disabled = true;
             
-            if (response.ok) {
-                form.style.display = 'none';
-                successMsg.style.display = 'block';
-            } else {
+            try {
+                // Apuntamos al proxy inverso en el subdominio dedicado
+                const apiUrl = 'https://us-central1-dominio-deft-work.cloudfunctions.net/subscribeICE';
+                    
+                const response = await fetch(apiUrl, {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify({ email, lang: currentLang })
+                });
+                
+                if (response.ok) {
+                    form.style.display = 'none';
+                    successMsg.style.display = 'block';
+                } else {
+                    alert(dictionary[currentLang].error);
+                    button.textContent = originalText;
+                    button.disabled = false;
+                }
+            } catch (error) {
+                console.error(error);
                 alert(dictionary[currentLang].error);
                 button.textContent = originalText;
                 button.disabled = false;
             }
-        } catch (error) {
-            console.error(error);
-            alert(dictionary[currentLang].error);
-            button.textContent = originalText;
-            button.disabled = false;
-        }
-    });
+        });
+    }
 });
