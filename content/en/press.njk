@@ -1,0 +1,252 @@
+---
+layout: layouts/landing.njk
+title: Press Kit · Media Room — ECI(2026)000012 (.IA)
+description: "Official press kit, verified facts, authorised quotes, European Commission decision PDF, and copyright-cleared visuals for European Citizens' Initiative ECI(2026)000012 (.IA)."
+permalink: /en/press/index.html
+---
+
+<style>
+	.pk-topbar {
+		display: flex; justify-content: space-between; align-items: center; gap: .75rem;
+		margin-bottom: 1.5rem; position: relative; z-index: 10; flex-wrap: wrap;
+	}
+	.pk-pill {
+		display: inline-flex; align-items: center; gap: .45rem; padding: .45rem .95rem;
+		border-radius: 999px; background: rgba(3, 7, 18, 0.78); color: var(--text-color);
+		border: 1px solid var(--glass-border); text-decoration: none; font-size: .85rem;
+		font-weight: 600; transition: border-color .2s, background .2s;
+	}
+	.pk-pill:hover, .pk-pill:focus-visible { border-color: var(--accent); background: rgba(6, 182, 212, 0.12); }
+	.pk-badge {
+		display: inline-block; padding: .3rem .8rem; border-radius: 999px; font-size: .75rem;
+		font-weight: 700; letter-spacing: .12em; text-transform: uppercase;
+		background: rgba(6, 182, 212, 0.14); border: 1px solid rgba(6, 182, 212, 0.4);
+		color: var(--accent); margin-bottom: .9rem;
+	}
+	.pk-grid {
+		display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+		gap: 1rem; margin: 1.5rem 0;
+	}
+	.pk-card {
+		padding: 1.4rem; border-radius: 16px; background: var(--card-bg);
+		border: 1px solid var(--glass-border); text-align: left;
+	}
+	.pk-card h2, .pk-card h3 {
+		font-family: 'Cinzel', serif; margin: 0 0 .7rem; color: var(--text-color);
+	}
+	.pk-card h2 { font-size: 1.35rem; }
+	.pk-card h3 { font-size: 1.05rem; color: var(--accent); }
+	.pk-card p { color: var(--text-muted); line-height: 1.65; font-size: .95rem; }
+	.pk-lead-box {
+		padding: 1.6rem; border-radius: 18px;
+		background: linear-gradient(135deg, rgba(6, 182, 212, 0.12), rgba(139, 92, 246, 0.12));
+		border: 1px solid rgba(6, 182, 212, 0.35); text-align: left; margin-bottom: 1.5rem;
+	}
+	.pk-lead-box p { margin: 0; font-size: 1.08rem; line-height: 1.7; color: var(--text-color); }
+	.pk-facts {
+		display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+		gap: .85rem; margin: 1.4rem 0;
+	}
+	.pk-fact {
+		padding: 1rem 1.1rem; border-radius: 14px; background: rgba(3, 7, 18, 0.65);
+		border: 1px solid var(--glass-border); text-align: left;
+	}
+	.pk-fact-label { font-size: .72rem; text-transform: uppercase; letter-spacing: .1em; color: var(--accent); font-weight: 700; }
+	.pk-fact-val { font-size: 1.05rem; font-weight: 700; color: var(--text-color); margin-top: .25rem; }
+	.pk-fact-sub { font-size: .82rem; color: var(--text-muted); margin-top: .2rem; }
+	.pk-quote {
+		position: relative; padding: 1.25rem 1.35rem; border-left: 3px solid var(--accent);
+		background: rgba(3, 7, 18, 0.55); border-radius: 0 12px 12px 0; margin: .85rem 0;
+	}
+	.pk-quote blockquote { margin: 0 0 .5rem; font-style: italic; color: var(--text-color); font-size: .98rem; line-height: 1.6; }
+	.pk-quote footer { display: flex; justify-content: space-between; align-items: center; gap: .5rem; flex-wrap: wrap; font-size: .82rem; color: var(--text-muted); }
+	.pk-copy-btn {
+		padding: .3rem .75rem; border-radius: 8px; border: 1px solid rgba(6, 182, 212, 0.4);
+		background: rgba(6, 182, 212, 0.12); color: var(--accent); font-size: .78rem;
+		font-weight: 600; cursor: pointer;
+	}
+	.pk-copy-btn:hover { background: rgba(6, 182, 212, 0.25); }
+	.pk-media-grid {
+		display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+		gap: 1rem; margin-top: 1rem;
+	}
+	.pk-media {
+		border-radius: 14px; overflow: hidden; background: rgba(3, 7, 18, 0.72);
+		border: 1px solid var(--glass-border); display: flex; flex-direction: column;
+	}
+	.pk-media img { width: 100%; aspect-ratio: 16 / 9; object-fit: cover; display: block; }
+	.pk-media-body { padding: .95rem; flex: 1; display: flex; flex-direction: column; justify-content: space-between; gap: .6rem; }
+	.pk-media-title { font-weight: 700; font-size: .92rem; color: var(--text-color); }
+	.pk-media-cap { font-size: .8rem; color: var(--text-muted); line-height: 1.45; }
+	.pk-btn-primary {
+		display: inline-flex; align-items: center; justify-content: center; gap: .45rem;
+		padding: .65rem 1.15rem; border-radius: 10px; font-weight: 700; font-size: .88rem;
+		text-decoration: none; color: #030712; background: var(--accent); transition: opacity .2s;
+	}
+	.pk-btn-primary:hover { opacity: .9; }
+	.pk-btn-sec {
+		display: inline-flex; align-items: center; justify-content: center; gap: .45rem;
+		padding: .55rem 1rem; border-radius: 10px; font-weight: 600; font-size: .84rem;
+		text-decoration: none; color: var(--text-color); background: rgba(6, 182, 212, 0.1);
+		border: 1px solid rgba(6, 182, 212, 0.35);
+	}
+	.pk-btn-sec:hover { border-color: var(--accent); }
+	.pk-actions { display: flex; flex-wrap: wrap; gap: .75rem; margin-top: 1rem; }
+</style>
+
+<div class="landing-container">
+	<div class="pk-topbar">
+		<a href="/en/" class="pk-pill" aria-label="Back to Home">← Home · anticitera.deft.work</a>
+		<a href="/prensa/" class="pk-pill">🇪🇸 Sala de Prensa (ES)</a>
+	</div>
+
+	<div class="epic-header">
+		<span class="pk-badge">Official Media Room · Press Kit</span>
+		<h1 style="margin-bottom: .6rem;">Global AI’s Postal Address Is in the Caribbean: Seven EU Citizens Register Official <code>.IA</code> Initiative in Brussels</h1>
+		<p style="color: var(--text-muted); max-width: 70ch; margin: 0 auto;">
+			Verified facts, European Commission links, authorised quotes, and copyright-cleared editorial visuals for journalists, podcasts, and European media.
+		</p>
+	</div>
+
+	<div class="pk-lead-box">
+		<p>
+			<strong>The 30-second pitch:</strong> Every time you visit an artificial intelligence website ending in <code>.ai</code>, you are using the country-code domain of <strong>Anguilla</strong>, a Caribbean island of roughly 16,000 inhabitants earning tens of millions per year from domain fees. In October 2026, a grassroots Citizens’ Committee spanning seven EU Member States secured formal European Commission registration for European Citizens’ Initiative <strong><code>ECI(2026)000012</code></strong> (Implementing Decision <code>C(2026) 7098</code>) proposing an open, verifiable European digital space under <strong><code>.ia</code></strong>. The 12-month signature collection window opens on <strong>6 April 2027</strong>.
+		</p>
+	</div>
+
+	<div class="pk-facts">
+		<div class="pk-fact">
+			<div class="pk-fact-label">Official EU Registration</div>
+			<div class="pk-fact-val">ECI(2026)000012</div>
+			<div class="pk-fact-sub">Commission Decision C(2026) 7098</div>
+		</div>
+		<div class="pk-fact">
+			<div class="pk-fact-label">Signature Launch</div>
+			<div class="pk-fact-val">6 April 2027</div>
+			<div class="pk-fact-sub">12 months · 1,000,000 EU signatures</div>
+		</div>
+		<div class="pk-fact">
+			<div class="pk-fact-label">Citizens’ Committee</div>
+			<div class="pk-fact-val">7 EU Member States</div>
+			<div class="pk-fact-sub">100% independent grassroots initiative</div>
+		</div>
+		<div class="pk-fact">
+			<div class="pk-fact-label">Official Source</div>
+			<div class="pk-fact-val"><a href="https://citizens-initiative.europa.eu/initiatives/details/2026/000012_en" target="_blank" rel="noopener" style="color: var(--accent);">europa.eu Register ↗</a></div>
+			<div class="pk-fact-sub"><a href="/C_2026_7098_ES.pdf" style="color: var(--text-muted);">Official PDF (ES)</a></div>
+		</div>
+	</div>
+
+	<div class="pk-grid">
+		<div class="pk-card">
+			<h3>Angle 1 · Digital Economy &amp; Sovereignty</h3>
+			<p>
+				As Europe enforces the AI Act and debates strategic autonomy, the global naming layer of AI (<code>.ai</code>) sits outside EU jurisdiction. <code>.ia</code> proposes an open European digital public square.
+			</p>
+		</div>
+		<div class="pk-card">
+			<h3>Angle 2 · Grassroots EU Democracy</h3>
+			<p>
+				Started as a personal idea in 2019 by a Spanish technologist, the project brought together volunteers from seven EU countries to pass the European Commission’s strict legal admissibility review with zero institutional budget.
+			</p>
+		</div>
+		<div class="pk-card">
+			<h3>Angle 3 · Trustworthy AI</h3>
+			<p>
+				A verifiable <code>.ia</code> space gives citizens and businesses a clear signal of accountability, transparency, and alignment with European fundamental rights.
+			</p>
+		</div>
+	</div>
+
+	<div class="pk-card" style="margin-bottom: 1.5rem;">
+		<h2>Authorised Quotes (Ready to Use)</h2>
+
+		<div class="pk-quote">
+			<blockquote id="en-q1">“Today, global artificial intelligence’s de facto postal address sits on a Caribbean island of 16,000 inhabitants. With .IA, we propose giving Europe its own open, verifiable digital public square governed under European rules.”</blockquote>
+			<footer>
+				<span>— Eloy López Sánchez, Representative of the Citizens’ Committee, ECI(2026)000012</span>
+				<button type="button" class="pk-copy-btn" onclick="pkCopy('en-q1', this)">Copy quote</button>
+			</footer>
+		</div>
+
+		<div class="pk-quote">
+			<blockquote id="en-q2">“Having the European Commission register our initiative proves ordinary citizens can bring a concrete technical proposal to Brussels’ legislative table. Now begins the real challenge: letting one million Europeans know it exists.”</blockquote>
+			<footer>
+				<span>— Eloy López Sánchez, Founder of Proyecto Anticitera</span>
+				<button type="button" class="pk-copy-btn" onclick="pkCopy('en-q2', this)">Copy quote</button>
+			</footer>
+		</div>
+	</div>
+
+	<div class="pk-card" style="margin-bottom: 1.5rem;">
+		<h2>Copyright-Cleared Visuals &amp; Links</h2>
+		<p>
+			All visuals below are original materials owned by the Citizens’ Committee and are <strong>cleared for editorial publication</strong> in print, online media, TV, and podcasts with credit: <em>“Proyecto Anticitera / ECI(2026)000012”</em>.
+		</p>
+
+		<div class="pk-actions">
+			<a href="https://citizens-initiative.europa.eu/initiatives/details/2026/000012_en" target="_blank" rel="noopener" class="pk-btn-primary">🏛 Official EU Register Page ↗</a>
+			<a href="/C_2026_7098_ES.pdf" download class="pk-btn-sec">⬇ Commission Decision PDF</a>
+			<a href="https://odisea.deft.work" target="_blank" rel="noopener" class="pk-btn-sec">🎧 Multilingual Book &amp; Podcast ↗</a>
+		</div>
+
+		<div class="pk-media-grid">
+			<div class="pk-media">
+				<img src="/img/chema-6abril/img_02_legal_hack_europa_ia.jpg" alt="European digital space .IA map and ECI(2026)000012" loading="lazy">
+				<div class="pk-media-body">
+					<div>
+						<div class="pk-media-title">European .IA Map · ECI(2026)000012</div>
+						<div class="pk-media-cap">Horizontal JPEG (1376×768) illustrating the .IA digital space across EU Member States.</div>
+					</div>
+					<a href="/img/chema-6abril/img_02_legal_hack_europa_ia.jpg" download="Antikythera_European_IA_Map.jpg" class="pk-btn-sec">⬇ Download JPEG</a>
+				</div>
+			</div>
+
+			<div class="pk-media">
+				<img src="/img/anticitera-og.jpg" alt="Antikythera mechanism overlooking the Aegean Sea" loading="lazy">
+				<div class="pk-media-body">
+					<div>
+						<div class="pk-media-title">Antikythera Mechanism (Text-Free)</div>
+						<div class="pk-media-cap">Clean editorial horizontal JPEG (1200×630) suitable as a text-free hero image.</div>
+					</div>
+					<a href="/img/anticitera-og.jpg" download="Antikythera_TextFree_Header.jpg" class="pk-btn-sec">⬇ Download JPEG</a>
+				</div>
+			</div>
+
+			<div class="pk-media">
+				<img src="/img/chema-6abril/img_03_gobernanza_dns_soberana.jpg" alt="Ancient bronze gears and modern photonics" loading="lazy">
+				<div class="pk-media-body">
+					<div>
+						<div class="pk-media-title">Heritage &amp; Sovereign AI Infrastructure</div>
+						<div class="pk-media-cap">Horizontal JPEG (1376×768) connecting humanity’s oldest analogue computer with modern AI.</div>
+					</div>
+					<a href="/img/chema-6abril/img_03_gobernanza_dns_soberana.jpg" download="Antikythera_AI_Infrastructure.jpg" class="pk-btn-sec">⬇ Download JPEG</a>
+				</div>
+			</div>
+		</div>
+	</div>
+
+	<div class="pk-card">
+		<h2>Direct Media Contact</h2>
+		<p>
+			<strong>Eloy López Sánchez</strong> · Representative of the Citizens’ Committee, <code>ECI(2026)000012</code> (Spain).<br>
+			Available for 10-minute briefings, radio/podcast interviews, and written commentary in English and Spanish.
+		</p>
+		<div class="pk-actions">
+			<a href="mailto:elswork@gmail.com?subject=Media%20Inquiry%20-%20European%20.IA%20Initiative%20(ECI(2026)000012)" class="pk-btn-primary">✉ Contact elswork@gmail.com</a>
+			<a href="/prensa/" class="pk-btn-sec">Versión en Español</a>
+		</div>
+	</div>
+</div>
+
+<script>
+function pkCopy(id, btn) {
+	var el = document.getElementById(id);
+	if (!el) return;
+	navigator.clipboard.writeText(el.textContent.trim()).then(function() {
+		var prev = btn.textContent;
+		btn.textContent = '✓ Copied';
+		setTimeout(function() { btn.textContent = prev; }, 1800);
+	});
+}
+</script>

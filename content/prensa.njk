@@ -1,0 +1,260 @@
+---
+layout: layouts/landing.njk
+title: Sala de Prensa · Press Kit — ECI(2026)000012 (.IA)
+description: "Dossier de prensa oficial, datos verificables, citas autorizadas, PDF de la Comisión Europea e imágenes libres de derechos del Proyecto Anticitera · ECI(2026)000012 (.IA)."
+permalink: /prensa/index.html
+---
+
+<style>
+	.pk-topbar {
+		display: flex; justify-content: space-between; align-items: center; gap: .75rem;
+		margin-bottom: 1.5rem; position: relative; z-index: 10; flex-wrap: wrap;
+	}
+	.pk-pill {
+		display: inline-flex; align-items: center; gap: .45rem; padding: .45rem .95rem;
+		border-radius: 999px; background: rgba(3, 7, 18, 0.78); color: var(--text-color);
+		border: 1px solid var(--glass-border); text-decoration: none; font-size: .85rem;
+		font-weight: 600; transition: border-color .2s, background .2s;
+	}
+	.pk-pill:hover, .pk-pill:focus-visible { border-color: var(--accent); background: rgba(6, 182, 212, 0.12); }
+	.pk-badge {
+		display: inline-block; padding: .3rem .8rem; border-radius: 999px; font-size: .75rem;
+		font-weight: 700; letter-spacing: .12em; text-transform: uppercase;
+		background: rgba(6, 182, 212, 0.14); border: 1px solid rgba(6, 182, 212, 0.4);
+		color: var(--accent); margin-bottom: .9rem;
+	}
+	.pk-grid {
+		display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+		gap: 1rem; margin: 1.5rem 0;
+	}
+	.pk-card {
+		padding: 1.4rem; border-radius: 16px; background: var(--card-bg);
+		border: 1px solid var(--glass-border); text-align: left;
+	}
+	.pk-card h2, .pk-card h3 {
+		font-family: 'Cinzel', serif; margin: 0 0 .7rem; color: var(--text-color);
+	}
+	.pk-card h2 { font-size: 1.35rem; }
+	.pk-card h3 { font-size: 1.05rem; color: var(--accent); }
+	.pk-card p, .pk-card li { color: var(--text-muted); line-height: 1.65; font-size: .95rem; }
+	.pk-card ul { padding-left: 1.2rem; margin: .4rem 0 0; }
+	.pk-card li { margin-bottom: .45rem; }
+	.pk-lead-box {
+		padding: 1.6rem; border-radius: 18px;
+		background: linear-gradient(135deg, rgba(6, 182, 212, 0.12), rgba(139, 92, 246, 0.12));
+		border: 1px solid rgba(6, 182, 212, 0.35); text-align: left; margin-bottom: 1.5rem;
+	}
+	.pk-lead-box p { margin: 0; font-size: 1.08rem; line-height: 1.7; color: var(--text-color); }
+	.pk-facts {
+		display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+		gap: .85rem; margin: 1.4rem 0;
+	}
+	.pk-fact {
+		padding: 1rem 1.1rem; border-radius: 14px; background: rgba(3, 7, 18, 0.65);
+		border: 1px solid var(--glass-border); text-align: left;
+	}
+	.pk-fact-label { font-size: .72rem; text-transform: uppercase; letter-spacing: .1em; color: var(--accent); font-weight: 700; }
+	.pk-fact-val { font-size: 1.05rem; font-weight: 700; color: var(--text-color); margin-top: .25rem; }
+	.pk-fact-sub { font-size: .82rem; color: var(--text-muted); margin-top: .2rem; }
+	.pk-quote {
+		position: relative; padding: 1.25rem 1.35rem; border-left: 3px solid var(--accent);
+		background: rgba(3, 7, 18, 0.55); border-radius: 0 12px 12px 0; margin: .85rem 0;
+	}
+	.pk-quote blockquote { margin: 0 0 .5rem; font-style: italic; color: var(--text-color); font-size: .98rem; line-height: 1.6; }
+	.pk-quote footer { display: flex; justify-content: space-between; align-items: center; gap: .5rem; flex-wrap: wrap; font-size: .82rem; color: var(--text-muted); }
+	.pk-copy-btn {
+		padding: .3rem .75rem; border-radius: 8px; border: 1px solid rgba(6, 182, 212, 0.4);
+		background: rgba(6, 182, 212, 0.12); color: var(--accent); font-size: .78rem;
+		font-weight: 600; cursor: pointer;
+	}
+	.pk-copy-btn:hover { background: rgba(6, 182, 212, 0.25); }
+	.pk-media-grid {
+		display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+		gap: 1rem; margin-top: 1rem;
+	}
+	.pk-media {
+		border-radius: 14px; overflow: hidden; background: rgba(3, 7, 18, 0.72);
+		border: 1px solid var(--glass-border); display: flex; flex-direction: column;
+	}
+	.pk-media img { width: 100%; aspect-ratio: 16 / 9; object-fit: cover; display: block; }
+	.pk-media-body { padding: .95rem; flex: 1; display: flex; flex-direction: column; justify-content: space-between; gap: .6rem; }
+	.pk-media-title { font-weight: 700; font-size: .92rem; color: var(--text-color); }
+	.pk-media-cap { font-size: .8rem; color: var(--text-muted); line-height: 1.45; }
+	.pk-btn-primary {
+		display: inline-flex; align-items: center; justify-content: center; gap: .45rem;
+		padding: .65rem 1.15rem; border-radius: 10px; font-weight: 700; font-size: .88rem;
+		text-decoration: none; color: #030712; background: var(--accent); transition: opacity .2s;
+	}
+	.pk-btn-primary:hover { opacity: .9; }
+	.pk-btn-sec {
+		display: inline-flex; align-items: center; justify-content: center; gap: .45rem;
+		padding: .55rem 1rem; border-radius: 10px; font-weight: 600; font-size: .84rem;
+		text-decoration: none; color: var(--text-color); background: rgba(6, 182, 212, 0.1);
+		border: 1px solid rgba(6, 182, 212, 0.35);
+	}
+	.pk-btn-sec:hover { border-color: var(--accent); }
+	.pk-actions { display: flex; flex-wrap: wrap; gap: .75rem; margin-top: 1rem; }
+</style>
+
+<div class="landing-container">
+	<div class="pk-topbar">
+		<a href="/" class="pk-pill" aria-label="Volver al inicio">← Inicio · anticitera.deft.work</a>
+		<a href="/en/press/" class="pk-pill">🇬🇧 English Press Kit</a>
+	</div>
+
+	<div class="epic-header">
+		<span class="pk-badge">Sala de Prensa · Press Kit Oficial</span>
+		<h1 style="margin-bottom: .6rem;">La dirección postal de la IA está en el Caribe: siete europeos logran que Bruselas registre <code>.IA</code></h1>
+		<p style="color: var(--text-muted); max-width: 70ch; margin: 0 auto;">
+			Resumen verificable, enlaces oficiales de la Comisión Europea, citas autorizadas e imágenes libres de derechos para periodistas, radios, podcasts y divulgadores.
+		</p>
+	</div>
+
+	<!-- La historia en 30 segundos -->
+	<div class="pk-lead-box">
+		<p>
+			<strong>La historia en 30 segundos:</strong> Cada vez que entras en una web de inteligencia artificial terminada en <code>.ai</code>, estás usando el dominio territorial de <strong>Anguila</strong>, una isla del Caribe de unos 16.000 habitantes que recauda decenas de millones al año por esos registros. En octubre de 2026, un comité ciudadano de siete europeos sin financiación de partidos ni grandes tecnológicas consiguió que la <strong>Comisión Europea registrara oficialmente la Iniciativa Ciudadana Europea <code>ECI(2026)000012</code></strong> (Decisión <code>C(2026) 7098</code>) para crear un espacio digital europeo abierto y verificable bajo el dominio <strong><code>.ia</code></strong>. El <strong>6 de abril de 2027</strong> se abre el plazo de 12 meses para recoger un millón de firmas en la UE.
+		</p>
+	</div>
+
+	<!-- Ficha rápida de datos verificables -->
+	<div class="pk-facts">
+		<div class="pk-fact">
+			<div class="pk-fact-label">Registro Oficial UE</div>
+			<div class="pk-fact-val">ECI(2026)000012</div>
+			<div class="pk-fact-sub">Decisión de Ejecución C(2026) 7098</div>
+		</div>
+		<div class="pk-fact">
+			<div class="pk-fact-label">Inicio de Firmas</div>
+			<div class="pk-fact-val">6 de abril de 2027</div>
+			<div class="pk-fact-sub">Plazo de 12 meses · 1.000.000 firmas</div>
+		</div>
+		<div class="pk-fact">
+			<div class="pk-fact-label">Comité Promotor</div>
+			<div class="pk-fact-val">7 países de la UE</div>
+			<div class="pk-fact-sub">Iniciativa 100 % ciudadana e independiente</div>
+		</div>
+		<div class="pk-fact">
+			<div class="pk-fact-label">Documentación Oficial</div>
+			<div class="pk-fact-val"><a href="/C_2026_7098_ES.pdf" style="color: var(--accent);">Descargar PDF UE</a></div>
+			<div class="pk-fact-sub"><a href="https://citizens-initiative.europa.eu/initiatives/details/2026/000012_en" target="_blank" rel="noopener" style="color: var(--text-muted);">Ficha en europa.eu ↗</a></div>
+		</div>
+	</div>
+
+	<!-- 3 ángulos listos para redacciones -->
+	<div class="pk-grid">
+		<div class="pk-card">
+			<h3>Ángulo 1 · Economía y Geopolítica</h3>
+			<p>
+				Mientras Europa debate su soberanía tecnológica y el <em>AI Act</em>, la «dirección postal» global de la IA (<code>.ai</code>) pertenece a un territorio británico de ultramar en el Caribe. ¿Por qué no existe una «Denominación de Origen» digital europea bajo <code>.ia</code>?
+			</p>
+		</div>
+		<div class="pk-card">
+			<h3>Ángulo 2 · Historia Humana</h3>
+			<p>
+				La idea nació en 2019 en la cabeza de un informático español y tardó años en tomar forma hasta reunir a ciudadanos de 7 Estados miembros y superar el filtro jurídico de la Comisión Europea sin presupuesto ni aparato institucional.
+			</p>
+		</div>
+		<div class="pk-card">
+			<h3>Ángulo 3 · Confianza Ciudadana</h3>
+			<p>
+				Un espacio digital <code>.ia</code> permitiría a cualquier ciudadano identificar de un vistazo servicios de IA transparentes, auditables y sometidos al marco europeo de derechos fundamentales, frente a la selva actual de agentes opacos.
+			</p>
+		</div>
+	</div>
+
+	<!-- Citas autorizadas -->
+	<div class="pk-card" style="margin-bottom: 1.5rem;">
+		<h2>Citas autorizadas (listas para publicar)</h2>
+
+		<div class="pk-quote">
+			<blockquote id="q1">«Hoy la dirección postal de la inteligencia artificial mundial está en una isla del Caribe de 16.000 habitantes. Con .IA proponemos que Europa tenga su propia plaza pública digital: abierta, verificable y gobernada bajo reglas europeas.»</blockquote>
+			<footer>
+				<span>— Eloy López Sánchez, representante del Comité Ciudadano de ECI(2026)000012</span>
+				<button type="button" class="pk-copy-btn" onclick="pkCopy('q1', this)">Copiar cita</button>
+			</footer>
+		</div>
+
+		<div class="pk-quote">
+			<blockquote id="q2">«Lograr que la Comisión Europea registre la iniciativa demuestra que cualquier ciudadano puede llevar una propuesta tecnológica seria a la agenda legislativa de Bruselas. Ahora empieza el verdadero reto: que un millón de europeos se enteren y firmen.»</blockquote>
+			<footer>
+				<span>— Eloy López Sánchez, impulsor del Proyecto Anticitera</span>
+				<button type="button" class="pk-copy-btn" onclick="pkCopy('q2', this)">Copiar cita</button>
+			</footer>
+		</div>
+	</div>
+
+	<!-- Banco de imágenes y descargas -->
+	<div class="pk-card" style="margin-bottom: 1.5rem;">
+		<h2>Imágenes y documentos libres de derechos para prensa</h2>
+		<p>
+			Todo el material gráfico siguiente es propiedad del Comité Ciudadano y está <strong>liberado para uso editorial</strong> en prensa escrita, digital, radio, televisión y podcasts citando: <em>«Proyecto Anticitera / ECI(2026)000012»</em>.
+		</p>
+
+		<div class="pk-actions">
+			<a href="/C_2026_7098_ES.pdf" download class="pk-btn-primary">⬇ Decisión oficial UE C(2026) 7098 (PDF)</a>
+			<a href="https://citizens-initiative.europa.eu/initiatives/details/2026/000012_en" target="_blank" rel="noopener" class="pk-btn-sec">🏛 Registro oficial Comisión Europea ↗</a>
+			<a href="https://odisea.deft.work" target="_blank" rel="noopener" class="pk-btn-sec">🎧 Libro y podcast: La Odisea de la .IA ↗</a>
+		</div>
+
+		<div class="pk-media-grid">
+			<div class="pk-media">
+				<img src="/img/chema-6abril/img_02_legal_hack_europa_ia.jpg" alt="Mapa europeo del espacio digital .IA y ECI(2026)000012" loading="lazy">
+				<div class="pk-media-body">
+					<div>
+						<div class="pk-media-title">Mapa europeo .IA · ECI(2026)000012</div>
+						<div class="pk-media-cap">Ilustración horizontal (1376×768 JPEG) del espacio digital europeo .IA y el marco normativo UE.</div>
+					</div>
+					<a href="/img/chema-6abril/img_02_legal_hack_europa_ia.jpg" download="Anticitera_Mapa_Europeo_IA.jpg" class="pk-btn-sec">⬇ Descargar JPEG</a>
+				</div>
+			</div>
+
+			<div class="pk-media">
+				<img src="/img/anticitera-og.jpg" alt="Mecanismo de Anticitera frente al mar Egeo" loading="lazy">
+				<div class="pk-media-body">
+					<div>
+						<div class="pk-media-title">Mecanismo de Anticitera (sin texto)</div>
+						<div class="pk-media-cap">Imagen editorial limpia (1200×630 JPEG) ideal como portada sin texto sobre el origen del proyecto.</div>
+					</div>
+					<a href="/img/anticitera-og.jpg" download="Anticitera_Portada_Sin_Texto.jpg" class="pk-btn-sec">⬇ Descargar JPEG</a>
+				</div>
+			</div>
+
+			<div class="pk-media">
+				<img src="/img/chema-6abril/img_03_gobernanza_dns_soberana.jpg" alt="Engranajes de Anticitera y fotónica digital" loading="lazy">
+				<div class="pk-media-body">
+					<div>
+						<div class="pk-media-title">Patrimonio e Infraestructura Digital</div>
+						<div class="pk-media-cap">Visual horizontal (1376×768 JPEG) combinando el primer ordenador analógico de la historia y la IA moderna.</div>
+					</div>
+					<a href="/img/chema-6abril/img_03_gobernanza_dns_soberana.jpg" download="Anticitera_Infraestructura_IA.jpg" class="pk-btn-sec">⬇ Descargar JPEG</a>
+				</div>
+			</div>
+		</div>
+	</div>
+
+	<!-- Contacto directo para entrevistas -->
+	<div class="pk-card">
+		<h2>Contacto directo para entrevistas y prensa</h2>
+		<p>
+			<strong>Eloy López Sánchez</strong> · Representante del Comité Ciudadano de <code>ECI(2026)000012</code> (España).<br>
+			Disponible para entrevistas rápidas de 10 minutos, conexiones de radio, podcasts y artículos de opinión (en español e inglés).
+		</p>
+		<div class="pk-actions">
+			<a href="mailto:elswork@gmail.com?subject=Prensa%20-%20Iniciativa%20Europea%20.IA%20(ECI(2026)000012)" class="pk-btn-primary">✉ Escribir a elswork@gmail.com</a>
+			<a href="/comite/" class="pk-btn-sec">Ver Comité Ciudadano</a>
+		</div>
+	</div>
+</div>
+
+<script>
+function pkCopy(id, btn) {
+	var el = document.getElementById(id);
+	if (!el) return;
+	navigator.clipboard.writeText(el.textContent.trim()).then(function() {
+		var prev = btn.textContent;
+		btn.textContent = '✓ Copiada';
+		setTimeout(function() { btn.textContent = prev; }, 1800);
+	});
+}
+</script>
