@@ -1,0 +1,704 @@
+<!doctype html>
+<html lang="es">
+	<head>
+		<meta charset="utf-8">
+		<meta name="viewport" content="width=device-width, initial-scale=1.0">
+		<title>Sala de Prensa · Press Kit — ECI(2026)000012 (.IA)</title>
+		<meta name="description" content="Dossier de prensa oficial, datos verificables, citas autorizadas, PDF de la Comisión Europea e imágenes libres de derechos del Proyecto Anticitera · ECI(2026)000012 (.IA).">
+
+		<link rel="preconnect" href="https://fonts.googleapis.com">
+		<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+		<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Cinzel:wght@600;700;800;900&family=GFS+Didot&display=swap" rel="stylesheet">
+
+		
+		<style>
+			:root {
+				--bg-color: #050811;
+				--text-color: #F8F6F0;
+				--text-muted: #94A3B8;
+				--accent: #C89D3C;
+				--accent-hover: #F2D98D;
+				--accent-purple: #1D4ED8;
+				--accent-purple-hover: #60A5FA;
+				--glass-bg: rgba(11, 19, 38, 0.82);
+				--glass-border: rgba(200, 157, 60, 0.26);
+				--card-bg: rgba(15, 25, 48, 0.55);
+				--glow-accent: rgba(200, 157, 60, 0.12);
+				--glow-purple: rgba(0, 51, 153, 0.24);
+			}
+			* {
+				box-sizing: border-box;
+			}
+			body {
+				margin: 0;
+				padding: 0;
+				font-family: 'Outfit', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+				background-color: var(--bg-color);
+				color: var(--text-color);
+				min-height: 100vh;
+				display: flex;
+				flex-direction: column;
+				align-items: center;
+				justify-content: flex-start;
+				background-image: 
+					radial-gradient(circle at 10% 20%, var(--glow-purple), transparent 50%),
+					radial-gradient(circle at 90% 80%, var(--glow-accent), transparent 50%),
+					radial-gradient(circle at 50% 50%, rgba(3, 7, 18, 0.2), rgba(3, 7, 18, 1));
+				background-attachment: fixed;
+				line-height: 1.6;
+				overflow-x: hidden;
+			}
+			
+			.landing-wrapper {
+				width: 100%;
+				max-width: 900px;
+				padding: 4rem 1.5rem;
+				display: flex;
+				flex-direction: column;
+				gap: 3rem;
+				align-items: center;
+			}
+
+			.landing-container {
+				width: 100%;
+				background: var(--glass-bg);
+				backdrop-filter: blur(16px);
+				-webkit-backdrop-filter: blur(16px);
+				border: 1px solid var(--glass-border);
+				border-radius: 24px;
+				box-shadow: 
+					0 25px 50px -12px rgba(0, 0, 0, 0.7),
+					0 0 40px rgba(6, 182, 212, 0.03);
+				padding: 3.5rem 3rem;
+				text-align: center;
+				position: relative;
+				animation: fadeIn 1s cubic-bezier(0.16, 1, 0.3, 1) both;
+				overflow: hidden;
+			}
+
+			.landing-container::before {
+				content: '';
+				position: absolute;
+				top: 0;
+				left: 0;
+				right: 0;
+				height: 2px;
+				background: linear-gradient(90deg, transparent, var(--accent), var(--accent-purple), transparent);
+			}
+
+			@keyframes fadeIn {
+				from { opacity: 0; transform: translateY(30px); }
+				to { opacity: 1; transform: translateY(0); }
+			}
+
+			/* Header section styles */
+			.epic-header {
+				margin-bottom: 2.5rem;
+			}
+			
+			.epic-badge {
+				display: inline-block;
+				padding: 0.35rem 1rem;
+				background: rgba(6, 182, 212, 0.1);
+				border: 1px solid rgba(6, 182, 212, 0.2);
+				border-radius: 100px;
+				font-size: 0.85rem;
+				font-weight: 600;
+				color: var(--accent);
+				text-transform: uppercase;
+				letter-spacing: 0.15em;
+				margin-bottom: 1.5rem;
+				box-shadow: 0 0 15px rgba(6, 182, 212, 0.05);
+			}
+
+			h1 {
+				font-family: 'Cinzel', 'GFS Didot', serif;
+				font-size: 3rem;
+				line-height: 1.15;
+				margin: 0 0 1rem 0;
+				font-weight: 700;
+				letter-spacing: -0.02em;
+				background: linear-gradient(135deg, #ffffff 30%, var(--accent) 70%, var(--accent-purple) 100%);
+				-webkit-background-clip: text;
+				-webkit-text-fill-color: transparent;
+				text-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+			}
+
+			@media(max-width: 640px) {
+				h1 { font-size: 2.2rem; }
+				.landing-container { padding: 2rem 1.5rem; }
+				.landing-wrapper { padding: 2rem 1rem; }
+			}
+
+			.epic-subtitle {
+				font-size: 1.25rem;
+				color: var(--text-color);
+				max-width: 700px;
+				margin: 0 auto 2.5rem auto;
+				line-height: 1.6;
+				font-weight: 300;
+				opacity: 0.95;
+			}
+
+			/* Illustration Container */
+			.illus-container {
+				width: 100%;
+				max-width: 480px;
+				margin: 0 auto 3rem auto;
+				position: relative;
+				border-radius: 16px;
+				overflow: hidden;
+				box-shadow: 
+					0 20px 40px rgba(0, 0, 0, 0.6),
+					0 0 30px rgba(139, 92, 246, 0.1);
+				border: 1px solid rgba(255, 255, 255, 0.05);
+				transition: transform 0.5s ease;
+			}
+
+			.illus-container:hover {
+				transform: scale(1.02);
+				box-shadow: 
+					0 25px 45px rgba(0, 0, 0, 0.7),
+					0 0 40px rgba(6, 182, 212, 0.15);
+			}
+
+			.illus-container img {
+				width: 100%;
+				height: auto;
+				display: block;
+				transition: transform 0.5s ease;
+			}
+
+			/* Manifesto Sections */
+			.manifesto-sections {
+				text-align: left;
+				display: flex;
+				flex-direction: column;
+				gap: 2.5rem;
+				margin-bottom: 3.5rem;
+			}
+
+			.manifesto-card {
+				background: var(--card-bg);
+				border: 1px solid rgba(255, 255, 255, 0.03);
+				border-radius: 16px;
+				padding: 2rem;
+				transition: all 0.3s ease;
+				position: relative;
+				overflow: hidden;
+			}
+
+			.manifesto-card::before {
+				content: '';
+				position: absolute;
+				top: 0;
+				left: 0;
+				width: 4px;
+				height: 100%;
+				background: linear-gradient(to bottom, var(--accent), var(--accent-purple));
+				opacity: 0.7;
+			}
+
+			.manifesto-card:hover {
+				background: rgba(31, 41, 55, 0.45);
+				border-color: rgba(255, 255, 255, 0.06);
+				box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+				transform: translateY(-2px);
+			}
+
+			.manifesto-card h2 {
+				font-family: 'Cinzel', serif;
+				font-size: 1.4rem;
+				margin: 0 0 1rem 0;
+				color: #ffffff;
+				letter-spacing: 0.05em;
+				display: flex;
+				align-items: center;
+				gap: 0.75rem;
+			}
+
+			.manifesto-card p {
+				font-size: 1.05rem;
+				line-height: 1.7;
+				color: var(--text-muted);
+				margin: 0;
+				font-weight: 300;
+			}
+
+			/* Form Area */
+			.form-section {
+				max-width: 550px;
+				margin: 0 auto;
+				padding: 2.5rem;
+				background: rgba(3, 7, 18, 0.4);
+				border: 1px solid rgba(6, 182, 212, 0.15);
+				border-radius: 20px;
+				box-shadow: 0 15px 35px rgba(0, 0, 0, 0.3);
+				position: relative;
+			}
+
+			.form-section::after {
+				content: '';
+				position: absolute;
+				inset: 0;
+				border-radius: 20px;
+				padding: 1px;
+				background: linear-gradient(135deg, rgba(6, 182, 212, 0.3), rgba(139, 92, 246, 0.3));
+				-webkit-mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
+				-webkit-mask-composite: xor;
+				mask-composite: exclude;
+				pointer-events: none;
+			}
+
+			.form-section h3 {
+				font-size: 1.5rem;
+				font-weight: 600;
+				margin: 0 0 0.5rem 0;
+				color: #ffffff;
+			}
+
+			.form-section p.form-desc {
+				font-size: 0.95rem;
+				color: var(--text-muted);
+				margin: 0 0 2rem 0;
+				font-weight: 300;
+			}
+
+			form {
+				display: flex;
+				flex-direction: column;
+				gap: 1rem;
+				width: 100%;
+			}
+
+			.input-wrapper {
+				position: relative;
+				width: 100%;
+			}
+
+			input[type="email"] {
+				width: 100%;
+				padding: 1.1rem 1.2rem;
+				border-radius: 12px;
+				border: 1px solid rgba(255, 255, 255, 0.1);
+				background: rgba(3, 7, 18, 0.6);
+				color: white;
+				font-size: 1rem;
+				font-family: inherit;
+				transition: all 0.3s;
+				box-shadow: inset 0 2px 4px rgba(0, 0, 0, 0.5);
+			}
+
+			input[type="email"]:focus {
+				outline: none;
+				border-color: var(--accent);
+				box-shadow: 
+					inset 0 2px 4px rgba(0, 0, 0, 0.5),
+					0 0 15px rgba(6, 182, 212, 0.2);
+			}
+
+			button {
+				padding: 1.1rem;
+				border-radius: 12px;
+				border: none;
+				background: linear-gradient(135deg, var(--accent) 0%, var(--accent-purple) 100%);
+				color: #ffffff;
+				font-weight: 700;
+				font-size: 1.1rem;
+				font-family: inherit;
+				cursor: pointer;
+				transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+				box-shadow: 0 4px 15px rgba(139, 92, 246, 0.3);
+				letter-spacing: 0.05em;
+				text-transform: uppercase;
+			}
+
+			button:hover {
+				transform: translateY(-2px);
+				box-shadow: 0 8px 25px rgba(6, 182, 212, 0.45);
+				background: linear-gradient(135deg, var(--accent-hover) 0%, var(--accent-purple-hover) 100%);
+			}
+
+			button:active {
+				transform: translateY(0);
+			}
+
+			button:disabled {
+				opacity: 0.5;
+				cursor: not-allowed;
+				transform: none;
+				box-shadow: none;
+			}
+
+			.success-msg {
+				display: none;
+				color: #22c55e;
+				font-size: 1.1rem;
+				font-weight: 500;
+				padding: 1.2rem;
+				background: rgba(34, 197, 94, 0.08);
+				border: 1px solid rgba(34, 197, 94, 0.2);
+				border-radius: 12px;
+				margin-top: 1rem;
+				line-height: 1.6;
+				animation: fadeIn 0.5s ease-out;
+			}
+
+			/* Floating Language Selector */
+			.lang-selector {
+				position: absolute;
+				top: 1.5rem;
+				right: 1.5rem;
+				z-index: 10;
+			}
+
+			.lang-selector select {
+				background: rgba(3, 7, 18, 0.75);
+				color: var(--text-color);
+				border: 1px solid var(--glass-border);
+				padding: 0.6rem 1.2rem;
+				border-radius: 100px;
+				cursor: pointer;
+				font-family: inherit;
+				font-size: 0.85rem;
+				font-weight: 600;
+				outline: none;
+				transition: all 0.3s;
+				backdrop-filter: blur(8px);
+				-webkit-backdrop-filter: blur(8px);
+			}
+
+			.lang-selector select:hover {
+				border-color: var(--accent);
+				box-shadow: 0 0 10px rgba(6, 182, 212, 0.15);
+			}
+
+			/* Footer credit */
+			.landing-footer {
+				text-align: center;
+				color: var(--text-muted);
+				font-size: 0.9rem;
+				margin-top: 1rem;
+				font-weight: 300;
+				opacity: 0.6;
+			}
+		</style>
+
+		<!-- Google tag (gtag.js) -->
+		<script async src="https://www.googletagmanager.com/gtag/js?id=G-FRM23DV6JJ"></script>
+		<script>
+		window.dataLayer = window.dataLayer || [];
+		function gtag(){dataLayer.push(arguments);}
+		gtag('js', new Date());
+
+		gtag('config', 'G-FRM23DV6JJ');
+		</script>
+		<!-- Google Tag Manager -->
+		<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+		new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+		j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+		'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+		})(window,document,'script','dataLayer','GTM-PCMLMBWD');gtag('config', 'AW-956770534');</script>
+		<!-- End Google Tag Manager -->
+		<!-- Event snippet for VisitaPagina conversion page --> <script> gtag('event', 'conversion', {'send_to': 'AW-956770534/OpQvCP2479EaEObRnMgD'}); </script>
+	</head>
+	<body>
+		<!-- Google Tag Manager (noscript) -->
+		<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-PCMLMBWD"
+		height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+		<!-- End Google Tag Manager (noscript) -->
+
+		<div class="landing-wrapper">
+			<div class="lang-selector">
+				<select id="langSwitch">
+					<option value="es">ES (Español)</option>
+					<option value="bg">BG (Български)</option>
+					<option value="cs">CS (Čeština)</option>
+					<option value="da">DA (Dansk)</option>
+					<option value="de">DE (Deutsch)</option>
+					<option value="el">EL (Ελληνικά)</option>
+					<option value="en">EN (English)</option>
+					<option value="et">ET (Eesti)</option>
+					<option value="fi">FI (Suomi)</option>
+					<option value="fr">FR (Français)</option>
+					<option value="ga">GA (Gaeilge)</option>
+					<option value="hr">HR (Hrvatski)</option>
+					<option value="hu">HU (Magyar)</option>
+					<option value="it">IT (Italiano)</option>
+					<option value="lt">LT (Lietuvių)</option>
+					<option value="lv">LV (Latviešu)</option>
+					<option value="mt">MT (Malti)</option>
+					<option value="nl">NL (Nederlands)</option>
+					<option value="pl">PL (Polski)</option>
+					<option value="pt">PT (Português)</option>
+					<option value="ro">RO (Română)</option>
+					<option value="sk">SK (Slovenčina)</option>
+					<option value="sl">SL (Slovenščina)</option>
+					<option value="sv">SV (Svenska)</option>
+				</select>
+			</div>
+
+			
+<style>
+	.pk-topbar {
+		display: flex; justify-content: space-between; align-items: center; gap: .75rem;
+		margin-bottom: 1.5rem; position: relative; z-index: 10; flex-wrap: wrap;
+	}
+	.pk-pill {
+		display: inline-flex; align-items: center; gap: .45rem; padding: .45rem .95rem;
+		border-radius: 999px; background: rgba(3, 7, 18, 0.78); color: var(--text-color);
+		border: 1px solid var(--glass-border); text-decoration: none; font-size: .85rem;
+		font-weight: 600; transition: border-color .2s, background .2s;
+	}
+	.pk-pill:hover, .pk-pill:focus-visible { border-color: var(--accent); background: rgba(6, 182, 212, 0.12); }
+	.pk-badge {
+		display: inline-block; padding: .3rem .8rem; border-radius: 999px; font-size: .75rem;
+		font-weight: 700; letter-spacing: .12em; text-transform: uppercase;
+		background: rgba(6, 182, 212, 0.14); border: 1px solid rgba(6, 182, 212, 0.4);
+		color: var(--accent); margin-bottom: .9rem;
+	}
+	.pk-grid {
+		display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+		gap: 1rem; margin: 1.5rem 0;
+	}
+	.pk-card {
+		padding: 1.4rem; border-radius: 16px; background: var(--card-bg);
+		border: 1px solid var(--glass-border); text-align: left;
+	}
+	.pk-card h2, .pk-card h3 {
+		font-family: 'Cinzel', serif; margin: 0 0 .7rem; color: var(--text-color);
+	}
+	.pk-card h2 { font-size: 1.35rem; }
+	.pk-card h3 { font-size: 1.05rem; color: var(--accent); }
+	.pk-card p, .pk-card li { color: var(--text-muted); line-height: 1.65; font-size: .95rem; }
+	.pk-card ul { padding-left: 1.2rem; margin: .4rem 0 0; }
+	.pk-card li { margin-bottom: .45rem; }
+	.pk-lead-box {
+		padding: 1.6rem; border-radius: 18px;
+		background: linear-gradient(135deg, rgba(6, 182, 212, 0.12), rgba(139, 92, 246, 0.12));
+		border: 1px solid rgba(6, 182, 212, 0.35); text-align: left; margin-bottom: 1.5rem;
+	}
+	.pk-lead-box p { margin: 0; font-size: 1.08rem; line-height: 1.7; color: var(--text-color); }
+	.pk-facts {
+		display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+		gap: .85rem; margin: 1.4rem 0;
+	}
+	.pk-fact {
+		padding: 1rem 1.1rem; border-radius: 14px; background: rgba(3, 7, 18, 0.65);
+		border: 1px solid var(--glass-border); text-align: left;
+	}
+	.pk-fact-label { font-size: .72rem; text-transform: uppercase; letter-spacing: .1em; color: var(--accent); font-weight: 700; }
+	.pk-fact-val { font-size: 1.05rem; font-weight: 700; color: var(--text-color); margin-top: .25rem; }
+	.pk-fact-sub { font-size: .82rem; color: var(--text-muted); margin-top: .2rem; }
+	.pk-quote {
+		position: relative; padding: 1.25rem 1.35rem; border-left: 3px solid var(--accent);
+		background: rgba(3, 7, 18, 0.55); border-radius: 0 12px 12px 0; margin: .85rem 0;
+	}
+	.pk-quote blockquote { margin: 0 0 .5rem; font-style: italic; color: var(--text-color); font-size: .98rem; line-height: 1.6; }
+	.pk-quote footer { display: flex; justify-content: space-between; align-items: center; gap: .5rem; flex-wrap: wrap; font-size: .82rem; color: var(--text-muted); }
+	.pk-copy-btn {
+		padding: .3rem .75rem; border-radius: 8px; border: 1px solid rgba(6, 182, 212, 0.4);
+		background: rgba(6, 182, 212, 0.12); color: var(--accent); font-size: .78rem;
+		font-weight: 600; cursor: pointer;
+	}
+	.pk-copy-btn:hover { background: rgba(6, 182, 212, 0.25); }
+	.pk-media-grid {
+		display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+		gap: 1rem; margin-top: 1rem;
+	}
+	.pk-media {
+		border-radius: 14px; overflow: hidden; background: rgba(3, 7, 18, 0.72);
+		border: 1px solid var(--glass-border); display: flex; flex-direction: column;
+	}
+	.pk-media img { width: 100%; aspect-ratio: 16 / 9; object-fit: cover; display: block; }
+	.pk-media-body { padding: .95rem; flex: 1; display: flex; flex-direction: column; justify-content: space-between; gap: .6rem; }
+	.pk-media-title { font-weight: 700; font-size: .92rem; color: var(--text-color); }
+	.pk-media-cap { font-size: .8rem; color: var(--text-muted); line-height: 1.45; }
+	.pk-btn-primary {
+		display: inline-flex; align-items: center; justify-content: center; gap: .45rem;
+		padding: .65rem 1.15rem; border-radius: 10px; font-weight: 700; font-size: .88rem;
+		text-decoration: none; color: #030712; background: var(--accent); transition: opacity .2s;
+	}
+	.pk-btn-primary:hover { opacity: .9; }
+	.pk-btn-sec {
+		display: inline-flex; align-items: center; justify-content: center; gap: .45rem;
+		padding: .55rem 1rem; border-radius: 10px; font-weight: 600; font-size: .84rem;
+		text-decoration: none; color: var(--text-color); background: rgba(6, 182, 212, 0.1);
+		border: 1px solid rgba(6, 182, 212, 0.35);
+	}
+	.pk-btn-sec:hover { border-color: var(--accent); }
+	.pk-actions { display: flex; flex-wrap: wrap; gap: .75rem; margin-top: 1rem; }
+</style>
+
+<div class="landing-container">
+	<div class="pk-topbar">
+		<a href="/" class="pk-pill" aria-label="Volver al inicio">← Inicio · anticitera.deft.work</a>
+		<a href="/en/press/" class="pk-pill">🇬🇧 English Press Kit</a>
+	</div>
+
+	<div class="epic-header">
+		<span class="pk-badge">Sala de Prensa · Press Kit Oficial</span>
+		<h1 style="margin-bottom: .6rem;">La dirección postal de la IA está en el Caribe: siete europeos logran que Bruselas registre <code>.IA</code></h1>
+		<p style="color: var(--text-muted); max-width: 70ch; margin: 0 auto;">
+			Resumen verificable, enlaces oficiales de la Comisión Europea, citas autorizadas e imágenes libres de derechos para periodistas, radios, podcasts y divulgadores.
+		</p>
+	</div>
+
+	<!-- La historia en 30 segundos -->
+	<div class="pk-lead-box">
+		<p>
+			<strong>La historia en 30 segundos:</strong> Cada vez que entras en una web de inteligencia artificial terminada en <code>.ai</code>, estás usando el dominio territorial de <strong>Anguila</strong>, una isla del Caribe de unos 16.000 habitantes que recauda decenas de millones al año por esos registros. En octubre de 2026, un comité ciudadano de siete europeos sin financiación de partidos ni grandes tecnológicas consiguió que la <strong>Comisión Europea registrara oficialmente la Iniciativa Ciudadana Europea <code>ECI(2026)000012</code></strong> (Decisión <code>C(2026) 7098</code>) para crear un espacio digital europeo abierto y verificable bajo el dominio <strong><code>.ia</code></strong>. El <strong>6 de abril de 2027</strong> se abre el plazo de 12 meses para recoger un millón de firmas en la UE.
+		</p>
+	</div>
+
+	<!-- Ficha rápida de datos verificables -->
+	<div class="pk-facts">
+		<div class="pk-fact">
+			<div class="pk-fact-label">Registro Oficial UE</div>
+			<div class="pk-fact-val">ECI(2026)000012</div>
+			<div class="pk-fact-sub">Decisión de Ejecución C(2026) 7098</div>
+		</div>
+		<div class="pk-fact">
+			<div class="pk-fact-label">Inicio de Firmas</div>
+			<div class="pk-fact-val">6 de abril de 2027</div>
+			<div class="pk-fact-sub">Plazo de 12 meses · 1.000.000 firmas</div>
+		</div>
+		<div class="pk-fact">
+			<div class="pk-fact-label">Comité Promotor</div>
+			<div class="pk-fact-val">7 países de la UE</div>
+			<div class="pk-fact-sub">Iniciativa 100 % ciudadana e independiente</div>
+		</div>
+		<div class="pk-fact">
+			<div class="pk-fact-label">Documentación Oficial</div>
+			<div class="pk-fact-val"><a href="/C_2026_7098_ES.pdf" style="color: var(--accent);">Descargar PDF UE</a></div>
+			<div class="pk-fact-sub"><a href="https://citizens-initiative.europa.eu/initiatives/details/2026/000012_en" target="_blank" rel="noopener" style="color: var(--text-muted);">Ficha en europa.eu ↗</a></div>
+		</div>
+	</div>
+
+	<!-- 3 ángulos listos para redacciones -->
+	<div class="pk-grid">
+		<div class="pk-card">
+			<h3>Ángulo 1 · Economía y Geopolítica</h3>
+			<p>
+				Mientras Europa debate su soberanía tecnológica y el <em>AI Act</em>, la «dirección postal» global de la IA (<code>.ai</code>) pertenece a un territorio británico de ultramar en el Caribe. ¿Por qué no existe una «Denominación de Origen» digital europea bajo <code>.ia</code>?
+			</p>
+		</div>
+		<div class="pk-card">
+			<h3>Ángulo 2 · Historia Humana</h3>
+			<p>
+				La idea nació en 2019 en la cabeza de un informático español y tardó años en tomar forma hasta reunir a ciudadanos de 7 Estados miembros y superar el filtro jurídico de la Comisión Europea sin presupuesto ni aparato institucional.
+			</p>
+		</div>
+		<div class="pk-card">
+			<h3>Ángulo 3 · Confianza Ciudadana</h3>
+			<p>
+				Un espacio digital <code>.ia</code> permitiría a cualquier ciudadano identificar de un vistazo servicios de IA transparentes, auditables y sometidos al marco europeo de derechos fundamentales, frente a la selva actual de agentes opacos.
+			</p>
+		</div>
+	</div>
+
+	<!-- Citas autorizadas -->
+	<div class="pk-card" style="margin-bottom: 1.5rem;">
+		<h2>Citas autorizadas (listas para publicar)</h2>
+
+		<div class="pk-quote">
+			<blockquote id="q1">«Hoy la dirección postal de la inteligencia artificial mundial está en una isla del Caribe de 16.000 habitantes. Con .IA proponemos que Europa tenga su propia plaza pública digital: abierta, verificable y gobernada bajo reglas europeas.»</blockquote>
+			<footer>
+				<span>— Eloy López Sánchez, representante del Comité Ciudadano de ECI(2026)000012</span>
+				<button type="button" class="pk-copy-btn" onclick="pkCopy('q1', this)">Copiar cita</button>
+			</footer>
+		</div>
+
+		<div class="pk-quote">
+			<blockquote id="q2">«Lograr que la Comisión Europea registre la iniciativa demuestra que cualquier ciudadano puede llevar una propuesta tecnológica seria a la agenda legislativa de Bruselas. Ahora empieza el verdadero reto: que un millón de europeos se enteren y firmen.»</blockquote>
+			<footer>
+				<span>— Eloy López Sánchez, impulsor del Proyecto Anticitera</span>
+				<button type="button" class="pk-copy-btn" onclick="pkCopy('q2', this)">Copiar cita</button>
+			</footer>
+		</div>
+	</div>
+
+	<!-- Banco de imágenes y descargas -->
+	<div class="pk-card" style="margin-bottom: 1.5rem;">
+		<h2>Imágenes y documentos libres de derechos para prensa</h2>
+		<p>
+			Todo el material gráfico siguiente es propiedad del Comité Ciudadano y está <strong>liberado para uso editorial</strong> en prensa escrita, digital, radio, televisión y podcasts citando: <em>«Proyecto Anticitera / ECI(2026)000012»</em>.
+		</p>
+
+		<div class="pk-actions">
+			<a href="/C_2026_7098_ES.pdf" download class="pk-btn-primary">⬇ Decisión oficial UE C(2026) 7098 (PDF)</a>
+			<a href="https://citizens-initiative.europa.eu/initiatives/details/2026/000012_en" target="_blank" rel="noopener" class="pk-btn-sec">🏛 Registro oficial Comisión Europea ↗</a>
+			<a href="https://odisea.deft.work" target="_blank" rel="noopener" class="pk-btn-sec">🎧 Libro y podcast: La Odisea de la .IA ↗</a>
+		</div>
+
+		<div class="pk-media-grid">
+			<div class="pk-media">
+				<img src="/img/chema-6abril/img_02_legal_hack_europa_ia.jpg" alt="Mapa europeo del espacio digital .IA y ECI(2026)000012" loading="lazy">
+				<div class="pk-media-body">
+					<div>
+						<div class="pk-media-title">Mapa europeo .IA · ECI(2026)000012</div>
+						<div class="pk-media-cap">Ilustración horizontal (1376×768 JPEG) del espacio digital europeo .IA y el marco normativo UE.</div>
+					</div>
+					<a href="/img/chema-6abril/img_02_legal_hack_europa_ia.jpg" download="Anticitera_Mapa_Europeo_IA.jpg" class="pk-btn-sec">⬇ Descargar JPEG</a>
+				</div>
+			</div>
+
+			<div class="pk-media">
+				<img src="/img/anticitera-og.jpg" alt="Mecanismo de Anticitera frente al mar Egeo" loading="lazy">
+				<div class="pk-media-body">
+					<div>
+						<div class="pk-media-title">Mecanismo de Anticitera (sin texto)</div>
+						<div class="pk-media-cap">Imagen editorial limpia (1200×630 JPEG) ideal como portada sin texto sobre el origen del proyecto.</div>
+					</div>
+					<a href="/img/anticitera-og.jpg" download="Anticitera_Portada_Sin_Texto.jpg" class="pk-btn-sec">⬇ Descargar JPEG</a>
+				</div>
+			</div>
+
+			<div class="pk-media">
+				<img src="/img/chema-6abril/img_03_gobernanza_dns_soberana.jpg" alt="Engranajes de Anticitera y fotónica digital" loading="lazy">
+				<div class="pk-media-body">
+					<div>
+						<div class="pk-media-title">Patrimonio e Infraestructura Digital</div>
+						<div class="pk-media-cap">Visual horizontal (1376×768 JPEG) combinando el primer ordenador analógico de la historia y la IA moderna.</div>
+					</div>
+					<a href="/img/chema-6abril/img_03_gobernanza_dns_soberana.jpg" download="Anticitera_Infraestructura_IA.jpg" class="pk-btn-sec">⬇ Descargar JPEG</a>
+				</div>
+			</div>
+		</div>
+	</div>
+
+	<!-- Contacto directo para entrevistas -->
+	<div class="pk-card">
+		<h2>Contacto directo para entrevistas y prensa</h2>
+		<p>
+			<strong>Eloy López Sánchez</strong> · Representante del Comité Ciudadano de <code>ECI(2026)000012</code> (España).<br>
+			Disponible para entrevistas rápidas de 10 minutos, conexiones de radio, podcasts y artículos de opinión (en español e inglés).
+		</p>
+		<div class="pk-actions">
+			<a href="mailto:elswork@gmail.com?subject=Prensa%20-%20Iniciativa%20Europea%20.IA%20(ECI(2026)000012)" class="pk-btn-primary">✉ Escribir a elswork@gmail.com</a>
+			<a href="/comite/" class="pk-btn-sec">Ver Comité Ciudadano</a>
+		</div>
+	</div>
+</div>
+
+<script>
+function pkCopy(id, btn) {
+	var el = document.getElementById(id);
+	if (!el) return;
+	navigator.clipboard.writeText(el.textContent.trim()).then(function() {
+		var prev = btn.textContent;
+		btn.textContent = '✓ Copiada';
+		setTimeout(function() { btn.textContent = prev; }, 1800);
+	});
+}
+</script>
+
+
+			<div class="landing-footer">
+				Anticitera // Red de Soberanía Cognitiva Descentralizada
+			</div>
+		</div>
+
+		<script src="/js/comite-i18n.js?v=20261018"></script>
+	</body>
+</html>

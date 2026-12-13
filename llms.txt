@@ -66,6 +66,7 @@
 - [](/index.md)
 - [Sección de Links](/links.md)
 - [Podcasts](/podcasts.md)
+- [Sala de Prensa · Press Kit — ECI(2026)000012 (.IA)](/prensa.md)
 - [Todas las etiquetas](/tags.md)
 - [Etiquetado “.ia”](/tags/ia.md)
 - [Etiquetado “anticitera”](/tags/anticitera.md)
