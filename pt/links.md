@@ -1,5 +1,5 @@
 # Seção de Links
-Fecha: Sun Dec 13 2026 16:39:45 GMT+0000 (Coordinated Universal Time)
+Fecha: Wed Dec 23 2026 20:43:18 GMT+0000 (Coordinated Universal Time)
 URL: https://anticitera.deft.work/pt/links/
 
 ---
@@ -11,7 +11,8 @@ Links Anticítera
 
 
 
-[https://www.youtube.com/watch?v=1lidJfCEAI8&feature=youtu.be](https://youtu.be/1lidJfCEAI8)
+[- YouTube](https://youtu.be/1lidJfCEAI8)
+Enjoy the videos and music you love, upload original content, and share it all with friends, family, and the world on YouTube.
 
 
 
@@ -31,10 +32,8 @@ Links Anticítera
 
 
 
-
-[https://www.youtube.com/watch?si=9BgPM2knBjCllLSs&v=Ndi6pCrKOB8&feature=youtu.be](https://youtu.be/Ndi6pCrKOB8?si=9BgPM2knBjCllLSs)
-
-
+[- YouTube](https://youtu.be/Ndi6pCrKOB8?si=9BgPM2knBjCllLSs)
+Enjoy the videos and music you love, upload original content, and share it all with friends, family, and the world on YouTube.
 
 
 
@@ -53,8 +52,9 @@ Links Anticítera
 
 
 
-[https://www.youtube.com/watch?si=ndqNKDNTR9EhMFoP&v=mPPQBbWpBkQ&feature=youtu.be](https://youtu.be/mPPQBbWpBkQ?si=ndqNKDNTR9EhMFoP)
 
+[- YouTube](https://youtu.be/mPPQBbWpBkQ?si=ndqNKDNTR9EhMFoP)
+Enjoy the videos and music you love, upload original content, and share it all with friends, family, and the world on YouTube.
 
 
 
@@ -109,7 +109,8 @@ Descubierto en un barco hundido a comienzos del siglo XX, sigue sorprendiendo a 
 
 
 
-[https://www.youtube.com/watch?v=AriKIdJTeak&feature=youtu.be](https://youtu.be/AriKIdJTeak)
+[- YouTube](https://youtu.be/AriKIdJTeak)
+Enjoy the videos and music you love, upload original content, and share it all with friends, family, and the world on YouTube.
 
 
 
@@ -129,9 +130,8 @@ Descubierto en un barco hundido a comienzos del siglo XX, sigue sorprendiendo a 
 
 
 
-
-[https://www.youtube.com/watch?v=PNA0f05zsC4&feature=youtu.be](https://youtu.be/PNA0f05zsC4)
-
+[- YouTube](https://youtu.be/PNA0f05zsC4)
+Enjoy the videos and music you love, upload original content, and share it all with friends, family, and the world on YouTube.
 
 
 
@@ -221,7 +221,8 @@ El equipo internacional de expertos que investiga el fabuloso artilugio acaba de
 
 
 
-[https://www.youtube.com/watch?si=yn7ZqQhwmkgzo0Tp&v=SWR4_OiTZdc&feature=youtu.be](https://youtu.be/SWR4_OiTZdc?si=yn7ZqQhwmkgzo0Tp)
+[- YouTube](https://youtu.be/SWR4_OiTZdc?si=yn7ZqQhwmkgzo0Tp)
+Enjoy the videos and music you love, upload original content, and share it all with friends, family, and the world on YouTube.
 
 
 
@@ -241,10 +242,8 @@ El equipo internacional de expertos que investiga el fabuloso artilugio acaba de
 
 
 
-
-[https://www.youtube.com/watch?v=ailRl_hUUEE&feature=youtu.be](https://youtu.be/ailRl_hUUEE)
-
-
+[- YouTube](https://youtu.be/ailRl_hUUEE)
+Enjoy the videos and music you love, upload original content, and share it all with friends, family, and the world on YouTube.
 
 
 
@@ -263,8 +262,9 @@ El equipo internacional de expertos que investiga el fabuloso artilugio acaba de
 
 
 
-[https://www.youtube.com/watch?v=7NlBDeqgRIs&feature=youtu.be](https://youtu.be/7NlBDeqgRIs)
 
+[- YouTube](https://youtu.be/7NlBDeqgRIs)
+Enjoy the videos and music you love, upload original content, and share it all with friends, family, and the world on YouTube.
 
 
 
@@ -332,7 +332,7 @@ The Antikythera Mechanism, an ancient Greek astronomical calculator, has challen
 ![Imagem relacionada](https://media.springernature.com/full/nature-cms/uploads/product/srep/header-d3c533c187c710c1bedbd8e293815d5f.svg)
 
 
-![Imagem relacionada](https://media.springernature.com/w215h120/springer-static/image/art%3A10.1038%2Fs41550-022-01857-y/MediaObjects/41550_2022_1857_Fig1_HTML.png)
+![Imagem relacionada](https://media.springernature.com/w215h120/springer-static/image/art%3A10.1038%2Fs41550-024-02416-3/MediaObjects/41550_2024_2416_Fig1_HTML.png)
 
 
 
@@ -348,7 +348,7 @@ The Antikythera Mechanism, an ancient Greek astronomical calculator, has challen
 
 
 
-[Página principal | National Geographic Latinoamérica | National Geographic](https://www.ngenespanol.com/historia/que-hace-el-mecanismo-de-anticitera-y-quienes-lo-inventaron/)
+[Página principal Latinoamérica](https://www.ngenespanol.com/historia/que-hace-el-mecanismo-de-anticitera-y-quienes-lo-inventaron/)
 Sitio de Noticias de National Geographic Latinoamérica
 
 
@@ -472,7 +472,7 @@ El equipo internacional de expertos que investiga el fabuloso artilugio acaba de
 ![Imagem relacionada](https://www.latercera.com/resizer/v2/LNTX4CAJLZGAFJCQTL2EWO7STA.jpg?auth=9d190a9c367914860440827b4cabd17409892544b709bb1efa29e47eb3112d08&focal=600%2C315&width=800&height=450&quality=70)
 
 
-![Imagem relacionada](https://www.latercera.com/resizer/v2/WJVZ4RZ2GVAFNLSDARBLUVBWJA.png?auth=7a114d5945e0d34ed544719bc7a5c07e3e9178c8069b1a79187db905b3eeea27&smart=true&width=100&height=56&quality=70)
+![Imagem relacionada](https://www.latercera.com/resizer/v2/FRO2M4FJQBHY3PM4ILISBKPOAA.jpg?auth=9629297f12a51d39abcb37bec547ba63a8797be52a73f327f4603d8735a52e73&smart=true&width=100&height=56&quality=70)
 
 
 
@@ -523,7 +523,8 @@ Homero no deja indiferente a nadie, al igual que Pandora y su famosa caja, Zeus,
 
 
 
-[https://www.youtube.com/watch?v=WN8uUl4rbkE&feature=youtu.be](https://youtu.be/WN8uUl4rbkE)
+[- YouTube](https://youtu.be/WN8uUl4rbkE)
+Enjoy the videos and music you love, upload original content, and share it all with friends, family, and the world on YouTube.
 
 
 
@@ -543,10 +544,8 @@ Homero no deja indiferente a nadie, al igual que Pandora y su famosa caja, Zeus,
 
 
 
-
-[https://www.youtube.com/watch?v=XmB8h_FDJCk&feature=youtu.be](https://youtu.be/XmB8h_FDJCk)
-
-
+[IA y la antigua Grecia: ¿Sabías esto? 🏛️🤖](https://youtu.be/XmB8h_FDJCk)
+Descubre cómo la inteligencia artificial tiene sus raíces en la antigua Grecia, donde filósofos y científicos ya soñaban con máquinas capaces de pensar y act...
 
 
 
@@ -565,8 +564,9 @@ Homero no deja indiferente a nadie, al igual que Pandora y su famosa caja, Zeus,
 
 
 
-[https://www.youtube.com/watch?v=CIGZ54b3c1I&feature=youtu.be](https://youtu.be/CIGZ54b3c1I)
 
+[- YouTube](https://youtu.be/CIGZ54b3c1I)
+Enjoy the videos and music you love, upload original content, and share it all with friends, family, and the world on YouTube.
 
 
 
