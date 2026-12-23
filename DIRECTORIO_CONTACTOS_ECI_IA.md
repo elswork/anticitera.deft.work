@@ -116,7 +116,7 @@ flowchart TD
 4. [ ] **Clément Delangue** y **Thomas Wolf** (Francia, cofundadores de Hugging Face) — Voces de referencia mundial en IA abierta con raíces europeas.
 5. [ ] **Arthur Mensch** (Francia, CEO de Mistral AI) y **Luc Julia** (Francia, cocreador de Siri y divulgador de *L'intelligence artificielle n'existe pas*).
 6. [ ] **Tim Berners-Lee** (Creador de la World Wide Web / proyecto Solid) y **Vint Cerf** (pionero de Internet y ex presidente de ICANN — interés histórico por la arquitectura de dominios y el Mecanismo de Anticitera).
-7. [ ] **Kyriakos Pierrakakis** (Grecia — arquitecto de la digitalización del Estado griego `gov.gr`) y **Xenophon Moussas** (astrofísico de la Universidad de Atenas, uno de los mayores investigadores vivos del **Mecanismo de Anticitera**).
+7. [ ] **Kyriakos Pierrakakis** (Grecia — arquitecto de la digitalización del Estado griego `gov.gr`) y [x] **Xenophon Moussas** (astrofísico de la Universidad de Atenas, uno de los mayores investigadores vivos del **Mecanismo de Anticitera**).
 8. [ ] **Ross Scott (*Accursed Farms*)** / coordinadores europeos de la ICE ***Stop Destroying Videogames*** — Acaban de lograr `1,29 millones` de firmas con presupuesto mínimo; pedirles consejo táctico y apoyo cruzado vale oro.
 
 ---
