@@ -1,5 +1,7 @@
 # Proyecto .IA Isla Anticitera 
 
+[![Brote #001 · El Origen](https://viral.deft.work/badge/anticitera-ia.svg)](https://viral.deft.work/p/anticitera-ia?from_embed=anticitera-ia)
+
 Este repositorio contiene documentos, recursos y material de referencia relacionados con el proyecto de promoción del Dominio de Nivel Superior de Código de País (ccTLD) .IA, asociado al territorio de Isla de Anticitera. El proyecto busca establecer un nuevo dominio de internet y rendir homenaje al mecanismo de Anticitera, símbolo de los orígenes de la Inteligencia Artificial y la innovación tecnológica.
 
 
