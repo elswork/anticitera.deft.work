@@ -1,5 +1,5 @@
 # About the .IA Antikythera Project | ECI(2026)000012
-Fecha: Wed Dec 23 2026 20:43:18 GMT+0000 (Coordinated Universal Time)
+Fecha: Fri Dec 25 2026 22:52:21 GMT+0000 (Coordinated Universal Time)
 URL: https://anticitera.deft.work/en/about/
 
 ---
