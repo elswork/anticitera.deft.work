@@ -56,9 +56,6 @@ Ha sido un trabajo discreto, constante y sin grandes presupuestos:
 2. Por qué importa llegar preparados al 6 de abril [#](#2-por-que-importa-llegar-preparados-al-6-de-abril)
 
 
-![El mecanismo de Anticitera al amanecer en el Egeo](https://anticitera.deft.work/img/100_dias_arte_limpio.jpg)
-
-
 El 6 de abril de 2027 arranca el plazo de doce meses para recoger firmas en toda la Unión Europea.
 
 
