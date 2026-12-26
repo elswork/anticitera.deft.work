@@ -3,6 +3,61 @@
 Este archivo contiene la consolidación de los documentos principales del Proyecto Anticitera para facilitar su procesamiento por agentes de IA.
 
 ## BLOG RECIENTE---
+### POST: Comunicado VIII — Quedan 100 días para el 6 de abril
+Fecha: 27/12/2026 00:00
+URL: https://anticitera.deft.work/blog/Comunicado_VIII_100_Dias_para_el_6_de_Abril.md
+
+<p><img src="/img/100_dias_og_1200x630.jpg" alt="100 días para el 6 de abril de 2027 — Iniciativa Ciudadana Europea .IA"></p>
+<p>Hoy, <strong>27 de diciembre de 2026</strong>, faltan exactamente <strong>100 días</strong> para el <strong>6 de abril de 2027</strong>: la fecha en la que se abre la recogida oficial de firmas de la Iniciativa Ciudadana Europea <strong>.IA</strong> (<strong>ECI(2026)000012</strong>), admitida por la Comisión Europea mediante la Decisión de Ejecución <strong>C(2026) 7098 final</strong>.</p>
+<p>En el <a href="/blog/Comunicado_VII_La_Escalera_de_los_Objetivos_y_La_Odisea_de_la_IA/">Comunicado VII</a> explicamos por qué cada peldaño cuenta. Hoy te contamos dónde estamos y cómo puedes sumar en esta recta previa.</p>
+<hr>
+<h3 id="1-que-se-ha-avanzado-en-estos-meses" tabindex="-1">1. Qué se ha avanzado en estos meses <a class="header-anchor" href="#1-que-se-ha-avanzado-en-estos-meses">#</a></h3>
+<p>Ha sido un trabajo discreto, constante y sin grandes presupuestos:</p>
+<ul>
+<li><strong>Base legal y comité europeo:</strong> el registro oficial de <strong>ECI(2026)000012</strong> y el comité promotor de siete países (<strong>España, Francia, Grecia, Portugal, Hungría, Croacia y Chipre</strong>) nos permiten llevar esta propuesta directamente ante las instituciones de la UE.</li>
+<li><strong>Artículo en el ECI Forum:</strong> ya está entregado el texto sobre la Iniciativa para el foro oficial de la Comisión Europea.</li>
+<li><strong>Conversaciones institucionales abiertas:</strong> varias organizaciones han mostrado interés y estamos en conversaciones con ellas para explorar vías de colaboración <em>(con total transparencia: son conversaciones abiertas, no respaldos formales todavía)</em>:
+<ul>
+<li><a href="https://www.odiseia.org/">OdiseIA</a> — Observatorio del impacto social y ético de la inteligencia artificial.</li>
+<li><a href="https://www.ccii.es/">CCII</a> — Consejo General de Colegios de Ingeniería Informática.</li>
+<li><a href="https://aesia.digital.gob.es/es">AESIA</a> — Agencia Española de Supervisión de Inteligencia Artificial.</li>
+<li><a href="https://www.aepd.es/">AEPD</a> — Agencia Española de Protección de Datos.</li>
+<li><a href="https://www.incibe.es/">INCIBE</a> — Instituto Nacional de Ciberseguridad.</li>
+</ul>
+</li>
+<li><strong>Acogida entre expertos:</strong> la presentación interactiva del Mecanismo de Anticitera ha tenido una respuesta muy cálida, también entre especialistas internacionales como el profesor <strong>Xenophon Moussas</strong>.</li>
+</ul>
+<hr>
+<h3 id="2-por-que-importa-llegar-preparados-al-6-de-abril" tabindex="-1">2. Por qué importa llegar preparados al 6 de abril <a class="header-anchor" href="#2-por-que-importa-llegar-preparados-al-6-de-abril">#</a></h3>
+<p><img src="/img/100_dias_arte_limpio.jpg" alt="El mecanismo de Anticitera al amanecer en el Egeo"></p>
+<p>El <strong>6 de abril de 2027</strong> arranca el plazo de doce meses para recoger firmas en toda la Unión Europea.</p>
+<p>La primera semana marca el ritmo de toda la campaña. No es lo mismo empezar de cero que abrir la recogida de firmas con gente avisada, lista para firmar desde el primer día y compartir el enlace oficial.</p>
+<p>Cada firma desde el arranque suma tres cosas:</p>
+<ol>
+<li>Rompe el silencio mediático y abre la puerta a preguntas parlamentarias.</li>
+<li>Refuerza la legitimidad ciudadana frente al dominio <code>.ai</code> (Anguila).</li>
+<li>Defiende un dominio <code>.ia</code> verificable, con reglas europeas y espacio propio para nuestras lenguas en la era de la IA.</li>
+</ol>
+<hr>
+<h3 id="3-tres-gestos-sencillos-para-estos-100-dias" tabindex="-1">3. Tres gestos sencillos para estos 100 días <a class="header-anchor" href="#3-tres-gestos-sencillos-para-estos-100-dias">#</a></h3>
+<ol>
+<li><strong>Apúntate a la Lista de Pioneros</strong> en <a href="https://anticitera.deft.work/6abril/">anticitera.deft.work/6abril/</a> para recibir el enlace oficial el mismo <strong>6 de abril de 2027</strong>.</li>
+<li><strong>Conoce y comparte la historia:</strong>
+<ul>
+<li><strong>La Odisea de la .IA</strong> — libro y audiolibro gratuito en 9 idiomas: <a href="https://odisea.deft.work">odisea.deft.work</a> (<a href="https://odisea.deft.work/?lang=es">ES</a> · <a href="https://odisea.deft.work/?lang=en">EN</a> · <a href="https://odisea.deft.work/?lang=fr">FR</a> · <a href="https://odisea.deft.work/?lang=pt">PT</a> · <a href="https://odisea.deft.work/?lang=el">EL</a> · <a href="https://odisea.deft.work/?lang=hu">HU</a> · <a href="https://odisea.deft.work/?lang=hr">HR</a> · <a href="https://odisea.deft.work/?lang=zh">ZH</a> · <a href="https://odisea.deft.work/?lang=ru">RU</a>).</li>
+<li><strong>Presentación VR/AR de Arquímedes:</strong> <a href="https://antikythera.deft.work/arquimedes/">español</a> · <a href="https://antikythera.deft.work/arquimedes/?lang=en">inglés</a>.</li>
+<li><strong>Vídeo corto</strong> (por si no tienes gafas VR): <a href="https://photos.app.goo.gl/hhy9Gag1pWrCU93o6">ver en Google Photos</a>.</li>
+</ul>
+</li>
+<li><strong>Si formas parte de una universidad, asociación, empresa o medio</strong>, reenvía este artículo o escríbenos para explorar una colaboración antes de abril.</li>
+</ol>
+<hr>
+<p>Un dominio <code>.ia</code> bien diseñado puede convertirse en la <strong>denominación de origen digital europea</strong>: direcciones verificables bajo reglas comunes para ciudadanía, universidades, pymes e instituciones.</p>
+<p>Gracias por estar aquí desde el principio. Nos vemos el <strong>6 de abril de 2027</strong>.</p>
+<p><strong>Eloy López Sánchez</strong><br>
+Representante de la Iniciativa Ciudadana Europea <strong>.IA</strong> (<strong>ECI(2026)000012</strong>)<br>
+<a href="https://anticitera.deft.work">anticitera.deft.work</a> · <a href="https://anticitera.deft.work/6abril/">anticitera.deft.work/6abril/</a></p>
+---
 ### POST: Comunicado VII - La Escalera de los Objetivos, la Fecha Oficial del 6 de Abril y el Lanzamiento de «La Odisea de la .IA»
 Fecha: 08/11/2026 00:00
 URL: https://anticitera.deft.work/blog/Comunicado_VII_La_Escalera_de_los_Objetivos_y_La_Odisea_de_la_IA.md

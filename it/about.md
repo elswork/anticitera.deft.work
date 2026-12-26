@@ -1,5 +1,5 @@
 # Il Progetto .IA Isola di Anticitera | ECI(2026)000012
-Fecha: Fri Dec 25 2026 22:52:21 GMT+0000 (Coordinated Universal Time)
+Fecha: Sat Dec 26 2026 11:50:44 GMT+0000 (Coordinated Universal Time)
 URL: https://anticitera.deft.work/it/about/
 
 ---

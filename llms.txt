@@ -69,6 +69,7 @@
 - [Sala de Prensa · Press Kit — ECI(2026)000012 (.IA)](/prensa.md)
 - [Todas las etiquetas](/tags.md)
 - [Etiquetado “.ia”](/tags/ia.md)
+- [Etiquetado “6abril”](/tags/6abril.md)
 - [Etiquetado “anticitera”](/tags/anticitera.md)
 - [Etiquetado “arquímedes”](/tags/arquimedes.md)
 - [Etiquetado “boletín”](/tags/boletin.md)
@@ -97,3 +98,4 @@
 - [Etiquetado “transparencia”](/tags/transparencia.md)
 - [Etiquetado “web3”](/tags/web3.md)
 - [Publicación en X](/x.md)
+- [Comunicado VIII — Quedan 100 días para el 6 de abril](/blog/Comunicado_VIII_100_Dias_para_el_6_de_Abril.md)

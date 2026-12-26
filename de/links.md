@@ -1,5 +1,5 @@
 # Links Bereich
-Fecha: Fri Dec 25 2026 22:52:21 GMT+0000 (Coordinated Universal Time)
+Fecha: Sat Dec 26 2026 11:50:44 GMT+0000 (Coordinated Universal Time)
 URL: https://anticitera.deft.work/de/links/
 
 ---
@@ -466,7 +466,7 @@ El equipo internacional de expertos que investiga el fabuloso artilugio acaba de
 ![Verwandtes Bild](https://www.latercera.com/resizer/v2/LNTX4CAJLZGAFJCQTL2EWO7STA.jpg?auth=9d190a9c367914860440827b4cabd17409892544b709bb1efa29e47eb3112d08&focal=600%2C315&width=800&height=450&quality=70)
 
 
-![Verwandtes Bild](https://www.latercera.com/resizer/v2/NUZACAELJFC2DEMHS7OSOBFKOQ.jpg?auth=4c9baa9dab82515c125bde9898e10f335b345c998299f19807c52ef4467f5183&smart=true&width=100&height=56&quality=70)
+![Verwandtes Bild](https://www.latercera.com/resizer/v2/YFNAKMM4BZBHVE5DYQK2VEAN5U.jpeg?auth=6b16667af639af444857589415d730c2f1c4450507b550717ce3b42aa310d9e7&smart=true&width=100&height=56&quality=70)
 
 
 

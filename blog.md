@@ -1,5 +1,5 @@
 # Comunicados Oficiales y Blog | Anticitera .IA
-Fecha: Fri Dec 25 2026 22:52:21 GMT+0000 (Coordinated Universal Time)
+Fecha: Sat Dec 26 2026 11:50:44 GMT+0000 (Coordinated Universal Time)
 URL: https://anticitera.deft.work/blog/
 
 ---
@@ -12,6 +12,18 @@ Crónicas, comunicados institucionales sobre el expediente europeo ECI(2026)0000
 
 
 
+
+
+
+	* 
+		
+			27 diciembre 2026
+		
+		[Comunicado VIII — Quedan 100 días para el 6 de abril](https://anticitera.deft.work/blog/Comunicado_VIII_100_Dias_para_el_6_de_Abril.md)
+		A 100 días de la apertura oficial de la recogida de firmas de la Iniciativa Ciudadana Europea .IA (ECI(2026)000012): avances, conversaciones abiertas y recursos para compartir.
+
+
+	
 
 
 
