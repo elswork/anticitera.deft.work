@@ -38,8 +38,6 @@ Ha sido un trabajo discreto, constante y sin grandes presupuestos:
 
 ### 2. Por qué importa llegar preparados al 6 de abril
 
-![El mecanismo de Anticitera al amanecer en el Egeo](/img/100_dias_arte_limpio.jpg)
-
 El **6 de abril de 2027** arranca el plazo de doce meses para recoger firmas en toda la Unión Europea.
 
 La primera semana marca el ritmo de toda la campaña. No es lo mismo empezar de cero que abrir la recogida de firmas con gente avisada, lista para firmar desde el primer día y compartir el enlace oficial.
