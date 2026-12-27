@@ -26,15 +26,16 @@
 		<link rel="alternate" href="/feed/feed.xml" type="application/atom+xml" title="{{ metadata.title }}">
 		<link rel="alternate" href="/feed/feed.json" type="application/json" title="{{ metadata.title }}">
 
+		{%- set ogImageUrl = (metadata.url + (image | replace('/', '', 1))) if image else (metadata.url + "img/anticitera-og.jpg") -%}
 		<meta name="twitter:card" content="summary_large_image">
 		<meta name="twitter:site" content="@elswork">
 		<meta name="twitter:title" content="{{ title or metadata.title }}">
 		<meta name="twitter:description" content="{{ description or metadata.description }}">
-		<meta name="twitter:image" content="{{ metadata.url }}img/anticitera-og.jpg">
+		<meta name="twitter:image" content="{{ ogImageUrl }}">
 
 		<meta property="og:title" content="{{ title or metadata.title }}">
 		<meta property="og:description" content="{{ description or metadata.description }}">
-		<meta property="og:image" content="{{ metadata.url }}img/anticitera-og.jpg">
+		<meta property="og:image" content="{{ ogImageUrl }}">
 		<meta property="og:image:width" content="1200">
 		<meta property="og:image:height" content="630">
 		<meta property="og:url" content="{{ metadata.url }}{{ page.url | replace('/', '', 1) }}">
@@ -407,6 +408,68 @@
 						nextBtn.addEventListener('click', () => showImage(idx + 1));
 					}
 				});
+
+				// Accessible copy buttons (Invoker Commands + progressive fallback)
+				const reducedMotionQuery = window.matchMedia('(prefers-reduced-motion: reduce)');
+				function syncReducedMotionVideos(prefersReduced) {
+					document.querySelectorAll('video[autoplay]').forEach((vid) => {
+						if (prefersReduced) {
+							vid.removeAttribute('autoplay');
+							vid.pause();
+						}
+					});
+				}
+				syncReducedMotionVideos(reducedMotionQuery.matches);
+				reducedMotionQuery.addEventListener('change', (ev) => syncReducedMotionVideos(ev.matches));
+
+				const copyTimers = new WeakMap();
+				let lastCopyAnnouncement = '';
+				function reportCopyState(button, ok) {
+					const tip = button.nextElementSibling;
+					clearTimeout(copyTimers.get(button));
+					button.removeAttribute('data-copied');
+					button.removeAttribute('data-failed');
+					let msg = ok ? (button.dataset.copiedLabel || 'Copiado') : (button.dataset.failedLabel || 'Error al copiar');
+					if (msg === lastCopyAnnouncement) msg += '\u00A0';
+					lastCopyAnnouncement = msg;
+					if (tip && tip.getAttribute('role') === 'status') tip.textContent = '';
+					void button.offsetWidth;
+					button.setAttribute(ok ? 'data-copied' : 'data-failed', '');
+					if (tip && tip.getAttribute('role') === 'status') {
+						requestAnimationFrame(() => { tip.textContent = msg; });
+					}
+					copyTimers.set(button, setTimeout(() => {
+						button.removeAttribute('data-copied');
+						button.removeAttribute('data-failed');
+						if (tip && tip.getAttribute('role') === 'status') tip.textContent = '';
+					}, 2400));
+				}
+				async function copyTargetText(button, target) {
+					if (!target) return;
+					const text = target.matches('input, textarea') ? target.value : target.innerText.trim();
+					if (!text) return;
+					try {
+						await navigator.clipboard.writeText(text);
+						reportCopyState(button, true);
+					} catch {
+						reportCopyState(button, false);
+					}
+				}
+				if ('CommandEvent' in window) {
+					document.addEventListener('command', (event) => {
+						if (event.command && event.command.startsWith('--copy')) {
+							copyTargetText(event.source, event.target);
+						}
+					}, true);
+				} else {
+					document.addEventListener('click', (event) => {
+						if (event.defaultPrevented) return;
+						const button = event.target.closest('button[command^="--copy"]');
+						if (!button) return;
+						const target = document.getElementById(button.getAttribute('commandfor'));
+						if (target) copyTargetText(button, target);
+					});
+				}
 			});
 		</script>
 		<script>{% getBundle "js" %}</script>
