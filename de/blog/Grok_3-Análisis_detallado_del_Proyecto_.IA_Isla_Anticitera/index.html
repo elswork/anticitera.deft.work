@@ -18,9 +18,7 @@
 		<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 		<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700&family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,400;1,600&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
 		<link rel="alternate" href="/feed/feed.xml" type="application/atom+xml" title="Nación Digital Anticitera | Soberanía e Inteligencia Aumentada (.IA)">
-		<link rel="alternate" href="/feed/feed.json" type="application/json" title="Nación Digital Anticitera | Soberanía e Inteligencia Aumentada (.IA)">
-
-		<meta name="twitter:card" content="summary_large_image">
+		<link rel="alternate" href="/feed/feed.json" type="application/json" title="Nación Digital Anticitera | Soberanía e Inteligencia Aumentada (.IA)"><meta name="twitter:card" content="summary_large_image">
 		<meta name="twitter:site" content="@elswork">
 		<meta name="twitter:title" content="Grok 3 - Detaillierte Analyse des .IA Antikythera-Insel-Projekts">
 		<meta name="twitter:description" content="Wir baten Grok 3 um eine detaillierte Analyse des .IA Antikythera-Insel-Projekts.">
@@ -977,6 +975,138 @@ main {
 .utility-btn .icon {
 	width: 0.95rem;
 	height: 0.95rem;
+}
+
+/* Editorial Figures & Interactive Mirror-Prompt Box */
+.prose-figure {
+	margin: 1.75rem 0;
+}
+
+.prose-figure img {
+	margin: 0;
+	display: block;
+}
+
+.prose-card video {
+	display: block;
+	width: 100%;
+	max-width: 100%;
+	height: auto;
+	aspect-ratio: 16 / 9;
+	border-radius: 14px;
+	border: 1px solid var(--bronze-border);
+	background: #070C18;
+	box-shadow: var(--shadow-card);
+}
+
+.prose-figure figcaption {
+	margin-top: 0.55rem;
+	font-size: 0.86rem;
+	line-height: 1.45;
+	color: var(--text-muted, #8a94a6);
+	text-align: center;
+	font-style: italic;
+}
+
+.mirror-prompt-card {
+	margin: 1.65rem 0;
+	border: 1px solid var(--bronze-border);
+	border-radius: 14px;
+	background: var(--surface-subtle);
+	overflow: hidden;
+}
+
+.mirror-prompt-header {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	justify-content: space-between;
+	gap: 0.75rem;
+	padding: 0.75rem 1.1rem;
+	border-bottom: 1px solid var(--bronze-border);
+}
+
+.mirror-prompt-kicker {
+	font-family: var(--font-family-monospace);
+	font-size: 0.78rem;
+	font-weight: 600;
+	letter-spacing: 0.04em;
+	text-transform: uppercase;
+	color: var(--bronze-light, #c89d3c);
+}
+
+.copy-action-wrap {
+	position: relative;
+	display: inline-flex;
+	align-items: center;
+	gap: 0.5rem;
+}
+
+.copy-prompt-btn {
+	display: inline-flex;
+	align-items: center;
+	gap: 0.42rem;
+	min-inline-size: 32px;
+	min-block-size: 34px;
+	padding: 0.4rem 0.88rem;
+	border-radius: 999px;
+	border: 1px solid var(--bronze-border);
+	background: rgba(200, 157, 60, 0.12);
+	color: var(--text-primary);
+	font-family: var(--font-family);
+	font-size: 0.82rem;
+	font-weight: 600;
+	cursor: pointer;
+	transition: background 0.18s ease, border-color 0.18s ease;
+}
+
+.copy-prompt-btn:hover,
+.copy-prompt-btn:focus-visible {
+	background: rgba(200, 157, 60, 0.24);
+	border-color: var(--bronze-gold, #c89d3c);
+}
+
+.copy-prompt-btn[data-copied] {
+	border-color: #2f9e66;
+	background: rgba(47, 158, 102, 0.18);
+}
+
+.copy-prompt-btn[data-failed] {
+	border-color: #d9534f;
+	background: rgba(217, 83, 79, 0.16);
+}
+
+.copy-tip {
+	font-family: var(--font-family-monospace);
+	font-size: 0.76rem;
+	font-weight: 600;
+	color: #2f9e66;
+	opacity: 0;
+	transition: opacity 0.18s ease;
+}
+
+.copy-prompt-btn[data-copied] + .copy-tip,
+.copy-prompt-btn[data-failed] + .copy-tip {
+	opacity: 1;
+}
+
+.copy-prompt-btn[data-failed] + .copy-tip {
+	color: #d9534f;
+}
+
+@media (prefers-reduced-motion: reduce) {
+	.copy-prompt-btn,
+	.copy-tip {
+		transition: none;
+	}
+}
+
+.mirror-prompt-card pre {
+	margin: 0;
+	border: 0;
+	border-radius: 0;
+	white-space: pre-wrap;
+	word-break: break-word;
 }
 
 /* ==========================================================================
@@ -2715,6 +2845,68 @@ lite-youtube.lyt-activated > .lyt-playbtn {
 						nextBtn.addEventListener('click', () => showImage(idx + 1));
 					}
 				});
+
+				// Accessible copy buttons (Invoker Commands + progressive fallback)
+				const reducedMotionQuery = window.matchMedia('(prefers-reduced-motion: reduce)');
+				function syncReducedMotionVideos(prefersReduced) {
+					document.querySelectorAll('video[autoplay]').forEach((vid) => {
+						if (prefersReduced) {
+							vid.removeAttribute('autoplay');
+							vid.pause();
+						}
+					});
+				}
+				syncReducedMotionVideos(reducedMotionQuery.matches);
+				reducedMotionQuery.addEventListener('change', (ev) => syncReducedMotionVideos(ev.matches));
+
+				const copyTimers = new WeakMap();
+				let lastCopyAnnouncement = '';
+				function reportCopyState(button, ok) {
+					const tip = button.nextElementSibling;
+					clearTimeout(copyTimers.get(button));
+					button.removeAttribute('data-copied');
+					button.removeAttribute('data-failed');
+					let msg = ok ? (button.dataset.copiedLabel || 'Copiado') : (button.dataset.failedLabel || 'Error al copiar');
+					if (msg === lastCopyAnnouncement) msg += '\u00A0';
+					lastCopyAnnouncement = msg;
+					if (tip && tip.getAttribute('role') === 'status') tip.textContent = '';
+					void button.offsetWidth;
+					button.setAttribute(ok ? 'data-copied' : 'data-failed', '');
+					if (tip && tip.getAttribute('role') === 'status') {
+						requestAnimationFrame(() => { tip.textContent = msg; });
+					}
+					copyTimers.set(button, setTimeout(() => {
+						button.removeAttribute('data-copied');
+						button.removeAttribute('data-failed');
+						if (tip && tip.getAttribute('role') === 'status') tip.textContent = '';
+					}, 2400));
+				}
+				async function copyTargetText(button, target) {
+					if (!target) return;
+					const text = target.matches('input, textarea') ? target.value : target.innerText.trim();
+					if (!text) return;
+					try {
+						await navigator.clipboard.writeText(text);
+						reportCopyState(button, true);
+					} catch {
+						reportCopyState(button, false);
+					}
+				}
+				if ('CommandEvent' in window) {
+					document.addEventListener('command', (event) => {
+						if (event.command && event.command.startsWith('--copy')) {
+							copyTargetText(event.source, event.target);
+						}
+					}, true);
+				} else {
+					document.addEventListener('click', (event) => {
+						if (event.defaultPrevented) return;
+						const button = event.target.closest('button[command^="--copy"]');
+						if (!button) return;
+						const target = document.getElementById(button.getAttribute('commandfor'));
+						if (target) copyTargetText(button, target);
+					});
+				}
 			});
 		</script>
 		<script>/**

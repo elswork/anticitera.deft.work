@@ -54,6 +54,7 @@
 - [Soberanía Digital en la Era de la Inteligencia Aumentada: Por qué el .IA es Inevitable](/blog/Soberania_Digital_en_la_Era_de_la_Inteligencia_Aumentada.md)
 - [Comunicado VI - Victoria en Estrasburgo y Registro Oficial ICE](/blog/Comunicado_VI_Victoria_en_Estrasburgo_y_Registro_ICE.md)
 - [Comunicado VII - La Escalera de los Objetivos, la Fecha Oficial del 6 de Abril y el Lanzamiento de «La Odisea de la .IA»](/blog/Comunicado_VII_La_Escalera_de_los_Objetivos_y_La_Odisea_de_la_IA.md)
+- [Comunicado VIII — Quedan 100 días para el 6 de abril](/blog/Comunicado_VIII_100_Dias_para_el_6_de_Abril.md)
 - [Guía de Contribución](/CONTRIBUTING.md)
 - [Sobre el Proyecto .IA Isla Anticitera | ECI(2026)000012](/about.md)
 - [Comunicados Oficiales y Blog | Anticitera .IA](/blog.md)
@@ -98,4 +99,3 @@
 - [Etiquetado “transparencia”](/tags/transparencia.md)
 - [Etiquetado “web3”](/tags/web3.md)
 - [Publicación en X](/x.md)
-- [Comunicado VIII — Quedan 100 días para el 6 de abril](/blog/Comunicado_VIII_100_Dias_para_el_6_de_Abril.md)
