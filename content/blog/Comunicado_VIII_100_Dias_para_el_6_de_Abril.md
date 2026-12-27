@@ -62,6 +62,8 @@ Cada firma desde el arranque suma tres cosas:
 
 Un dominio `.ia` bien diseñado puede convertirse en la **denominación de origen digital europea**: direcciones verificables bajo reglas comunes para ciudadanía, universidades, pymes e instituciones.
 
+Nace en Europa porque la vía legal es europea, pero su ambición es mundial: un espacio digital abierto y verificable para cualquier persona, en cualquier lugar.
+
 Gracias por estar aquí desde el principio. Nos vemos el **6 de abril de 2027**.
 
 **Eloy López Sánchez**  
