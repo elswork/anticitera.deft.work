@@ -33,12 +33,12 @@ flowchart TD
 
 ### España y Mundo Hispano (El idioma como motor de `.IA`)
 - [x] **Casa de S.M. el Rey y S.M. la Reina** — Presentación institucional de la Decisión `C(2026) 7098`.
-- [ ] **Fundación Princesa de Asturias** y **Fundación Princesa de Girona** — *Ángulo:* innovación cívica europea, talento joven y soberanía tecnológica humanista.
+- [x] **Fundación Princesa de Asturias** y **Fundación Princesa de Girona** — *Ángulo:* innovación cívica europea, talento joven y soberanía tecnológica humanista.
 - [x] **Real Academia Española (RAE) — Proyecto LEIA** (*Lengua Española e Inteligencia Artificial*, Santiago Muñoz Machado / Asunción Gómez-Pérez) — *Ángulo:* más de 600 millones de hablantes de lenguas romances dicen **IA**, no *AI*; `.ia` protege el español en la arquitectura de nombres de Internet.
 - [x] **Instituto Cervantes** (Luis García Montero) — *Ángulo:* proyección internacional del español en la era digital y movilización de ciudadanos europeos hispanohablantes en el exterior.
 - [x] **AESIA** (*Agencia Española de Supervisión de la Inteligencia Artificial*, A Coruña — Ignasi Belda) — *Ángulo:* España alberga la primera agencia supervisora de IA de Europa; el Objetivo 3 (`.ia` con AI Act + eIDAS 2.0) es su complemento natural.
-- [ ] **Red.es (`Dominios .es`)**, **INCIBE** y **SEDIA** (*Secretaría de Estado de Digitalización e IA*) — *Ángulo:* ciberseguridad frente al fraude en dominios `.ai` sin jurisdicción europea y precedente técnico de gestión de ccTLD.
-- [ ] **AEPD** (*Agencia Española de Protección de Datos*) y **Defensor del Pueblo** (Ángel Gabilondo) — *Ángulo:* protección de derechos fundamentales y menores (Art. 16 TFUE reconocido en la Decisión).
+- [x] **Red.es (`Dominios .es`)**, **INCIBE** y **SEDIA** (*Secretaría de Estado de Digitalización e IA*) — *Ángulo:* ciberseguridad frente al fraude en dominios `.ai` sin jurisdicción europea y precedente técnico de gestión de ccTLD.
+- [x] **AEPD** (*Agencia Española de Protección de Datos*) y **Defensor del Pueblo** (Ángel Gabilondo) — *Ángulo:* protección de derechos fundamentales y menores (Art. 16 TFUE reconocido en la Decisión).
 
 ### Grecia y Chipre (Cuna de Anticitera y Escudo Rápido de Umbral)
 - [ ] **Presidencia de la República Helénica** (`presidency.gr`) — *Ángulo:* homenaje europeo al Mecanismo de Anticitera y cohesión digital insular (Objetivo 1).
